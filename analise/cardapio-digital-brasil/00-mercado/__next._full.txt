@@ -1,0 +1,650 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/08mika-44sn50.js"
+3:"/_next/static/chunks/1ed1wf-xv72in.js"
+4:I[22016,["$2","$3"],""]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+d:I[97367,["$2"],"OutletBoundary"]
+e:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$2"],"$10"]
+13:"MetadataBoundary"
+14:I[97367,["$2"],"$13"]
+16:I[68027,["$2"],"default",1]
+:HL["/_next/static/chunks/0-6bxzc7jnu34.css","style"]
+8:X
+b:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Lc",[["$","script","script-0",{"src":"/_next/static/chunks/1ed1wf-xv72in.js","async":true,"nonce":"$undefined"}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":false,"v":null}}]]
+a:[["children",{"s":{"n":"doc","t":"d","k":"00-mercado","s":[]},"h":66048,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Qb"}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"cardapio-digital-brasil","s":[]},"h":197120,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Qa"}]]
+7:[["children",{"s":"analise","h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Q9"}]]
+0:{"P":null,"c":["","analise","cardapio-digital-brasil","00-mercado",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0-6bxzc7jnu34.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/08mika-44sn50.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"pt-BR","children":["$","body",null,{"id":"topo","children":[["$","a",null,{"className":"skip-link","href":"#conteudo","children":"Pular para o conteúdo"}],["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"shell header-inner","children":[["$","$L4",null,{"href":"/","className":"brand","aria-label":"Clone Anything — início","children":[["$","span",null,{"className":"brand-mark","children":"CA"}],["$","span",null,{"className":"brand-text","children":[["$","strong",null,{"children":"Clone Anything"}],["$","small",null,{"children":"dossiês de engenharia reversa"}]]}]]}],["$","nav",null,{"className":"nav","aria-label":"Navegação principal","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","$L4",null,{"href":"/metodo/","children":"Método"}],["$","$L4",null,{"href":"/busca/","children":"Busca"}],["$","$L4",null,{"href":"/arquivo/","children":"Arquivo"}]]}]]}]}],["$","main",null,{"id":"conteudo","children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"shell page-head","children":[["$","span",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":["Esse documento ",["$","em",null,{"children":"não existe"}],"."]}],["$","p",null,{"className":"lede","children":"Pode ter sido renomeado, ou o dossiê ainda não foi publicado. O índice abaixo tem tudo o que está no ar."}],["$","div",null,{"className":"hero-actions","children":[["$","$L4",null,{"className":"button primary","href":"/","children":"Ver dossiês"}],["$","$L4",null,{"className":"button ghost","href":"/busca/","children":"Buscar"}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"shell footer-inner","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"Clone Anything"}],["$","p",null,{"className":"footer-line","children":"Engenharia reversa de negócios digitais. Toda afirmação carrega nível de evidência."}]]}],["$","div",null,{"className":"footer-meta","children":[["$","span",null,{"children":[1," dossiê(s)"]}],["$","span",null,{"children":[8," documentos"]}],["$","$L4",null,{"href":"/metodo/","children":"como eu analiso →"}]]}]]}]}]]}]}]]}],"p":false,"v":null},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L11",null,{"children":"$L12"}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0-6bxzc7jnu34.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"qXr7jav4uGHOOCp0Q-YQH"}
+17:I[81954,["$2","$3"],"Mermaid"]
+8:C
+18:T64f4,<p><strong>Coleta:</strong> 23/11/2026 · <strong>Moeda:</strong> BRL · <strong>Câmbio:</strong> US$ 1 = R$ 6,00 (frankfurter.app, 23/11/2026)
+Marcação: <span class="ev ev-A" title="Nível de evidência A">verificado</span> evidência direta · <span class="ev ev-B" title="Nível de evidência B">claim</span> número da empresa, não auditável · <span class="ev ev-D" title="Nível de evidência D">estimativa</span> cálculo meu.</p>
+<hr>
+<h2 id="1-categoria-e-fronteira">1. Categoria e fronteira</h2>
+<p><strong>A categoria é &quot;canal próprio de pedidos&quot;</strong>: software que dá ao restaurante um cardápio transacional (link, QR, tablet, totem), recebe o pedido, opera a cozinha e o pagamento, e devolve o cliente e o dado para o restaurante — em vez de entregá-los ao marketplace.</p>
+<p><strong>É concorrente</strong> quem disputa o mesmo trabalho e o mesmo comprador (o dono ou gerente do restaurante):</p>
+<ul>
+<li>cardápio digital + WhatsApp + gestor de pedidos (Brendi, Anota AI, Goomer, Cardápio Web, OlaClick);</li>
+<li>PDV/ERP que absorve o canal próprio (Saipos, Linx Menew, TOTVS, Teknisa, Colibri);</li>
+<li>autoatendimento de salão (tablet, totem, QR) — mesma conta, outro turno.</li>
+</ul>
+<p><strong>Não é concorrente, mas define o preço-teto:</strong> iFood/99Food/Keeta (comissão por pedido), planilha + WhatsApp manual, caderno e telefone. O substituto gratuito é o que impede o SaaS de cobrar 5% do faturamento. O marketplace é o que impede de cobrar 10%.</p>
+<p><strong>Onde a categoria começa e termina:</strong> começa quando o restaurante quer parar de pagar 12–23% por pedido e termina quando ele quer demanda — que só o marketplace tem. Por isso o produto vencedor não substitui o iFood: soma a ele.</p>
+<hr>
+<h2 id="2-segmentacao">2. Segmentação</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Eixo</th>
+<th>Segmento</th>
+<th>Quem joga</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Porte</td>
+<td>Micro (até R$ 10 mil/mês)</td>
+<td>Brendi (R$ 120), Anota (R$ 99,99), Goomer grátis</td>
+</tr>
+<tr>
+<td></td>
+<td>Pequeno (R$ 10–50 mil)</td>
+<td>todos; faixa onde o take rate efetivo é 1–1,5%</td>
+</tr>
+<tr>
+<td></td>
+<td>Médio (R$ 50–200 mil)</td>
+<td>Goomer Integrar, Cardápio Web, PDV</td>
+</tr>
+<tr>
+<td></td>
+<td>Rede (&gt;R$ 200 mil ou +10 lojas)</td>
+<td>Goomer enterprise (&gt;R$ 1 mi/mês), TOTVS, Linx; <strong>Brendi não tem produto</strong></td>
+</tr>
+<tr>
+<td>Vertical</td>
+<td>Pizzaria, hamburgueria, japonês, açaí, padaria</td>
+<td>cardápio com pizza meio-a-meio, combo, peso (Goomer e Brendi cobrem; Anota cobre pizza e kg)</td>
+</tr>
+<tr>
+<td>Canal de venda</td>
+<td>Direto (inside sales)</td>
+<td>Anota, Brendi</td>
+</tr>
+<tr>
+<td></td>
+<td>Agência/consultor</td>
+<td>Brendi (30% recorrente), Anota (programa de parceiros)</td>
+</tr>
+<tr>
+<td></td>
+<td>PDV/ERP</td>
+<td>Goomer (20+ integrações), Saipos</td>
+</tr>
+<tr>
+<td></td>
+<td>Marketplace</td>
+<td>iFood → Anota (distribuição cativa)</td>
+</tr>
+</tbody></table></div>
+<p><strong>Leitura:</strong> o mercado é segmentado por <strong>porte</strong>, não por vertical. O produto é horizontal; o que muda é o teto de preço e o canal. Quem vende por agência compra CAC com receita futura; quem vende por PDV compra distribuição com integração; quem é do marketplace compra distribuição com dependência.</p>
+<hr>
+<h2 id="3-tamanho">3. Tamanho</h2>
+<h3 id="metodo-a-top-down-estabelecimentos">Método A — top-down (estabelecimentos)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Premissa</th>
+<th>Valor</th>
+<th>Fonte</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Estabelecimentos de alimentação fora do lar no Brasil</td>
+<td><strong>1,4 milhão</strong></td>
+<td>Abrasel, revista Bares &amp; Restaurantes nº 161, fev/2025 <span class="ev ev-A" title="Nível de evidência A">verificado</span></td>
+</tr>
+<tr>
+<td>% com operação de delivery ou salão digitalizável</td>
+<td>40% → <strong>560 mil</strong></td>
+<td><span class="ev ev-D" title="Nível de evidência D">estimativa</span> (iFood tem 380 mil restaurantes parceiros; nem todo restaurante tem delivery)</td>
+</tr>
+<tr>
+<td>ARPU blended (mensalidade + add-ons, sem pagamento)</td>
+<td>R$ 220/mês</td>
+<td><span class="ev ev-D" title="Nível de evidência D">estimativa</span> a partir das faixas das 3 (R$ 120–300)</td>
+</tr>
+<tr>
+<td><strong>TAM de software</strong></td>
+<td>560 mil × R$ 220 × 12 = <strong>R$ 1,48 bi/ano</strong></td>
+<td><span class="ev ev-D" title="Nível de evidência D">estimativa</span></td>
+</tr>
+<tr>
+<td>Pool de pagamento online (30% do GMV online × 1,2% médio)</td>
+<td>560 mil × R$ 25 mil × 30% × 1,2% × 12 = <strong>R$ 605 mi/ano</strong></td>
+<td><span class="ev ev-D" title="Nível de evidência D">estimativa</span></td>
+</tr>
+<tr>
+<td><strong>TAM total</strong></td>
+<td><strong>≈ R$ 2,1 bi/ano</strong></td>
+<td></td>
+</tr>
+</tbody></table></div>
+<h3 id="metodo-b-bottom-up-base-instalada">Método B — bottom-up (base instalada)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Premissa</th>
+<th>Valor</th>
+<th>Fonte</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Base pagante atual (Anota 43k + Goomer 20k + Cardápio Web 18k + Brendi 9,5k + outros ~40k)</td>
+<td><strong>≈ 130 mil</strong></td>
+<td>claims das empresas <span class="ev ev-B" title="Nível de evidência B">claim</span></td>
+</tr>
+<tr>
+<td>ARPU R$ 200/mês</td>
+<td>R$ 2.400/ano</td>
+<td><span class="ev ev-D" title="Nível de evidência D">estimativa</span></td>
+</tr>
+<tr>
+<td><strong>Mercado atual de software</strong></td>
+<td><strong>≈ R$ 312 mi/ano</strong></td>
+<td><span class="ev ev-D" title="Nível de evidência D">estimativa</span></td>
+</tr>
+<tr>
+<td>Mercado maduro (400 mil lojas, base do iFood) × R$ 220 × 12</td>
+<td><strong>≈ R$ 1,06 bi/ano</strong></td>
+<td><span class="ev ev-D" title="Nível de evidência D">estimativa</span></td>
+</tr>
+</tbody></table></div>
+<p><strong>Convergência:</strong> os dois métodos apontam TAM de <strong>R$ 1,0–1,5 bi/ano</strong> em software e <strong>R$ 300–350 mi/ano</strong> hoje. A diferença entre hoje e o teto é o espaço de crescimento: <strong>~4x</strong>.</p>
+<h3 id="sam-e-som">SAM e SOM</h3>
+<ul>
+<li><strong>SAM:</strong> 250 mil lojas urbanas, com CNPJ, delivery ativo e smartphone → R$ 660 mi/ano de software + R$ 270 mi de pagamento.</li>
+<li><strong>SOM (36 meses):</strong> 8 mil lojas × R$ 240 × 12 = <strong>R$ 23 mi de ARR</strong> + 0,5% de spread sobre R$ 1,2 bi de GMV = R$ 6 mi/ano. É 2,5–3% do SAM — ambicioso, mas factível: a Brendi chegou a 9,5 mil em ~5 anos.</li>
+</ul>
+<hr>
+<h2 id="4-estrutura">4. Estrutura</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Player</th>
+<th>Base</th>
+<th>Origem/capital</th>
+<th>Situação</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>iFood</strong></td>
+<td>380 mil restaurantes (2025); 500 mil estabelecimentos totais (mar/2026)</td>
+<td>capital privado (Prosus)</td>
+<td>dono da demanda e da Anota AI; 120 mi de pedidos/mês (2025)</td>
+</tr>
+<tr>
+<td><strong>Anota AI</strong></td>
+<td>43 mil <span class="ev ev-B" title="Nível de evidência B">claim</span></td>
+<td>comprada pelo iFood em 2022 (anúncio como investimento; imprensa apurou ~R$ 60 mi) <span class="ev ev-B" title="Nível de evidência B">claim</span></td>
+<td>consolidada; distribuição cativa</td>
+</tr>
+<tr>
+<td><strong>Goomer</strong></td>
+<td>20 mil <span class="ev ev-B" title="Nível de evidência B">claim</span></td>
+<td>R$ 15 mi (2021, Bridge One/DOMO/Aimorés); fundiu com Abrahão (2023)</td>
+<td>consolidando por M&amp;A</td>
+</tr>
+<tr>
+<td><strong>Cardápio Web</strong></td>
+<td>18 mil <span class="ev ev-B" title="Nível de evidência B">claim</span></td>
+<td>bootstrapped/privado</td>
+<td>segundo independente</td>
+</tr>
+<tr>
+<td><strong>Brendi</strong></td>
+<td>9,5 mil <span class="ev ev-B" title="Nível de evidência B">claim</span></td>
+<td>R$ 650 mil (Locaweb, 2022) + US$ 6,6 mi (Propel)</td>
+<td>independente, agência como canal</td>
+</tr>
+<tr>
+<td><strong>Saipos / Linx / TOTVS</strong></td>
+<td>não divulgado</td>
+<td>grupos de software</td>
+<td>vendem PDV + cardápio como módulo</td>
+</tr>
+<tr>
+<td><strong>OlaClick</strong></td>
+<td>não divulgado</td>
+<td>privado</td>
+<td>entrada gratuita, foco micro</td>
+</tr>
+</tbody></table></div>
+<p><strong>Consolidação:</strong> duas transações definiram o mapa — iFood compra a Anota (2022) e Goomer funde com Abrahão (2023). O mercado saiu de &quot;muitos cardápios&quot; para <strong>três blocos</strong>: o bloco do marketplace (Anota/iFood), o bloco do PDV/hardware (Goomer/Saipos/TOTVS) e o bloco independente de canal (Brendi/Cardápio Web).</p>
+<p><strong>Quem morreu e por quê:</strong></p>
+<ul>
+<li><strong>Uber Eats</strong> encerrou a entrega de restaurantes no Brasil em março/2022: não comprou demanda local suficiente e saiu antes de queimar capital. Lição: sem demanda, o canal próprio do restaurante não resolve o problema do restaurante.</li>
+<li><strong>James Delivery</strong> encerrou as atividades no fim de 2024: logística própria sem densidade não fecha a conta. Lição: não construir frota; integrar (iFood Sob Demanda, Box, Mottu).</li>
+<li>Nenhum SaaS de cardápio relevante fechou; o risco não é morte, é <strong>commoditização</strong> — o preço está travado em R$ 300 há anos.</li>
+</ul>
+<hr>
+<h2 id="5-arquitetura-de-preco-do-mercado">5. Arquitetura de preço do mercado</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Empresa</th>
+<th>Métrica</th>
+<th>Entrada</th>
+<th>Meio</th>
+<th>Teto</th>
+<th>Anual</th>
+<th>Camadas extras</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Brendi</strong></td>
+<td><strong>faturamento (GMV)</strong></td>
+<td>R$ 120 (até R$ 3 mil)</td>
+<td>4% (R$ 3–7,5 mil)</td>
+<td><strong>R$ 300</strong> (&gt;R$ 7,5 mil)</td>
+<td>não divulgado</td>
+<td>pagamento R$ 0,40 + 0,5%; ads R$ 240/mês; Fred por cota; parceiro 30%</td>
+</tr>
+<tr>
+<td><strong>Anota AI</strong></td>
+<td><strong>volume de pedidos</strong></td>
+<td>R$ 99,99 (≤150)</td>
+<td>R$ 199,99 (151–250)</td>
+<td><strong>R$ 299,99</strong> (&gt;250)</td>
+<td>12x R$ 99,99 ilimitado</td>
+<td>adesão; Pix 0,99%; cartão 3,49–4,69%; R$ 6,99/dia de repasse em fim de semana; <strong>R$ 0,99/pedido pago pelo consumidor</strong>; integrações pagas</td>
+</tr>
+<tr>
+<td><strong>Goomer</strong></td>
+<td><strong>plano/feature</strong></td>
+<td>grátis (30 pedidos; R$ 1,39 excedente)</td>
+<td>R$ 99,90 / R$ 184,90</td>
+<td><strong>R$ 299,90</strong></td>
+<td>12x 59,94 / 138,68 / 224,92</td>
+<td>QR Code +R$ 70 (R$ 99,90 no Integrar); totem (hardware); Pix 0,99%; cartão 3,49% + antecipação 0,8–1,5%; enterprise sob consulta</td>
+</tr>
+</tbody></table></div>
+<h3 id="a-tabela-que-desmonta-o-discurso-de-0-comissao">A tabela que desmonta o discurso de &quot;0% comissão&quot;</h3>
+<p>Preço mensal como % do faturamento do restaurante:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>GMV/mês</th>
+<th>Brendi</th>
+<th>Anota</th>
+<th>Goomer</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>R$ 3.000</td>
+<td>R$ 120 = <strong>4,00%</strong></td>
+<td>R$ 99,99 = <strong>3,33%</strong></td>
+<td>R$ 99,90 = <strong>3,33%</strong></td>
+</tr>
+<tr>
+<td>R$ 7.500</td>
+<td>R$ 300 = <strong>4,00%</strong></td>
+<td>R$ 199,99 = <strong>2,67%</strong></td>
+<td>R$ 184,90 = <strong>2,47%</strong></td>
+</tr>
+<tr>
+<td>R$ 30.000</td>
+<td>R$ 300 = <strong>1,00%</strong></td>
+<td>R$ 299,99 = <strong>1,00%</strong></td>
+<td>R$ 299,90 = <strong>1,00%</strong></td>
+</tr>
+<tr>
+<td>R$ 100.000</td>
+<td>R$ 300 = <strong>0,30%</strong></td>
+<td>R$ 299,99 = <strong>0,30%</strong></td>
+<td>R$ 299,90 = <strong>0,30%</strong></td>
+</tr>
+</tbody></table></div>
+<p><strong>Três conclusões:</strong></p>
+<ol>
+<li><strong>O teto de R$ 300 é do mercado, não da Brendi.</strong> As três terminam em R$ 299,90–300,00. É preço psicológico, não custo.</li>
+<li><strong>Na base, todos cobram ~3,3–4% do faturamento.</strong> &quot;0% de comissão&quot; é verdade literal (não há % por pedido no topo), mas o micro-restaurante paga o equivalente a uma comissão de marketplace — com a diferença de que recebe software.</li>
+<li><strong>Acima de R$ 30 mil/mês, o take rate cai a 1% e o negócio morre no core.</strong> A monetização real está fora da mensalidade: pagamento, ads, hardware, cota de IA, integração paga.</li>
+</ol>
+<h3 id="por-que-o-teto-existe">Por que o teto existe</h3>
+<ul>
+<li>O restaurante compara com o iFood: 12% (Básico) a 23% (Entrega) <strong>[verificado, parceiros.ifood.com.br, 23/11/2026]</strong>. R$ 300 é &quot;2 a 3 pedidos de R$ 60&quot; — fácil de entender.</li>
+<li>O concorrente gratuito (planilha + WhatsApp) ancora em zero.</li>
+<li>A base é micro: 1,4 mi de estabelecimentos, a maioria com faturamento baixo. Cobrar R$ 500 exige provar R$ 500 de lucro incremental — e nenhum dos três prova isso com dado fiscal.</li>
+</ul>
+<hr>
+<h2 id="6-matriz-comparativa">6. Matriz comparativa</h2>
+<p>Maturidade: <code>0</code> não existe · <code>1</code> anunciado · <code>2</code> raso · <code>3</code> completo · <code>4</code> diferencial.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Capacidade</th>
+<th>Brendi</th>
+<th>Anota</th>
+<th>Goomer</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Cardápio digital (link/QR)</td>
+<td>3</td>
+<td>3</td>
+<td>4 (tablet/QR 2.0)</td>
+</tr>
+<tr>
+<td>Atendimento IA no WhatsApp</td>
+<td>4 (áudio, foto, figurinha, voz)</td>
+<td>3 (texto/áudio; reativo)</td>
+<td>2 (bot em PC Windows)</td>
+</tr>
+<tr>
+<td>Gestor de pedidos / KDS</td>
+<td>3</td>
+<td>3</td>
+<td>4 (tablet/KDS/totem)</td>
+</tr>
+<tr>
+<td>Autoatendimento de salão</td>
+<td>2 (presencial básico)</td>
+<td>3 (QR + app garçom + comandas)</td>
+<td>4 (tablet, totem, QR)</td>
+</tr>
+<tr>
+<td>Fiscal NFC-e nativo</td>
+<td>3</td>
+<td>3</td>
+<td><strong>0</strong> (depende do PDV)</td>
+</tr>
+<tr>
+<td>Ficha técnica / CMV / ponto de equilíbrio</td>
+<td>3</td>
+<td>2 (estoque/compras)</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Pagamento online</td>
+<td>3</td>
+<td>4 (iFood Pago)</td>
+<td>3 (Tuna)</td>
+</tr>
+<tr>
+<td>Fidelidade/cashback</td>
+<td>4 (cashback + cupom + disparo)</td>
+<td>3 (cashback por item/dia)</td>
+<td>3 (programa simples)</td>
+</tr>
+<tr>
+<td>Disparo/recuperação de inativos</td>
+<td>4</td>
+<td><strong>1</strong> (só reativo, janela 24h)</td>
+<td>2 (e-mail; sem disparo)</td>
+</tr>
+<tr>
+<td>Tráfego pago operado</td>
+<td>4</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Logística/entregadores</td>
+<td>3 (app próprio)</td>
+<td>3 (Entrega AI)</td>
+<td>2 (iFood Sob Demanda)</td>
+</tr>
+<tr>
+<td>Integrações PDV/ERP</td>
+<td>2 (5 PDVs)</td>
+<td>3 (~40)</td>
+<td><strong>4</strong> (20+ e TOTVS/Linx)</td>
+</tr>
+<tr>
+<td>Multi-loja / franquia</td>
+<td>3</td>
+<td>3 (multimarcas)</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Relatórios/DRE</td>
+<td>3 (DRE estimado)</td>
+<td>2 (financeiro manual)</td>
+<td>2 (operacional)</td>
+</tr>
+<tr>
+<td>Crédito/antecipação</td>
+<td>0</td>
+<td>0 (iFood Pago é do dono)</td>
+<td>0</td>
+</tr>
+</tbody></table></div>
+<p><strong>Preço × métrica × teto</strong> já está na seção 5. O que a matriz revela: <strong>nenhuma das três cruza fiscal + CMV + repasse de marketplace + crédito</strong>. Cada uma tem dois dos quatro.</p>
+<h3 id="grade-de-paridade-da-coleta-f3">Grade de paridade da coleta (F3)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Verificação</th>
+<th>Brendi</th>
+<th>Anota AI</th>
+<th>Goomer</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Docs/ajuda contadas</td>
+<td>103 (Mintlify)</td>
+<td>48 artigos + 7 páginas (WordPress)</td>
+<td>258 (GitBook)</td>
+</tr>
+<tr>
+<td>Termos de Uso lidos</td>
+<td>sim (cláusula 12: voz)</td>
+<td>sim (31 páginas, v. 22/07/2026)</td>
+<td>sim (T&amp;C + política)</td>
+</tr>
+<tr>
+<td>Bundle/stack inspecionado</td>
+<td>Vue/Quasar + Firebase</td>
+<td>Angular MFE + K8s</td>
+<td>React + PHP/Yii</td>
+</tr>
+<tr>
+<td>Preço em todas as camadas</td>
+<td>mensalidade, 4%, ads, pagamento, carteira, parceiro, Fred</td>
+<td>3 faixas, adesão, pagamento, conveniência, integrações</td>
+<td>free, 3 planos, QR, hardware, pagamento, enterprise</td>
+</tr>
+<tr>
+<td>Faixas decodificadas</td>
+<td>sim (R$ 3k/7,5k)</td>
+<td>sim (150/250 pedidos)</td>
+<td>sim (30 pedidos free)</td>
+</tr>
+<tr>
+<td>Recursos por área de trabalho</td>
+<td>sim (12 áreas)</td>
+<td>sim (9 áreas)</td>
+<td>sim (10 áreas)</td>
+</tr>
+<tr>
+<td>Reviews negativos minerados</td>
+<td>sem página no RA; apps 3,67★/4,76★</td>
+<td>765 reclamações RA + app 2,8★/1 mi+</td>
+<td>42 reclamações RA + docs</td>
+</tr>
+<tr>
+<td>Unit economics estimado</td>
+<td>sim</td>
+<td>sim</td>
+<td>sim</td>
+</tr>
+<tr>
+<td>Claim contradito encontrado</td>
+<td>&quot;0% comissão&quot; × 4%</td>
+<td>&quot;sem taxa por pedido&quot; × R$ 0,99 + %</td>
+<td>&quot;0% taxas&quot; × 3,49% + R$ 70</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="7-demanda">7. Demanda</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Indicador</th>
+<th>Valor</th>
+<th>Fonte/data</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Estabelecimentos de alimentação</td>
+<td>1,4 mi</td>
+<td>Abrasel, fev/2025</td>
+</tr>
+<tr>
+<td>Restaurantes no iFood</td>
+<td>380 mil</td>
+<td>iFood, 2025</td>
+</tr>
+<tr>
+<td>Pedidos no iFood</td>
+<td>120 mi/mês</td>
+<td>iFood, 2025</td>
+</tr>
+<tr>
+<td>Pedidos na Goomer</td>
+<td>10 mi/mês</td>
+<td>Goomer <span class="ev ev-B" title="Nível de evidência B">claim</span></td>
+</tr>
+<tr>
+<td>Clientes Anota</td>
+<td>6 mil (2022) → 43 mil (2026)</td>
+<td>imprensa + site <span class="ev ev-B" title="Nível de evidência B">claim</span> — <strong>7x em 4 anos</strong></td>
+</tr>
+<tr>
+<td>Clientes Goomer</td>
+<td>500 (2019) → 20 mil (2026)</td>
+<td>site <span class="ev ev-B" title="Nível de evidência B">claim</span> — 40x em 7 anos</td>
+</tr>
+<tr>
+<td>Downloads do app &quot;Gerenciador Anota AI&quot;</td>
+<td>1 mi+</td>
+<td>Google Play, 23/11/2026 <span class="ev ev-A" title="Nível de evidência A">verificado</span></td>
+</tr>
+<tr>
+<td>Penetração de SaaS pago</td>
+<td>~130 mil / 1,4 mi = <strong>9%</strong></td>
+<td><span class="ev ev-D" title="Nível de evidência D">estimativa</span></td>
+</tr>
+</tbody></table></div>
+<p><strong>Leitura:</strong> a demanda não está crescendo por &quot;digitalização&quot; genérica — está crescendo por <strong>migração de canal</strong>: o restaurante já vende no WhatsApp e quer parar de perder pedido. O mercado cresceu 7x em 4 anos no líder, mas ainda cobre &lt;10% dos estabelecimentos. <strong>Não é mercado saturando; é mercado com distribuição travada.</strong></p>
+<hr>
+<h2 id="8-regulacao-e-barreiras">8. Regulação e barreiras</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Tema</th>
+<th>Efeito</th>
+<th>Quem cumpre</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>NFC-e</strong> (estadual)</td>
+<td>obrigação fiscal; exige certificado, CSC, contingência, XML</td>
+<td>Brendi e Anota nativos; Goomer depende do PDV</td>
+</tr>
+<tr>
+<td><strong>Reforma tributária (IBS/CBS)</strong></td>
+<td>transição exige recálculo de tributação e classificação fiscal</td>
+<td>Brendi já anuncia preparação; Anota tem configurações de tributação; Goomer não</td>
+</tr>
+<tr>
+<td><strong>LGPD</strong></td>
+<td>dado de cliente, áudio, voz (biometria), pagamento</td>
+<td>Brendi tem cláusula de voz (risco alto); Anota e Goomer têm política, mas cadeia de operadores é longa</td>
+</tr>
+<tr>
+<td><strong>Política do WhatsApp/Meta</strong></td>
+<td>serviço em 24h é gratuito; template de marketing é cobrado (US$ 0,0625 no Brasil); disparo em massa fora de template viola política</td>
+<td>Brendi usa conexão não-oficial e admite ban; Anota segue a janela de 24h; Goomer usa WhatsApp Web em PC</td>
+</tr>
+<tr>
+<td><strong>PIX/BACEN</strong></td>
+<td>repasse, conta de pagamento, KYC</td>
+<td>via iFood Pago/Tuna/PSP; nenhuma das três é instituição financeira</td>
+</tr>
+<tr>
+<td><strong>Vigilância sanitária / cardápio</strong></td>
+<td>alérgenos, informação nutricional</td>
+<td>não é barreira de software; é obrigação do restaurante</td>
+</tr>
+</tbody></table></div>
+<p><strong>Barreira real:</strong> fiscal + pagamento. É o que transforma &quot;cardápio&quot; em &quot;sistema de gestão&quot; e o que aumenta o custo de troca. Quem não tem NFC-e nativo (Goomer) fica dependente do PDV; quem tem (Brendi, Anota) prende o cliente pelo histórico fiscal.</p>
+<hr>
+<h2 id="9-espaco-em-branco-a-escolha">9. Espaço em branco (a escolha)</h2>
+<p><strong>Escolho: o DRE de lucro real por canal e por prato, com dado fiscal e de repasse, vendido como produto — e crédito lastreado nele.</strong></p>
+<p>Por quê:</p>
+<ul>
+<li><strong>Brendi</strong> tem ficha técnica, CMV e ponto de equilíbrio, mas <strong>estima</strong> a comissão de marketplace (12% + 5,2%) e a própria doc admite que não é o valor exato. O DRE dela é bom, não é confiável.</li>
+<li><strong>Anota</strong> tem módulo financeiro, mas é lançamento manual com categorias — não reconcilia repasse, taxa e nota.</li>
+<li><strong>Goomer</strong> tem relatórios operacionais e nenhum fiscal.</li>
+<li>O dado que fecha a conta já existe: XML da NFC-e, extrato do PSP, fatura do marketplace, ficha técnica. Nenhum dos três cruza os quatro.</li>
+<li><strong>Crédito</strong> é a monetização que resolve o teto de R$ 300: quem vê o faturamento diário tem underwriting pronto. Nenhum dos três empresta (o iFood Pago é do dono da Anota, não da Anota).</li>
+</ul>
+<p><strong>O que o cliente compra:</strong> &quot;quanto eu lucro por prato, por canal e por dia — e quanto posso antecipar com base nisso&quot;. É a única promessa que o iFood não pode fazer sem canibalizar a própria comissão.</p>
+<p><strong>Segundo espaço (não escolhido):</strong> autoatendimento de mesa reaproveitando o cardápio (receita de salão a custo marginal zero). Goomer já é forte; atacar de frente é caro.</p>
+<hr>
+<h2 id="10-por-que-agora">10. Por que agora</h2>
+<ol>
+<li><strong>API oficial ficou viável para inbound.</strong> Mensagem de serviço (incluindo bot de IA) é <strong>gratuita</strong> na janela de 24h; só template de marketing é cobrado. O custo que justificava o QR não-oficial da Brendi existe apenas no disparo em massa — não no atendimento.</li>
+<li><strong>Custo de IA caiu a centavos.</strong> GPT-5 mini: US$ 0,25/M entrada e US$ 2,00/M saída → <strong>~R$ 0,014 por conversa</strong> de 6 turnos. Atender 600 conversas/mês custa ~R$ 8,60 por loja.</li>
+<li><strong>Fiscal ficou mais complexo, não menos.</strong> Reforma IBS/CBS em transição: quem tem NFC-e nativo ganha argumento de troca; quem depende de PDV fica exposto.</li>
+<li><strong>Consolidação deixou um vazio.</strong> iFood é dono da Anota; Goomer virou hardware/PDV. O restaurante que quer canal próprio <strong>independente</strong> tem pouca escolha — e a Brendi é a única independente com escala, mas cobra o preço da arbitragem (WhatsApp não-oficial).</li>
+<li><strong>Base 91% não digitalizada.</strong> 130 mil pagantes em 1,4 mi de estabelecimentos. O gargalo não é demanda, é distribuição — e distribuição por agência/PDV está provada.</li>
+</ol>
+<hr>
+<h2 id="11-quem-ganha-onde">11. Quem ganha onde</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Empresa</th>
+<th>Ganha em</th>
+<th>Perde em</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Brendi</strong></td>
+<td>escopo empilhado (IA + ads + fidelidade + fiscal) por R$ 120–300; canal de agência; percepção de serviço</td>
+<td>WhatsApp não-oficial; teto de R$ 300; conta grande; suporte humano caro</td>
+</tr>
+<tr>
+<td><strong>Anota</strong></td>
+<td>distribuição iFood; base 43k; pagamento integrado; catálogo de integrações</td>
+<td>conflito de interesse (dono é o marketplace); suporte (765 reclamações/6 meses, 63% resolvidas); app 2,8★; sem outbound</td>
+</tr>
+<tr>
+<td><strong>Goomer</strong></td>
+<td>salão/tablet/totem; integrações PDV; 10 anos de marca; 90% do share de tablet</td>
+<td>sem NFC-e; bot em PC Windows; IA fraca; hardware capex; docs paradas</td>
+</tr>
+</tbody></table></div>
+<p><strong>Veredito de posicionamento:</strong> o mercado tem três estratégias, não três produtos. Anota vende <strong>distribuição</strong>; Goomer vende <strong>equipamento e integração</strong>; Brendi vende <strong>operador</strong> (gente + IA + ads). O clone que vende <strong>resultado financeiro</strong> (lucro por prato/canal + crédito) não compete por feature com nenhum dos três — compete por confiança no número.</p>
+<hr>
+<h2 id="12-fontes-e-data-de-coleta">12. Fontes e data de coleta</h2>
+<ul>
+<li>Abrasel, <em>Bares &amp; Restaurantes</em> nº 161 (fev/2025): 1,4 mi de estabelecimentos.</li>
+<li>iFood institucional/relatório 2025 e página de planos (12% / 23%), consultados em 23/11/2026.</li>
+<li>Anota AI: site, <code>ajuda.anota.ai</code> (48 artigos), Termos de Uso v. 22/07/2026, Política de Privacidade, app <code>ai.anota.admin</code> no Google Play, Reclame Aqui (janela 01/05–31/10/2026), Startups.com.br (25/07/2022) e Mercado&amp;Consumo (27/07/2022).</li>
+<li>Goomer: site, <code>/planos</code> (promoção válida 3–30/11/2026), <code>ajuda.goomer.com.br</code> (258 páginas), Termos e Política, Reclame Aqui (mesma janela), InfoMoney (2021) e Brazil Journal (2023).</li>
+<li>Brendi: site, <code>ajuda.brendi.com.br</code> (103 páginas), Termos de Uso, bundle do painel, app stores, coleta de 23/11/2026.</li>
+<li>Câmbio: frankfurter.app, 23/11/2026 (R$ 5,9979).</li>
+</ul>
+<p><strong>Não verificado:</strong> TAM por fonte setorial paga (não há relatório público aberto); base real de clientes das três (só claim); churn/CAC/ARPU; número de lojas do OlaClick; participação exata do iFood na Anota.</p>
+c:["$","div",null,{"className":"shell doc-layout","children":[["$","aside",null,{"className":"doc-sidebar","aria-label":"Documentos do dossiê","children":[["$","$L4",null,{"className":"back-link","href":"/analise/cardapio-digital-brasil/","children":["← ","Canal próprio de pedidos para foodservice no Brasil"]}],["$","span",null,{"className":"eyebrow","children":"Documentos"}],["$","ol",null,{"children":[["$","li","00-mercado",{"className":"current","children":["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/00-mercado/","children":[["$","span",null,{"children":"01"}],"Mercado"]}]}],["$","li","01-brendi",{"className":"$undefined","children":["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/01-brendi/","children":[["$","span",null,{"children":"02"}],"Brendi"]}]}],["$","li","02-anota-ai",{"className":"$undefined","children":["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/02-anota-ai/","children":[["$","span",null,{"children":"03"}],"Anota AI"]}]}],["$","li","03-goomer",{"className":"$undefined","children":["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/03-goomer/","children":[["$","span",null,{"children":"04"}],"Goomer"]}]}],["$","li","04-tecnologia",{"className":"$undefined","children":["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/04-tecnologia/","children":[["$","span",null,{"children":"05"}],"Tecnologia"]}]}],["$","li","05-prompt-reconstrucao",{"className":"$undefined","children":["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/05-prompt-reconstrucao/","children":[["$","span",null,{"children":"06"}],"Prompt"]}]}]]}]]}],["$","div",null,{"className":"doc-main","children":[["$","nav",null,{"className":"breadcrumb","aria-label":"Trilha","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","span",null,{"aria-hidden":true,"children":"/"}],["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/","children":"Canal próprio de pedidos para foodservice no Brasil"}],["$","span",null,{"aria-hidden":true,"children":"/"}],["$","span",null,{"children":"Mercado"}]]}],["$","header",null,{"className":"doc-head","children":[["$","span",null,{"className":"eyebrow","children":["Mercado"," · documento ","01"," de"," ","06"]}],["$","h1",null,{"children":"Mercado — canal próprio de pedidos para foodservice no Brasil"}],["$","div",null,{"className":"meta-row","children":[["$","span",null,{"children":["3.134"," palavras"]}],["$","span",null,{"children":["~",15," min"]}],["$","span",null,{"children":["coleta em ","23/11/2026"]}]]}]]}],[["$","$L17",null,{}],["$","div",null,{"className":"reader-grid","children":[["$","article",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$18"}}],"$L19"]}]],"$L1a"]}]]}]
+19:["$","aside",null,{"className":"toc","aria-label":"Nesta página","children":[["$","span",null,{"className":"eyebrow","children":"Nesta página"}],["$","ol",null,{"children":[["$","li","1-categoria-e-fronteira",{"children":["$","a",null,{"href":"#1-categoria-e-fronteira","children":"1. Categoria e fronteira"}]}],["$","li","2-segmentacao",{"children":["$","a",null,{"href":"#2-segmentacao","children":"2. Segmentação"}]}],["$","li","3-tamanho",{"children":["$","a",null,{"href":"#3-tamanho","children":"3. Tamanho"}]}],["$","li","4-estrutura",{"children":["$","a",null,{"href":"#4-estrutura","children":"4. Estrutura"}]}],["$","li","5-arquitetura-de-preco-do-mercado",{"children":["$","a",null,{"href":"#5-arquitetura-de-preco-do-mercado","children":"5. Arquitetura de preço do mercado"}]}],["$","li","6-matriz-comparativa",{"children":["$","a",null,{"href":"#6-matriz-comparativa","children":"6. Matriz comparativa"}]}],["$","li","7-demanda",{"children":["$","a",null,{"href":"#7-demanda","children":"7. Demanda"}]}],["$","li","8-regulacao-e-barreiras",{"children":["$","a",null,{"href":"#8-regulacao-e-barreiras","children":"8. Regulação e barreiras"}]}],["$","li","9-espaco-em-branco-a-escolha",{"children":["$","a",null,{"href":"#9-espaco-em-branco-a-escolha","children":"9. Espaço em branco (a escolha)"}]}],["$","li","10-por-que-agora",{"children":["$","a",null,{"href":"#10-por-que-agora","children":"10. Por que agora"}]}],["$","li","11-quem-ganha-onde",{"children":["$","a",null,{"href":"#11-quem-ganha-onde","children":"11. Quem ganha onde"}]}],["$","li","12-fontes-e-data-de-coleta",{"children":["$","a",null,{"href":"#12-fontes-e-data-de-coleta","children":"12. Fontes e data de coleta"}]}]]}],["$","a",null,{"className":"toc-top","href":"#topo","children":"↑ voltar ao topo"}]]}]
+1a:["$","nav",null,{"className":"doc-pager","aria-label":"Navegação entre documentos","children":[["$","span",null,{}],["$","$L4",null,{"className":"next","href":"/analise/cardapio-digital-brasil/01-brendi/","children":[["$","span",null,{"className":"eyebrow","children":"próximo"}],["$","strong",null,{"children":["Brendi"," →"]}]]}]]}]
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+f:null
+15:[["$","title","0",{"children":"Mercado — Canal próprio de pedidos para foodservice no Brasil · Clone Anything"}],["$","meta","1",{"name":"description","content":"A categoria é \"canal próprio de pedidos\": software que dá ao restaurante um cardápio transacional (link, QR, tablet, totem), recebe o pedido, opera a cozinha e o pagamento, e devolve o cliente e o dado para o restaurante — em vez de entr…"}],["$","meta","2",{"name":"robots","content":"index, follow"}]]

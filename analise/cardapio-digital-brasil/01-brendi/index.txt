@@ -1,0 +1,519 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/08mika-44sn50.js"
+3:"/_next/static/chunks/1ed1wf-xv72in.js"
+4:I[22016,["$2","$3"],""]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+d:I[97367,["$2"],"OutletBoundary"]
+e:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$2"],"$10"]
+13:"MetadataBoundary"
+14:I[97367,["$2"],"$13"]
+16:I[68027,["$2"],"default",1]
+:HL["/_next/static/chunks/0-6bxzc7jnu34.css","style"]
+8:X
+b:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Lc",[["$","script","script-0",{"src":"/_next/static/chunks/1ed1wf-xv72in.js","async":true,"nonce":"$undefined"}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":false,"v":null}}]]
+a:[["children",{"s":{"n":"doc","t":"d","k":"01-brendi","s":[]},"h":66048,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Qb"}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"cardapio-digital-brasil","s":[]},"h":197120,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Qa"}]]
+7:[["children",{"s":"analise","h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Q9"}]]
+0:{"P":null,"c":["","analise","cardapio-digital-brasil","01-brendi",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0-6bxzc7jnu34.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/08mika-44sn50.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"pt-BR","children":["$","body",null,{"id":"topo","children":[["$","a",null,{"className":"skip-link","href":"#conteudo","children":"Pular para o conteúdo"}],["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"shell header-inner","children":[["$","$L4",null,{"href":"/","className":"brand","aria-label":"Clone Anything — início","children":[["$","span",null,{"className":"brand-mark","children":"CA"}],["$","span",null,{"className":"brand-text","children":[["$","strong",null,{"children":"Clone Anything"}],["$","small",null,{"children":"dossiês de engenharia reversa"}]]}]]}],["$","nav",null,{"className":"nav","aria-label":"Navegação principal","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","$L4",null,{"href":"/metodo/","children":"Método"}],["$","$L4",null,{"href":"/busca/","children":"Busca"}],["$","$L4",null,{"href":"/arquivo/","children":"Arquivo"}]]}]]}]}],["$","main",null,{"id":"conteudo","children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"shell page-head","children":[["$","span",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":["Esse documento ",["$","em",null,{"children":"não existe"}],"."]}],["$","p",null,{"className":"lede","children":"Pode ter sido renomeado, ou o dossiê ainda não foi publicado. O índice abaixo tem tudo o que está no ar."}],["$","div",null,{"className":"hero-actions","children":[["$","$L4",null,{"className":"button primary","href":"/","children":"Ver dossiês"}],["$","$L4",null,{"className":"button ghost","href":"/busca/","children":"Buscar"}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"shell footer-inner","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"Clone Anything"}],["$","p",null,{"className":"footer-line","children":"Engenharia reversa de negócios digitais. Toda afirmação carrega nível de evidência."}]]}],["$","div",null,{"className":"footer-meta","children":[["$","span",null,{"children":[1," dossiê(s)"]}],["$","span",null,{"children":[8," documentos"]}],["$","$L4",null,{"href":"/metodo/","children":"como eu analiso →"}]]}]]}]}]]}]}]]}],"p":false,"v":null},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L11",null,{"children":"$L12"}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0-6bxzc7jnu34.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"qXr7jav4uGHOOCp0Q-YQH"}
+17:I[81954,["$2","$3"],"Mermaid"]
+8:C
+18:T4a65,<p><strong>Coleta:</strong> 23/11/2026 · Fontes: site, <code>ajuda.brendi.com.br</code> (103 páginas), Termos de Uso, bundle Vue/Quasar, app stores, Reclame Aqui (sem página), busca web.
+Confiança global: <strong>alta</strong> (doc extensa + bundle + termos).</p>
+<hr>
+<h2 id="1-o-que-e-em-uma-frase-e-a-origem">1. O que é, em uma frase — e a origem</h2>
+<p>SaaS de <strong>canal próprio de delivery</strong> para restaurantes: cardápio com link próprio, IA conversacional no WhatsApp, disparos/fidelidade, gestor de pedidos, KDS, NFC-e e <strong>tráfego pago operado por gente</strong>.</p>
+<p>Fundada em 2020 em São José dos Campos por ex-alunos do ITA (CEO Daniel Frageri), CNPJ 37.593.578/0001-09. Aportes: R$ 650 mil (2022, com Locaweb) e US$ 6,6 mi (Propel). <span class="ev ev-A" title="Nível de evidência A">verificado</span></p>
+<p><strong>A origem é a chave:</strong> começou como <strong>agência de marketing de delivery</strong> (2021), quebrou em 2022 porque gerava tráfego sem atendimento que sustentasse, e renasceu em 2023 como IA no WhatsApp. <strong>[verificado no &quot;Sobre nós&quot;]</strong></p>
+<p>Consequências no produto:</p>
+<ul>
+<li>&quot;Tráfego pago&quot; é módulo nativo, não parceria;</li>
+<li>o canal de venda é <strong>agência/consultor</strong> (30% de comissão recorrente, 300+ parceiros);</li>
+<li>o discurso é de <strong>dor operacional</strong>, não de feature;</li>
+<li>o preço é ancorado no iFood, não no concorrente de software.</li>
+</ul>
+<blockquote>
+<p><strong>Detalhe societário não explicado:</strong> os apps na App Store estão sob <strong>FORMI QUALIFICAÇÃO PROFISSIONAL LTDA</strong>, não sob o CNPJ da Brendi. Pode ser conta de desenvolvedor de outra empresa do grupo. <strong>[não verificado]</strong></p>
+</blockquote>
+<hr>
+<h2 id="2-o-produto-real">2. O produto real</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Módulo</th>
+<th>O que faz</th>
+<th>Confiança</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Cardápio digital</td>
+<td>link/domínio próprio, Pix/cartão, agendamento, adicional, descrição por IA, importação de cardápio por IA</td>
+<td>alta</td>
+</tr>
+<tr>
+<td>Brenda (atendimento)</td>
+<td>IA 24h: texto, <strong>áudio, foto, figurinha</strong>; fecha pedido; escala humano; voz configurável</td>
+<td>alta</td>
+</tr>
+<tr>
+<td>Gestor de pedidos</td>
+<td>kanban (Em análise → A cobrar → Em preparo → Pronto → Em entrega → Finalizado) com cronômetro</td>
+<td>alta</td>
+</tr>
+<tr>
+<td>KDS</td>
+<td>tela de cozinha, fila, alerta de atraso</td>
+<td>alta</td>
+</tr>
+<tr>
+<td>Motoboys</td>
+<td>fila de despacho, zonas por polígono, acerto, app do entregador</td>
+<td>alta</td>
+</tr>
+<tr>
+<td>Retenção</td>
+<td>disparos em massa, recuperador de inativos, cupom, cashback, indique e ganhe</td>
+<td>alta</td>
+</tr>
+<tr>
+<td>Tráfego pago</td>
+<td>Meta/Google/iFood, criativos, ajuste semanal, aprovação do lojista</td>
+<td>alta</td>
+</tr>
+<tr>
+<td>Relatórios</td>
+<td>lucro por prato, CMV, caixa, faturamento por canal, UTM</td>
+<td>alta</td>
+</tr>
+<tr>
+<td>Fiscal</td>
+<td><strong>NFC-e nativo</strong>: certificado, CSC, numeração, recusa SEFAZ, classificação fiscal, XML, IBS/CBS</td>
+<td>alta</td>
+</tr>
+<tr>
+<td>Multi-loja</td>
+<td>subdomínio <code>multilojas</code>, papéis, sandbox</td>
+<td>alta</td>
+</tr>
+<tr>
+<td>Integrações</td>
+<td>iFood, 99Food, Keeta; Saipos, Colibri, Foody, Pick N Go, Glow; GA4/GTM/Pixel; API pública</td>
+<td>alta</td>
+</tr>
+</tbody></table></div>
+<p><strong>As 11 personas</strong> (Brenda, Anderson, Kleber, Hugo, Finn, Wilson, Gabriel, Rosi, Fred, Marta, Melissa) não são 11 IAs: são 11 <strong>superfícies de um sistema</strong>, cada uma com nome e uma promessa. Transforma lista de features em &quot;time que trabalha por você&quot; e justifica preço de serviço.</p>
+<p><strong>Cláusula 12 dos Termos:</strong> o cliente autoriza a coleta de amostras da própria voz para &quot;geração, personalização e operação de atendimentos automatizados por IA&quot;. Ou seja, a Brenda pode responder <strong>com a voz do dono</strong>. É o maior diferencial de percepção e o maior passivo de LGPD (dado biométrico).</p>
+<p><strong>aíChef:</strong> marca de entrada (app iOS, 4,76★ com 33 avaliações), funil para a Brendi, não empresa separada.</p>
+<hr>
+<h2 id="3-recursos-entregues-ao-cliente-final">3. Recursos entregues ao cliente final</h2>
+<h3 id="camada-1-o-restaurante-quem-paga">Camada 1 — o restaurante (quem paga)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Área de trabalho</th>
+<th>O que deixa de ser feito</th>
+<th>Maturidade</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Pedido e cozinha</td>
+<td>anotar em caderno, gritar pedido, perder atraso</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Salão</td>
+<td>comanda de papel, fechar conta no caixa</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Fiscal</td>
+<td>emitir nota em outro sistema, mandar XML ao contador</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Precificação</td>
+<td>calcular CMV em planilha, descobrir margem &quot;no achismo&quot;</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Atendimento</td>
+<td>responder WhatsApp manualmente, perder áudio/figurinha</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Recompra</td>
+<td>lembrar cliente inativo, montar cupom na mão</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Aquisição</td>
+<td>contratar agência, aprovar criativo, acompanhar Meta</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Entrega</td>
+<td>caderninho de motoboy, calcular zona</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Gestão</td>
+<td>montar DRE em planilha</td>
+<td>3 (DRE <strong>estima</strong> comissão de marketplace)</td>
+</tr>
+<tr>
+<td>Escala</td>
+<td>abrir loja com sistema separado</td>
+<td>3</td>
+</tr>
+</tbody></table></div>
+<p><strong>O recurso mais poderoso e o mais escondido:</strong> ficha técnica → margem de contribuição → <strong>ponto de equilíbrio em R$ e em pedidos/dia</strong>. Responde &quot;quantos pedidos preciso para não perder dinheiro&quot;. Nenhum marketplace entrega isso.</p>
+<p><strong>O hack mais criativo:</strong> <strong>Raspadinha</strong> — QR impresso na sacola de pedidos do iFood/99Food; o cliente raspa na tela e ganha produto grátis válido <strong>só no cardápio próprio</strong>. Converte cliente de marketplace com mecânica de jogo.</p>
+<h3 id="camada-2-o-consumidor-do-restaurante">Camada 2 — o consumidor do restaurante</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Recurso</th>
+<th>O que resolve</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Cardápio por link/QR</td>
+<td>pedir sem baixar app, sem cadastro</td>
+</tr>
+<tr>
+<td>Pagamento Pix/cartão</td>
+<td>não depender de troco</td>
+</tr>
+<tr>
+<td>Acompanhamento</td>
+<td>status do pedido no WhatsApp</td>
+</tr>
+<tr>
+<td>Cashback/fidelidade</td>
+<td>recompra com saldo</td>
+</tr>
+<tr>
+<td>Cupom/recuperação</td>
+<td>oferta quando para de responder</td>
+</tr>
+<tr>
+<td>Atendimento por áudio</td>
+<td>cliente manda áudio e é entendido</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="4-como-foi-construido">4. Como foi construído</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Camada</th>
+<th>Tecnologia</th>
+<th>Evidência</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Site</td>
+<td><strong>Astro 5.18.1</strong> estático atrás de <strong>Cloudflare</strong></td>
+<td>generator + headers</td>
+</tr>
+<tr>
+<td>Blog</td>
+<td>WordPress + plugin <strong>AI Growth Agent (SEO por IA v4.22.3)</strong></td>
+<td>HTML</td>
+</tr>
+<tr>
+<td>Docs</td>
+<td><strong>Mintlify</strong></td>
+<td><code>ajuda.brendi.com.br</code></td>
+</tr>
+<tr>
+<td>Painel</td>
+<td><strong>Vue 3 + Quasar + Vite</strong>, CDN próprio, code-splitting</td>
+<td>bundle</td>
+</tr>
+<tr>
+<td>Backend</td>
+<td><strong>Firebase Auth + Firestore + Cloud Functions</strong> em <code>us-central1</code> (projeto <code>brendi-app</code>)</td>
+<td>bundle</td>
+</tr>
+<tr>
+<td>IA</td>
+<td>SSE em <code>POST /brenda-agent/chat/stream/mine</code></td>
+<td>bundle</td>
+</tr>
+<tr>
+<td>Mapas</td>
+<td>Google Maps + <strong>Leaflet + Leaflet-Geoman</strong> (polígonos de entrega)</td>
+<td>bundle</td>
+</tr>
+<tr>
+<td>Observabilidade</td>
+<td>Sentry + PostHog + GA4 + GTM</td>
+<td>bundle</td>
+</tr>
+<tr>
+<td>Borda</td>
+<td>Cloudflare + <strong>nginx interno na 8080</strong> (vaza no sitemap)</td>
+<td>header</td>
+</tr>
+</tbody></table></div>
+<h3 id="a-decisao-de-arquitetura-mais-importante-e-a-mais-arriscada">A decisão de arquitetura mais importante — e a mais arriscada</h3>
+<p><strong>WhatsApp por QR Code (não-oficial).</strong> A doc diz textualmente: &quot;o WhatsApp pode restringir ou banir o número se a loja enviar muitas mensagens&quot;, e exige três confirmações do lojista (número aquecido, uso orgânico, ciência do risco). <span class="ev ev-A" title="Nível de evidência A">verificado</span></p>
+<p><strong>Por que:</strong> custo marginal zero por mensagem. Com 70 mi de atendimentos acumulados, é a diferença entre margem de software e margem de call center — e o que permite cobrar R$ 120.</p>
+<p><strong>O custo:</strong> o pior churn possível (perder o número) fica no cliente; e o modelo de <strong>disparo em massa</strong> é exatamente o que a Meta pune. Há conexão oficial em rollout parcial (&quot;Conexão rápida&quot;), o que confirma que eles sabem do risco.</p>
+<p><strong>O erro econômico:</strong> a API oficial <strong>não cobra mensagem de serviço</strong> (inbound, janela de 24h). O custo real só aparece no <strong>template de marketing</strong> (US$ 0,0625 ≈ R$ 0,38 no Brasil). Ou seja: o QR economiza no disparo, não no atendimento — e é no disparo que ele cria o risco de ban.</p>
+<hr>
+<h2 id="5-modelo-de-negocio">5. Modelo de negócio</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Camada</th>
+<th>Preço</th>
+<th>Fonte</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Mensalidade</td>
+<td>R$ 120 (≤R$ 3 mil GMV) · <strong>4%</strong> (R$ 3–7,5 mil) · R$ 300 (&gt;R$ 7,5 mil)</td>
+<td>doc de assinatura</td>
+</tr>
+<tr>
+<td>Pagamento online</td>
+<td><strong>R$ 0,40 + 0,5%</strong> por pedido; repasse D+1 após 12h</td>
+<td>doc</td>
+</tr>
+<tr>
+<td>Tráfego pago</td>
+<td><strong>R$ 60/semana</strong> de operação (≈R$ 240/mês) + mídia (100% anúncio)</td>
+<td>doc</td>
+</tr>
+<tr>
+<td>Carteira</td>
+<td>mensalidade debitada de saldo interno (float)</td>
+<td>doc</td>
+</tr>
+<tr>
+<td>Parceiros</td>
+<td><strong>30% de comissão recorrente</strong> nos primeiros meses; 300+ agências</td>
+<td>site</td>
+</tr>
+<tr>
+<td>Fred (gestão por IA)</td>
+<td><strong>cota semanal de ações</strong>; &quot;travar&quot; ou &quot;cobrar extra&quot;; plano de aceleração com orçamento</td>
+<td>doc</td>
+</tr>
+</tbody></table></div>
+<h3 id="preco-como-do-faturamento">Preço como % do faturamento</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>GMV/mês</th>
+<th>Mensalidade</th>
+<th>%</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>R$ 3.000</td>
+<td>R$ 120</td>
+<td>4,00%</td>
+</tr>
+<tr>
+<td>R$ 7.500</td>
+<td>R$ 300</td>
+<td>4,00%</td>
+</tr>
+<tr>
+<td>R$ 30.000</td>
+<td>R$ 300</td>
+<td>1,00%</td>
+</tr>
+<tr>
+<td>R$ 100.000</td>
+<td>R$ 300</td>
+<td>0,30%</td>
+</tr>
+</tbody></table></div>
+<p><strong>O claim contradito:</strong> &quot;0% de comissão&quot;. Entre R$ 3 mil e R$ 7,5 mil a cobrança é <strong>4% do faturamento</strong> — uma comissão com teto. É literalmente verdade que não há % por pedido no topo e na base; é economicamente falso que o preço não acompanha a venda.</p>
+<h3 id="unit-economics-estimativa">Unit economics <span class="ev ev-D" title="Nível de evidência D">estimativa</span></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Linha</th>
+<th>Cálculo</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Lojas</td>
+<td>9.500 <span class="ev ev-B" title="Nível de evidência B">claim</span></td>
+<td>—</td>
+</tr>
+<tr>
+<td>ARPU mensalidade</td>
+<td>~R$ 200</td>
+<td>R$ 1,9 mi/mês</td>
+</tr>
+<tr>
+<td>Ads ops</td>
+<td>20% das lojas × R$ 240</td>
+<td>R$ 456 mil/mês</td>
+</tr>
+<tr>
+<td>Pagamento</td>
+<td>30% de 50 mi pedidos × R$ 0,70</td>
+<td>~R$ 10 mi acumulados</td>
+</tr>
+<tr>
+<td><strong>Receita recorrente estimada</strong></td>
+<td></td>
+<td><strong>R$ 2,4–2,8 mi/mês (~R$ 30 mi/ano)</strong></td>
+</tr>
+<tr>
+<td>Custo de IA</td>
+<td>600 conversas × R$ 0,014</td>
+<td>~R$ 8,60/loja/mês = R$ 82 mil/mês</td>
+</tr>
+<tr>
+<td>Infra</td>
+<td>Firebase/Firestore + CDN + SSE</td>
+<td>~R$ 60–100 mil/mês</td>
+</tr>
+<tr>
+<td>Suporte humano</td>
+<td>Wilson 9h–0h, 7 dias</td>
+<td>~R$ 150–250 mil/mês</td>
+</tr>
+<tr>
+<td>Ads ops humano</td>
+<td>~20 pessoas</td>
+<td>~R$ 100–150 mil/mês</td>
+</tr>
+<tr>
+<td><strong>Margem bruta estimada</strong> (antes de comissão de parceiro e G&amp;A)</td>
+<td></td>
+<td><strong>65–75%</strong>; a comissão de 30% do parceiro pode consumir 20–30 pontos nos clientes vindos de agência</td>
+</tr>
+</tbody></table></div>
+<p><strong>CAC:</strong> pago em 30% recorrente ao parceiro → ~R$ 60/loja/mês. Payback em 4–5 meses se o churn for &lt;3%/mês. <strong>O modelo só fecha com churn baixo</strong> — e churn baixo depende de o WhatsApp não cair.</p>
+<hr>
+<h2 id="6-estrategia-de-aquisicao-o-que-copiar-amanha">6. Estratégia de aquisição (o que copiar amanhã)</h2>
+<ol>
+<li><strong>Ferramentas gratuitas como ímã:</strong> calculadora de taxa do iFood, comparativo iFood/99/Keeta, calculadora de CMV. Capturam quem pesquisa &quot;quanto o iFood leva&quot;.</li>
+<li><strong>SEO programático:</strong> 28 páginas, uma por dor (&quot;sistema para delivery&quot;, &quot;recuperador de clientes&quot;, &quot;fidelidade&quot;, &quot;cupom&quot;, &quot;disparos&quot;).</li>
+<li><strong>Blog com IA em escala</strong> (plugin de SEO) — custo marginal ~zero.</li>
+<li><strong>Páginas de comparação por concorrente</strong> — a arma do iFood usada contra o iFood.</li>
+<li><strong>Parceiros com 30% recorrente</strong> — CAC em receita futura, não em caixa.</li>
+<li><strong>Onboarding de 5 campos</strong> com qualificação embutida (faturamento, como conheceu).</li>
+<li><strong>Teste de 15 dias sem cartão</strong> + &quot;no ar em 15 minutos&quot;.</li>
+</ol>
+<p><strong>O que copiar amanhã:</strong> a calculadora de taxa do marketplace. É o conteúdo que captura o restaurante no exato momento em que ele descobre quanto paga ao iFood — e o único lead que já está com dor financeira.</p>
+<hr>
+<h2 id="7-riscos-estruturais">7. Riscos estruturais</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Risco</th>
+<th>Gravidade</th>
+<th>Prob.</th>
+<th>Por quê</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Banimento de WhatsApp</td>
+<td>Alta</td>
+<td>Alta</td>
+<td>conexão não-oficial + disparo em massa; a doc admite</td>
+</tr>
+<tr>
+<td>Migração para API oficial encarece o disparo</td>
+<td>Alta</td>
+<td>Média</td>
+<td>template de marketing custa por mensagem</td>
+</tr>
+<tr>
+<td>Teto de R$ 300</td>
+<td>Média</td>
+<td>Certa</td>
+<td>não monetiza conta grande; ARPU baixo</td>
+</tr>
+<tr>
+<td>Custo de suporte humano</td>
+<td>Média</td>
+<td>Alta</td>
+<td>promessa 9h–0h, 7 dias, em R$ 120</td>
+</tr>
+<tr>
+<td>LGPD/voz</td>
+<td>Média-alta</td>
+<td>Média</td>
+<td>biometria + IA + pagamento + WhatsApp não-oficial</td>
+</tr>
+<tr>
+<td>Dependência de Firebase</td>
+<td>Baixa-média</td>
+<td>Média</td>
+<td>Firestore caro em pico de pedidos</td>
+</tr>
+<tr>
+<td>Claims não auditáveis</td>
+<td>Baixa</td>
+<td>Certa</td>
+<td>9.500 lojas, R$ 2 bi, 70 mi atendimentos</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="8-fraquezas-exploraveis-com-evidencia">8. Fraquezas exploráveis (com evidência)</h2>
+<ol>
+<li><strong>WhatsApp não-oficial com risco admitido.</strong> Doc: &quot;pode restringir ou banir&quot;. → O clone usa API oficial e vende &quot;seu número não cai&quot; como feature.</li>
+<li><strong>&quot;0% comissão&quot; com faixa de 4%.</strong> → O clone mostra a conta real (R$ 300 = 4% na base) e cobra por resultado, não por faixa.</li>
+<li><strong>Teto de R$ 300 / conta grande sem produto.</strong> → O clone tem plano de rede + % sobre incremental.</li>
+<li><strong>DRE estima comissão de marketplace</strong> (12% + 5,2%, admitido na doc). → O clone importa a fatura real do iFood e entrega o único DRE confiável.</li>
+<li><strong>Fred trava quando a cota acaba</strong> (&quot;meu gestor parou de trabalhar&quot;). → O clone cobra % do incremental recuperado, sem cota.</li>
+<li><strong>Suporte humano caro e não escala</strong> com R$ 120. → O clone usa IA de primeira linha + base de conhecimento, e reserva humano para exceção.</li>
+</ol>
+<p>Não localizei página da Brendi no Reclame Aqui com o slug <code>brendi</code> (404). <strong>Isso não é prova de satisfação</strong> — é ausência de amostra; a base é pequena e o suporte é o principal custo.</p>
+<hr>
+<h2 id="9-o-que-copiar-o-que-nao-copiar">9. O que copiar / o que não copiar</h2>
+<p><strong>Copiar:</strong></p>
+<ul>
+<li>calculadora de taxa do marketplace como ímã de lead;</li>
+<li>ficha técnica → margem → ponto de equilíbrio;</li>
+<li>Raspadinha (QR na sacola do marketplace);</li>
+<li>canal de parceiros com recorrência;</li>
+<li>NFC-e nativo + XML para o contador;</li>
+<li>personas como organização de produto (não como tecnologia).</li>
+</ul>
+<p><strong>Não copiar:</strong></p>
+<ul>
+<li>WhatsApp por QR e disparo em massa;</li>
+<li>teto de R$ 300 sem plano de rede;</li>
+<li>DRE que estima comissão;</li>
+<li>promoção de &quot;0% comissão&quot; com faixa percentual;</li>
+<li>suporte humano 7 dias em plano de R$ 120;</li>
+<li>Firebase/Firestore para um domínio relacional (pedido, item, cupom, CMV).</li>
+</ul>
+<hr>
+<h2 id="10-veredito">10. Veredito</h2>
+<p><strong>Ganha</strong> onde o concorrente é fraco: escopo empilhado (IA + ads + fidelidade + fiscal) por R$ 120–300; canal de agência; percepção de serviço; NFC-e nativo.
+<strong>Perde</strong> onde o mercado é grande: conta grande (teto), compliance de WhatsApp (risco), custo de suporte (margem), e confiança do número (DRE estimado).</p>
+<p><strong>Lição para o clone:</strong> a Brendi prova que <strong>serviço vendido como software</strong> justifica preço no foodservice — e que o WhatsApp é o canal, não o produto. O clone não deve copiar o canal; deve copiar a <strong>empacotagem</strong> (pessoa + IA + resultado) e trocar a base técnica (API oficial + Postgres + fiscal via API).</p>
+<hr>
+<h2 id="11-o-que-nao-deu-para-verificar">11. O que não deu para verificar</h2>
+<ul>
+<li>Base real de 9.500 lojas, R$ 2 bi faturados, 70 mi atendimentos (claims).</li>
+<li>ARPU, churn, CAC, LTV.</li>
+<li>Qual LLM roda a Brenda (fica no servidor).</li>
+<li>Preço/cota do plano Fred (carregado por loja, não no HTML).</li>
+<li>Escopo e preço do aíChef.</li>
+<li>Estrutura societária FORMI × Brendi.</li>
+<li>Se há antecipação de repasse (não encontrada).</li>
+</ul>
+<p><strong>Como verificaria:</strong> pedido de demonstração com loja sandbox; captura do tráfego de <code>/brenda-agent/chat/stream</code> para inferir modelo; entrevista com 5 lojas; consulta ao CNPJ da FORMI.</p>
+c:["$","div",null,{"className":"shell doc-layout","children":[["$","aside",null,{"className":"doc-sidebar","aria-label":"Documentos do dossiê","children":[["$","$L4",null,{"className":"back-link","href":"/analise/cardapio-digital-brasil/","children":["← ","Canal próprio de pedidos para foodservice no Brasil"]}],["$","span",null,{"className":"eyebrow","children":"Documentos"}],["$","ol",null,{"children":[["$","li","00-mercado",{"className":"$undefined","children":["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/00-mercado/","children":[["$","span",null,{"children":"01"}],"Mercado"]}]}],["$","li","01-brendi",{"className":"current","children":["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/01-brendi/","children":[["$","span",null,{"children":"02"}],"Brendi"]}]}],["$","li","02-anota-ai",{"className":"$undefined","children":["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/02-anota-ai/","children":[["$","span",null,{"children":"03"}],"Anota AI"]}]}],["$","li","03-goomer",{"className":"$undefined","children":["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/03-goomer/","children":[["$","span",null,{"children":"04"}],"Goomer"]}]}],["$","li","04-tecnologia",{"className":"$undefined","children":["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/04-tecnologia/","children":[["$","span",null,{"children":"05"}],"Tecnologia"]}]}],["$","li","05-prompt-reconstrucao",{"className":"$undefined","children":["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/05-prompt-reconstrucao/","children":[["$","span",null,{"children":"06"}],"Prompt"]}]}]]}]]}],["$","div",null,{"className":"doc-main","children":[["$","nav",null,{"className":"breadcrumb","aria-label":"Trilha","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","span",null,{"aria-hidden":true,"children":"/"}],["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/","children":"Canal próprio de pedidos para foodservice no Brasil"}],["$","span",null,{"aria-hidden":true,"children":"/"}],["$","span",null,{"children":"Brendi"}]]}],["$","header",null,{"className":"doc-head","children":[["$","span",null,{"className":"eyebrow","children":["Brendi"," · documento ","02"," de"," ","06"]}],["$","h1",null,{"children":"Brendi — teardown (11 blocos)"}],["$","div",null,{"className":"meta-row","children":[["$","span",null,{"children":["2.373"," palavras"]}],["$","span",null,{"children":["~",11," min"]}],["$","span",null,{"children":["coleta em ","23/11/2026"]}]]}]]}],[["$","$L17",null,{}],["$","div",null,{"className":"reader-grid","children":[["$","article",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$18"}}],"$L19"]}]],"$L1a"]}]]}]
+19:["$","aside",null,{"className":"toc","aria-label":"Nesta página","children":[["$","span",null,{"className":"eyebrow","children":"Nesta página"}],["$","ol",null,{"children":[["$","li","1-o-que-e-em-uma-frase-e-a-origem",{"children":["$","a",null,{"href":"#1-o-que-e-em-uma-frase-e-a-origem","children":"1. O que é, em uma frase — e a origem"}]}],["$","li","2-o-produto-real",{"children":["$","a",null,{"href":"#2-o-produto-real","children":"2. O produto real"}]}],["$","li","3-recursos-entregues-ao-cliente-final",{"children":["$","a",null,{"href":"#3-recursos-entregues-ao-cliente-final","children":"3. Recursos entregues ao cliente final"}]}],["$","li","4-como-foi-construido",{"children":["$","a",null,{"href":"#4-como-foi-construido","children":"4. Como foi construído"}]}],["$","li","5-modelo-de-negocio",{"children":["$","a",null,{"href":"#5-modelo-de-negocio","children":"5. Modelo de negócio"}]}],["$","li","6-estrategia-de-aquisicao-o-que-copiar-amanha",{"children":["$","a",null,{"href":"#6-estrategia-de-aquisicao-o-que-copiar-amanha","children":"6. Estratégia de aquisição (o que copiar amanhã)"}]}],["$","li","7-riscos-estruturais",{"children":["$","a",null,{"href":"#7-riscos-estruturais","children":"7. Riscos estruturais"}]}],["$","li","8-fraquezas-exploraveis-com-evidencia",{"children":["$","a",null,{"href":"#8-fraquezas-exploraveis-com-evidencia","children":"8. Fraquezas exploráveis (com evidência)"}]}],["$","li","9-o-que-copiar-o-que-nao-copiar",{"children":["$","a",null,{"href":"#9-o-que-copiar-o-que-nao-copiar","children":"9. O que copiar / o que não copiar"}]}],["$","li","10-veredito",{"children":["$","a",null,{"href":"#10-veredito","children":"10. Veredito"}]}],["$","li","11-o-que-nao-deu-para-verificar",{"children":["$","a",null,{"href":"#11-o-que-nao-deu-para-verificar","children":"11. O que não deu para verificar"}]}]]}],["$","a",null,{"className":"toc-top","href":"#topo","children":"↑ voltar ao topo"}]]}]
+1a:["$","nav",null,{"className":"doc-pager","aria-label":"Navegação entre documentos","children":[["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/00-mercado/","children":[["$","span",null,{"className":"eyebrow","children":"anterior"}],["$","strong",null,{"children":["← ","Mercado"]}]]}],["$","$L4",null,{"className":"next","href":"/analise/cardapio-digital-brasil/02-anota-ai/","children":[["$","span",null,{"className":"eyebrow","children":"próximo"}],["$","strong",null,{"children":["Anota AI"," →"]}]]}]]}]
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+f:null
+15:[["$","title","0",{"children":"Brendi — Canal próprio de pedidos para foodservice no Brasil · Clone Anything"}],["$","meta","1",{"name":"description","content":"A categoria é \"canal próprio de pedidos\": software que dá ao restaurante um cardápio transacional (link, QR, tablet, totem), recebe o pedido, opera a cozinha e o pagamento, e devolve o cliente e o dado para o restaurante — em vez de entr…"}],["$","meta","2",{"name":"robots","content":"index, follow"}]]

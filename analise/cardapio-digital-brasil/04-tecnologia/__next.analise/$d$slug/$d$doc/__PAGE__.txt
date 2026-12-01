@@ -1,0 +1,720 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/08mika-44sn50.js"
+3:"/_next/static/chunks/1ed1wf-xv72in.js"
+4:I[22016,["$2","$3"],""]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+1a:"ViewportBoundary"
+1b:I[97367,["$2"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[97367,["$2"],"$1c"]
+1e:"$Sreact.suspense"
+:HL["/_next/static/chunks/0-6bxzc7jnu34.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"shell doc-layout","children":[["$","aside",null,{"className":"doc-sidebar","aria-label":"Documentos do dossiê","children":[["$","$L4",null,{"className":"back-link","href":"/analise/cardapio-digital-brasil/","children":["← ","Canal próprio de pedidos para foodservice no Brasil"]}],["$","span",null,{"className":"eyebrow","children":"Documentos"}],["$","ol",null,{"children":[["$","li","00-mercado",{"children":["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/00-mercado/","children":[["$","span",null,{"children":"01"}],"Mercado"]}]}],["$","li","01-brendi",{"children":["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/01-brendi/","children":[["$","span",null,{"children":"02"}],"Brendi"]}]}],["$","li","02-anota-ai",{"children":["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/02-anota-ai/","children":[["$","span",null,{"children":"03"}],"Anota AI"]}]}],["$","li","03-goomer",{"children":["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/03-goomer/","children":[["$","span",null,{"children":"04"}],"Goomer"]}]}],["$","li","04-tecnologia",{"className":"current","children":["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/04-tecnologia/","children":[["$","span",null,{"children":"05"}],"Tecnologia"]}]}],["$","li","05-prompt-reconstrucao",{"children":["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/05-prompt-reconstrucao/","children":[["$","span",null,{"children":"06"}],"Prompt"]}]}]]}]]}],["$","div",null,{"className":"doc-main","children":[["$","nav",null,{"className":"breadcrumb","aria-label":"Trilha","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","span",null,{"aria-hidden":true,"children":"/"}],["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/","children":"Canal próprio de pedidos para foodservice no Brasil"}],"$L11","$L12"]}],"$L13",["$L14","$L15"],"$L16"]}]]}],["$L17"],"$L18"]}],"p":"$@19","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"doc","t":"d","k":"04-tecnologia","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"cardapio-digital-brasil","s":[]},"h":196704,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"analise","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0-6bxzc7jnu34.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/08mika-44sn50.js","async":true}]],["$","html",null,{"lang":"pt-BR","children":["$","body",null,{"id":"topo","children":[["$","a",null,{"className":"skip-link","href":"#conteudo","children":"Pular para o conteúdo"}],["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"shell header-inner","children":[["$","$L4",null,{"href":"/","className":"brand","aria-label":"Clone Anything — início","children":[["$","span",null,{"className":"brand-mark","children":"CA"}],["$","span",null,{"className":"brand-text","children":[["$","strong",null,{"children":"Clone Anything"}],["$","small",null,{"children":"dossiês de engenharia reversa"}]]}]]}],["$","nav",null,{"className":"nav","aria-label":"Navegação principal","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","$L4",null,{"href":"/metodo/","children":"Método"}],["$","$L4",null,{"href":"/busca/","children":"Busca"}],["$","$L4",null,{"href":"/arquivo/","children":"Arquivo"}]]}]]}]}],["$","main",null,{"id":"conteudo","children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","div",null,{"className":"shell page-head","children":[["$","span",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":["Esse documento ",["$","em",null,{"children":"não existe"}],"."]}],["$","p",null,{"className":"lede","children":"Pode ter sido renomeado, ou o dossiê ainda não foi publicado. O índice abaixo tem tudo o que está no ar."}],["$","div",null,{"className":"hero-actions","children":[["$","$L4",null,{"className":"button primary","href":"/","children":"Ver dossiês"}],["$","$L4",null,{"className":"button ghost","href":"/busca/","children":"Buscar"}]]}]]}],[]]}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"shell footer-inner","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"Clone Anything"}],["$","p",null,{"className":"footer-line","children":"Engenharia reversa de negócios digitais. Toda afirmação carrega nível de evidência."}]]}],["$","div",null,{"className":"footer-meta","children":[["$","span",null,{"children":[1," dossiê(s)"]}],["$","span",null,{"children":[8," documentos"]}],["$","$L4",null,{"href":"/metodo/","children":"como eu analiso →"}]]}]]}]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Tecnologia — Canal próprio de pedidos para foodservice no Brasil · Clone Anything"}],["$","meta","1",{"name":"description","content":"A categoria é \"canal próprio de pedidos\": software que dá ao restaurante um cardápio transacional (link, QR, tablet, totem), recebe o pedido, opera a cozinha e o pagamento, e devolve o cliente e o dado para o restaurante — em vez de entr…"}],["$","meta","2",{"name":"robots","content":"index, follow"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$8"}},"a":"$@20","u":"$@21","b":"qXr7jav4uGHOOCp0Q-YQH"}
+22:I[81954,["$2","$3"],"Mermaid"]
+25:I[97367,["$2"],"OutletBoundary"]
+11:["$","span",null,{"aria-hidden":true,"children":"/"}]
+12:["$","span",null,{"children":"Tecnologia"}]
+13:["$","header",null,{"className":"doc-head","children":[["$","span",null,{"className":"eyebrow","children":["Tecnologia"," · documento ","05"," de"," ","06"]}],["$","h1",null,{"children":"Tecnologia — stack das 3, arquitetura de reconstrução, open source e custo"}],["$","div",null,{"className":"meta-row","children":[["$","span",null,{"children":["2.344"," palavras"]}],["$","span",null,{"children":["~",11," min"]}],["$","span",null,{"children":["coleta em ","23/11/2026"]}]]}]]}]
+14:["$","$L22",null,{}]
+23:T4e55,<p><strong>Verificação:</strong> 23/11/2026 · GitHub API (estrelas, último push, licença em <code>LICENSE</code>) · bundles · headers · docs.
+Licenças e atividade mudam; <strong>revalidar antes de adotar</strong>.</p>
+<hr>
+<h2 id="1-stack-verificada">1. Stack verificada</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Camada</th>
+<th>Brendi</th>
+<th>Anota AI</th>
+<th>Goomer</th>
+<th>Como verifiquei</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Site</td>
+<td>Astro 5.18.1 + Cloudflare</td>
+<td>Astro 7.0.2 + Cloudflare</td>
+<td><strong>PHP/Yii2</strong> + jQuery + Cloudflare</td>
+<td>generator, headers, <code>yii-assets</code></td>
+</tr>
+<tr>
+<td>Painel</td>
+<td><strong>Vue 3 + Quasar + Vite</strong></td>
+<td><strong>Angular + Module Federation</strong></td>
+<td><strong>React + Vite</strong></td>
+<td>bundles</td>
+</tr>
+<tr>
+<td>Backend</td>
+<td>Firebase (Auth, Firestore, Functions <code>us-central1</code>)</td>
+<td><strong>~40 microsserviços em Kubernetes</strong></td>
+<td>API própria (não exposta)</td>
+<td>hosts, bundle</td>
+</tr>
+<tr>
+<td>Banco</td>
+<td>Firestore (NoSQL)</td>
+<td>não exposto (provável Postgres/MySQL por serviço)</td>
+<td>não exposto</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Realtime</td>
+<td>SSE (<code>/brenda-agent/chat/stream</code>)</td>
+<td>WebSocket + Firebase RTDB</td>
+<td>não exposto</td>
+<td>bundle</td>
+</tr>
+<tr>
+<td>WhatsApp</td>
+<td><strong>QR não-oficial</strong> + oficial em rollout</td>
+<td><strong>oficial/reativo</strong> (janela 24h)</td>
+<td><strong>app Windows + WhatsApp Web</strong></td>
+<td>docs</td>
+</tr>
+<tr>
+<td>Pagamento</td>
+<td>PSP próprio + carteira</td>
+<td><strong>iFood Pago</strong> (Tuna alternativa)</td>
+<td><strong>Tuna Pagamentos</strong></td>
+<td>Termos/doc</td>
+</tr>
+<tr>
+<td>Fiscal</td>
+<td><strong>NFC-e nativo</strong></td>
+<td><strong>NFC-e nativo</strong></td>
+<td><strong>nenhum</strong> (PDV)</td>
+<td>docs</td>
+</tr>
+<tr>
+<td>Impressão</td>
+<td>app desktop próprio</td>
+<td>app/impressora</td>
+<td><strong>QZ Tray</strong></td>
+<td>docs</td>
+</tr>
+<tr>
+<td>Mapas</td>
+<td>Google + Leaflet/Geoman</td>
+<td>não exposto</td>
+<td>não exposto</td>
+<td>bundle</td>
+</tr>
+<tr>
+<td>Observabilidade</td>
+<td>Sentry + PostHog + GA4</td>
+<td><strong>Grafana Faro + Alloy</strong> + Sentry</td>
+<td>não exposto</td>
+<td>bundles</td>
+</tr>
+<tr>
+<td>Docs</td>
+<td>Mintlify (103)</td>
+<td>WordPress/Elementor (48)</td>
+<td>GitBook (258)</td>
+<td>sitemaps</td>
+</tr>
+</tbody></table></div>
+<h3 id="leitura">Leitura</h3>
+<ul>
+<li><strong>Brendi</strong> é a mais moderna no front (Vue/Quasar) e a mais frágil no dado (Firestore para domínio relacional).</li>
+<li><strong>Anota</strong> é a mais industrializada (K8s, 40 serviços, Faro), e a mais cara de operar.</li>
+<li><strong>Goomer</strong> é a mais legada (PHP no site) e a mais <strong>física</strong> (tablet/totem/Windows).</li>
+</ul>
+<hr>
+<h2 id="2-as-tres-decisoes-de-arquitetura-que-definem-custo-e-risco">2. As três decisões de arquitetura que definem custo e risco</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Empresa</th>
+<th>Decisão</th>
+<th>O que ganha</th>
+<th>O que paga</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Brendi</strong></td>
+<td>WhatsApp não-oficial + Firestore</td>
+<td>custo marginal zero de mensagem; velocidade</td>
+<td>risco de ban; custo de agregação (CMV/DRE) no NoSQL</td>
+</tr>
+<tr>
+<td><strong>Anota</strong></td>
+<td>Microsserviços + micro-frontends</td>
+<td>escala organizacional; billing isolado</td>
+<td>40 serviços para 43k lojas; custo fixo alto; latência</td>
+</tr>
+<tr>
+<td><strong>Goomer</strong></td>
+<td>Hardware + integração de PDV</td>
+<td>distribuição e defensabilidade no salão</td>
+<td>dependência do PDV; capex; sem fiscal; bot em PC</td>
+</tr>
+</tbody></table></div>
+<p><strong>Regra para o clone:</strong> nenhuma das três escolheu a arquitetura pelo cliente. A Brendi escolheu pelo custo, a Anota pela organização, a Goomer pelo canal. O clone deve escolher pelo <strong>dado</strong>: um modelo relacional que fecha a conta (pedido → item → insumo → CMV → imposto → repasse) vale mais que qualquer micro-frontend.</p>
+<hr>
+<h2 id="3-arquitetura-de-reconstrucao">3. Arquitetura de reconstrução</h2>
+<div class="mermaid-block"><pre class="mermaid">flowchart TB
+  subgraph Edge
+    CF[&quot;Cloudflare WAF/CDN&quot;]
+    WEB[&quot;Next.js: site, painel, cardápio&quot;]
+    API[&quot;NestJS: API modular&quot;]
+  end
+  subgraph Dados
+    PG[(&quot;Postgres 16 + RLS&lt;br/&gt;pedido, cardápio, fiscal, DRE&quot;)]
+    RD[(&quot;Redis: cache, rate limit&quot;)]
+    Q[&quot;BullMQ: filas, retry, DLQ&quot;]
+    OBJ[(&quot;S3: fotos, XML, PDF&quot;)]
+  end
+  subgraph Canais
+    WA[&quot;WhatsApp Cloud API oficial&quot;]
+    IF[&quot;iFood/99/Keeta OpenDelivery&quot;]
+    PSP[&quot;PSP: Pix/cartão/split&quot;]
+    FISC[&quot;API fiscal: Focus/PlugNotas&quot;]
+    PRINT[&quot;Agente local ESC/POS (Tauri)&quot;]
+  end
+  subgraph IA
+    ORQ[&quot;Orquestrador: intenção, tools, guardrails&quot;]
+    LLM[&quot;LLM small: GPT-5 mini&quot;]
+    VEC[(&quot;pgvector: cardápio, políticas&quot;)]
+  end
+  subgraph Observabilidade
+    OTEL[&quot;OpenTelemetry&quot;]
+    GRAF[&quot;Grafana/Loki/Tempo&quot;]
+    PH[&quot;PostHog&quot;]
+  end
+  CF --&gt; WEB --&gt; API
+  API --&gt; PG
+  API --&gt; RD
+  API --&gt; Q
+  API --&gt; OBJ
+  API &lt;--&gt; WA
+  API &lt;--&gt; IF
+  API &lt;--&gt; PSP
+  API &lt;--&gt; FISC
+  API &lt;--&gt; PRINT
+  API --&gt; ORQ --&gt; LLM
+  ORQ --&gt; VEC
+  ORQ --&gt; PG
+  API --&gt; OTEL --&gt; GRAF
+  WEB --&gt; PH
+</pre></div>
+<p><strong>Justificativa de cada bloco:</strong></p>
+<ul>
+<li><strong>Postgres com RLS</strong> em vez de Firestore: o negócio é relacional (loja → pedido → item → insumo → ficha técnica → imposto → repasse) e o diferencial é agregação. RLS resolve multi-tenant sem schema por cliente.</li>
+<li><strong>Monólito modular</strong> (NestJS) em vez de 40 serviços: o volume de 1k–10k lojas não justifica malha; o módulo de billing e o de pedido podem ser extraídos depois.</li>
+<li><strong>WhatsApp Cloud API direto</strong> (sem BSP): mensagem de serviço é gratuita na janela de 24h; template de marketing é cobrado por mensagem. O gateway abstrai provedor para não travar em um BSP.</li>
+<li><strong>Fila com outbox</strong>: pedido, webhook e nota não podem perder evento; BullMQ com retry + DLQ e <code>idempotency_key</code> por evento.</li>
+<li><strong>Fiscal via API</strong> (Focus NFe/PlugNotas/eNotas): certificado, CSC, contingência e reforma são commodity regulada; construir é dívida.</li>
+<li><strong>Agente local de impressão</strong> (Tauri/Go) falando ESC/POS por USB/rede: evita QZ Tray (GPL/comercial) e funciona sem navegador.</li>
+<li><strong>IA com tools</strong> (consultar cardápio, criar pedido, checar status): o bot não &quot;conversa&quot;, ele executa. Guardrails para preço, alergênico e desconto.</li>
+</ul>
+<hr>
+<h2 id="4-mapa-open-source-por-capacidade">4. Mapa open source por capacidade</h2>
+<p>Verificado em 23/11/2026. <code>push</code> = último commit. Licença lida no arquivo <code>LICENSE</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Capacidade</th>
+<th>Candidato</th>
+<th>Licença</th>
+<th>Stars / push</th>
+<th>Veredito</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>WhatsApp oficial</td>
+<td><strong>Meta Cloud API</strong> (não é OSS)</td>
+<td>contrato Meta</td>
+<td>—</td>
+<td><strong>usar direto</strong> (sem BSP)</td>
+</tr>
+<tr>
+<td>WhatsApp não-oficial</td>
+<td>Evolution API</td>
+<td>Apache 2.0 <strong>+ atribuição obrigatória</strong></td>
+<td>10.178 / 2026-11-23</td>
+<td>usar com fork e aviso; <strong>nunca</strong> como core</td>
+</tr>
+<tr>
+<td>WhatsApp não-oficial</td>
+<td>Baileys</td>
+<td>MIT</td>
+<td>11.706 / 2026-11-22</td>
+<td><strong>só fallback/importação</strong>; risco de ban</td>
+</tr>
+<tr>
+<td>Atendimento humano</td>
+<td>Chatwoot</td>
+<td>MIT + enterprise (open core)</td>
+<td>40.420 / 2026-11-23</td>
+<td>usar (edição community)</td>
+</tr>
+<tr>
+<td>Bot de fluxo</td>
+<td>Typebot</td>
+<td><strong>FSL-1.1</strong> (não é OSI; vira Apache em 2 anos)</td>
+<td>10.644 / 2026-11-07</td>
+<td><strong>evitar</strong> em produto concorrente</td>
+</tr>
+<tr>
+<td>Orquestração de IA</td>
+<td>LangGraph</td>
+<td>MIT</td>
+<td>45.309 / 2026-11-23</td>
+<td>usar</td>
+</tr>
+<tr>
+<td>Gateway de LLM</td>
+<td>LiteLLM</td>
+<td>MIT + enterprise</td>
+<td>63.773 / 2026-11-23</td>
+<td>usar (community)</td>
+</tr>
+<tr>
+<td>Plataforma de IA</td>
+<td>Dify</td>
+<td>Apache modificado: <strong>proíbe multi-tenant sem licença</strong></td>
+<td>161.750 / 2026-11-23</td>
+<td><strong>evitar</strong> (ou licenciar)</td>
+</tr>
+<tr>
+<td>Vetorial</td>
+<td>pgvector</td>
+<td>PostgreSQL license</td>
+<td>23.788 / 2026-11-23</td>
+<td>usar (já no Postgres)</td>
+</tr>
+<tr>
+<td>Auth</td>
+<td>Better Auth</td>
+<td>MIT</td>
+<td>30.845 / 2026-11-23</td>
+<td>usar</td>
+</tr>
+<tr>
+<td>BaaS</td>
+<td>Supabase (self-host)</td>
+<td>Apache 2.0</td>
+<td>115.383 / 2026-11-23</td>
+<td>usar só como infra, não como produto</td>
+</tr>
+<tr>
+<td>Backend</td>
+<td>NestJS</td>
+<td>MIT</td>
+<td>77.228 / 2026-11-23</td>
+<td>usar</td>
+</tr>
+<tr>
+<td>Backend</td>
+<td>Fastify</td>
+<td>MIT</td>
+<td>37.455 / 2026-11-23</td>
+<td>usar em serviços leves</td>
+</tr>
+<tr>
+<td>Painel admin</td>
+<td>Refine</td>
+<td>MIT</td>
+<td>36.067 / 2026-09-10</td>
+<td>usar</td>
+</tr>
+<tr>
+<td>Billing/medição</td>
+<td>Lago</td>
+<td><strong>AGPL-3.0</strong></td>
+<td>10.914 / 2026-11-19</td>
+<td>evitar se não publicar fonte; alternativa: in-house</td>
+</tr>
+<tr>
+<td>Pagamento</td>
+<td>Hyperswitch</td>
+<td>Apache 2.0</td>
+<td>45.876 / 2026-11-23</td>
+<td>usar como roteador (opcional)</td>
+</tr>
+<tr>
+<td>Fiscal BR</td>
+<td>NFePHP (<code>sped-nfe</code>)</td>
+<td><strong>LGPL-3.0</strong></td>
+<td>1.635 / 2026-11-13</td>
+<td>usar como biblioteca/referência; API comercial no core</td>
+</tr>
+<tr>
+<td>Impressão</td>
+<td>QZ Tray</td>
+<td>GPLv3/comercial (repo não localizado)</td>
+<td>—</td>
+<td><strong>evitar</strong>; agente próprio ESC/POS</td>
+</tr>
+<tr>
+<td>Filas</td>
+<td>BullMQ</td>
+<td>MIT</td>
+<td>9.625 / 2026-11-23</td>
+<td>usar</td>
+</tr>
+<tr>
+<td>Workflow durável</td>
+<td>Temporal</td>
+<td>MIT</td>
+<td>24.571 / 2026-11-23</td>
+<td>usar se houver fluxo longo (crédito, cobrança)</td>
+</tr>
+<tr>
+<td>Busca</td>
+<td>Meilisearch</td>
+<td>MIT + EE (BSL)</td>
+<td>59.977 / 2026-11-23</td>
+<td>usar core; não usar EE</td>
+</tr>
+<tr>
+<td>Mapas</td>
+<td>MapLibre GL</td>
+<td>BSD-3</td>
+<td>12.161 / 2026-11-23</td>
+<td>usar</td>
+</tr>
+<tr>
+<td>Rotas</td>
+<td>OSRM</td>
+<td>BSD-2</td>
+<td>8.239 / 2026-11-22</td>
+<td>usar</td>
+</tr>
+<tr>
+<td>Feature flag</td>
+<td>Unleash</td>
+<td><strong>AGPL-3.0</strong></td>
+<td>14.337 / 2026-11-23</td>
+<td>evitar; flag em Postgres resolve</td>
+</tr>
+<tr>
+<td>Analytics</td>
+<td>PostHog</td>
+<td>MIT + EE</td>
+<td>41.050 / 2026-11-23</td>
+<td>usar cloud/self-host community</td>
+</tr>
+<tr>
+<td>Realtime</td>
+<td>Soketi</td>
+<td><strong>AGPL-3.0</strong>, push 2025-03 (parado)</td>
+<td>5.635</td>
+<td><strong>evitar</strong> (licença + estagnação)</td>
+</tr>
+<tr>
+<td>Docs</td>
+<td>Starlight</td>
+<td>MIT</td>
+<td>9.643 / 2026-11-23</td>
+<td>usar</td>
+</tr>
+</tbody></table></div>
+<h3 id="bandeiras-vermelhas-que-importam">Bandeiras vermelhas que importam</h3>
+<ul>
+<li><strong>Dify</strong>: &quot;you may not use the Dify source code to operate a multi-tenant environment&quot; — um SaaS de restaurante é multi-tenant. <strong>Não usar sem licença comercial.</strong></li>
+<li><strong>Typebot</strong>: FSL restringe uso competitivo por 2 anos. <strong>Não usar</strong> em produto que compete com a Typebot (é o caso).</li>
+<li><strong>Evolution API</strong>: exige aviso visível de que usa Evolution. Custo baixo, mas é obrigação legal.</li>
+<li><strong>Lago/Unleash/Soketi</strong>: AGPL. Se servir por API modificada, precisa publicar o fonte <strong>do serviço</strong>. Para o clone, in-house ou MIT.</li>
+<li><strong>QZ Tray</strong>: GPL no cliente desktop + licença comercial para assinatura. Evitar.</li>
+</ul>
+<hr>
+<h2 id="5-build-vs-buy">5. Build vs buy</h2>
+<p>Regra: <strong>diferencial → construir; commodity → OSS self-hosted; regulado → comprar API.</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Bloco</th>
+<th>Decisão</th>
+<th>Por quê</th>
+<th>Custo mensal estimado</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Cardápio/pedido/KDS</td>
+<td><strong>construir</strong></td>
+<td>é o produto</td>
+<td>—</td>
+</tr>
+<tr>
+<td>DRE/lucro por prato</td>
+<td><strong>construir</strong></td>
+<td>é o diferencial</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Orquestração de IA</td>
+<td><strong>construir</strong> (LangGraph + LiteLLM)</td>
+<td>tom, tools, guardrails</td>
+<td>US$ 20–100</td>
+</tr>
+<tr>
+<td>WhatsApp</td>
+<td><strong>comprar</strong> (Meta direto)</td>
+<td>política e uptime</td>
+<td>por mensagem</td>
+</tr>
+<tr>
+<td>Fiscal</td>
+<td><strong>comprar</strong> (Focus/PlugNotas)</td>
+<td>certificado, SEFAZ, reforma</td>
+<td>R$ 0,10–0,30/nota</td>
+</tr>
+<tr>
+<td>Pagamento</td>
+<td><strong>comprar</strong> (PSP: Stripe/Mercado Pago/Pagar.me)</td>
+<td>PCI, antifraude, Pix</td>
+<td>% por transação</td>
+</tr>
+<tr>
+<td>Crédito</td>
+<td><strong>comprar</strong> (parceiro financeiro)</td>
+<td>regulação BACEN</td>
+<td>% do spread</td>
+</tr>
+<tr>
+<td>Busca</td>
+<td><strong>OSS</strong> (Meilisearch)</td>
+<td>commodity</td>
+<td>R$ 100–500</td>
+</tr>
+<tr>
+<td>Mapas/rotas</td>
+<td><strong>OSS</strong> (MapLibre/OSRM)</td>
+<td>commodity</td>
+<td>R$ 100–300</td>
+</tr>
+<tr>
+<td>Observabilidade</td>
+<td><strong>OSS + SaaS</strong> (OTel/Grafana/PostHog)</td>
+<td>commodity</td>
+<td>R$ 0–4.000</td>
+</tr>
+<tr>
+<td>Impressão</td>
+<td><strong>construir agente</strong></td>
+<td>QZ é GPL; agente é simples</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Auth</td>
+<td><strong>OSS</strong> (Better Auth)</td>
+<td>commodity</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Billing/medição</td>
+<td><strong>construir</strong> (é simples com Stripe)</td>
+<td>Lago é AGPL</td>
+<td>—</td>
+</tr>
+</tbody></table></div>
+<p><strong>Custo de referência do fiscal:</strong> ~R$ 0,15/nota. Uma loja com 600 pedidos/mês = R$ 90/mês — <strong>75% da mensalidade de R$ 120</strong>. Isso precisa estar no plano: ou repassa por nota, ou inclui só até um limite.</p>
+<hr>
+<h2 id="6-custo-de-infra">6. Custo de infra</h2>
+<p>Premissas: 1 loja = 600 conversas/mês, 250 pedidos, 30% online; IA a R$ 0,014/conversa; template de marketing R$ 0,375 (4 campanhas/mês × 30% da base); serviço inbound = R$ 0.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>100 lojas</th>
+<th>1.000 lojas</th>
+<th>10.000 lojas</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Compute (app/worker)</td>
+<td>R$ 600</td>
+<td>R$ 3.000</td>
+<td>R$ 18.000</td>
+</tr>
+<tr>
+<td>Postgres gerenciado</td>
+<td>R$ 400</td>
+<td>R$ 1.800</td>
+<td>R$ 7.000</td>
+</tr>
+<tr>
+<td>Redis</td>
+<td>R$ 100</td>
+<td>R$ 400</td>
+<td>R$ 1.500</td>
+</tr>
+<tr>
+<td>Storage (fotos/XML)</td>
+<td>R$ 50</td>
+<td>R$ 300</td>
+<td>R$ 2.000</td>
+</tr>
+<tr>
+<td>Observabilidade</td>
+<td>R$ 0</td>
+<td>R$ 800</td>
+<td>R$ 4.000</td>
+</tr>
+<tr>
+<td><strong>Fixo</strong></td>
+<td><strong>R$ 1.150</strong></td>
+<td><strong>R$ 6.300</strong></td>
+<td><strong>R$ 32.500</strong></td>
+</tr>
+<tr>
+<td>IA</td>
+<td>R$ 840</td>
+<td>R$ 8.400</td>
+<td>R$ 84.000</td>
+</tr>
+<tr>
+<td>WhatsApp marketing</td>
+<td>R$ 45</td>
+<td>R$ 450</td>
+<td>R$ 4.500</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>R$ 2.035</strong></td>
+<td><strong>R$ 15.150</strong></td>
+<td><strong>R$ 121.000</strong></td>
+</tr>
+<tr>
+<td><strong>Por loja</strong></td>
+<td><strong>R$ 20,35</strong></td>
+<td><strong>R$ 15,15</strong></td>
+<td><strong>R$ 12,10</strong></td>
+</tr>
+<tr>
+<td>% da receita (R$ 200/loja)</td>
+<td>10,2%</td>
+<td>7,6%</td>
+<td>6,1%</td>
+</tr>
+</tbody></table></div>
+<p><strong>Custo marginal do recurso central:</strong></p>
+<ul>
+<li><strong>conversa de IA:</strong> R$ 0,014 (6 turnos, GPT-5 mini, ~2.400 tokens in / 900 out);</li>
+<li><strong>mensagem de serviço no WhatsApp:</strong> R$ 0 (janela de 24h);</li>
+<li><strong>template de marketing:</strong> R$ 0,375 — <strong>27x</strong> o custo de uma conversa;</li>
+<li><strong>nota fiscal:</strong> R$ 0,15.</li>
+</ul>
+<p><strong>Conclusão:</strong> o custo não está no atendimento; está no <strong>disparo</strong>. Bundlar disparo ilimitado quebra a margem. O clone deve vender disparo como crédito (ex.: 1.000 templates inclusos, excedente R$ 0,45).</p>
+<hr>
+<h2 id="7-riscos-tecnicos">7. Riscos técnicos</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Risco</th>
+<th>Efeito</th>
+<th>Mitigação</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Política do WhatsApp</strong></td>
+<td>número bloqueado, perda de canal</td>
+<td>API oficial, opt-in, template aprovado, teto diário, fallback SMS/e-mail</td>
+</tr>
+<tr>
+<td><strong>Fiscal</strong></td>
+<td>nota rejeitada, cliente parado</td>
+<td>API especializada + fila + contingência + monitor de SEFAZ</td>
+</tr>
+<tr>
+<td><strong>Pagamento</strong></td>
+<td>repasse errado, chargeback</td>
+<td>PSP com split, conciliação diária, idempotência</td>
+</tr>
+<tr>
+<td><strong>Custo de LLM</strong></td>
+<td>margem some em loja grande</td>
+<td>modelo small + cache + limite por loja + handoff humano</td>
+</tr>
+<tr>
+<td><strong>Acesso à API do iFood</strong></td>
+<td>integração quebra sem aviso</td>
+<td>OpenDelivery + contrato + monitor + fallback manual</td>
+</tr>
+<tr>
+<td><strong>Multi-tenant</strong></td>
+<td>vazamento entre lojas</td>
+<td>RLS + <code>tenant_id</code> em toda query + teste de isolamento</td>
+</tr>
+<tr>
+<td><strong>LGPD/voz</strong></td>
+<td>passivo</td>
+<td>não clonar voz por padrão; consentimento explícito; retenção curta</td>
+</tr>
+<tr>
+<td><strong>Licença OSS</strong></td>
+<td>obrigação de publicar fonte</td>
+<td>matriz de licenças no CI; evitar AGPL/FSL no core</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="8-sequencia-de-construcao-12-semanas">8. Sequência de construção (12 semanas)</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Semanas</th>
+<th>Entrega</th>
+<th>Pode ficar manual</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1–2</td>
+<td>esqueleto, auth, multi-tenant (RLS), billing (Stripe/PSP), catálogo</td>
+<td>cobrança, suporte</td>
+</tr>
+<tr>
+<td>3–6</td>
+<td>cardápio, pedido, KDS, impressão, cupom, taxa de entrega</td>
+<td>integração iFood (planilha)</td>
+</tr>
+<tr>
+<td>7–9</td>
+<td>WhatsApp oficial + IA com tools + handoff</td>
+<td>campanha de marketing (lista manual)</td>
+</tr>
+<tr>
+<td>10–12</td>
+<td>fiscal (API), DRE/lucro por prato, relatórios, importação de fatura</td>
+<td>crédito (parceiro)</td>
+</tr>
+</tbody></table></div>
+<p><strong>Marco de demo (5 min):</strong> loja seed → pedido por WhatsApp com áudio → cozinha/KDS → pagamento Pix → nota emitida → DRE mostra lucro por prato e por canal → disparo de recuperação com opt-in e custo.</p>
+<p><strong>O que não construir no MVP:</strong> totem, tablet, frota própria, crédito, marketplace próprio, voz clonada.</p>
+<hr>
+<h2 id="9-o-que-nao-deu-para-verificar">9. O que não deu para verificar</h2>
+<ul>
+<li>Banco real de cada uma (Firestore é confirmado na Brendi; Anota e Goomer não expõem).</li>
+<li>Se a Anota usa Cloud API direto ou BSP (o comportamento documentado é de API oficial, mas não há declaração).</li>
+<li>Biblioteca do atendente da Goomer (Baileys, WPPConnect ou automação de navegador).</li>
+<li>Custo real de infra das três; todos os números de custo são estimativa por preço público de nuvem.</li>
+<li>Licença do QZ Tray no momento da leitura (repositório não localizado na API do GitHub).</li>
+<li>Preço de hardware (totem/tablet) da Goomer.</li>
+</ul>
+<p><strong>Como verificaria:</strong> teste de carga em staging próprio; captura de tráfego do atendente em VM Windows; orçamento de nuvem com 3 provedores; consulta ao fornecedor QZ.</p>
+15:["$","div",null,{"className":"reader-grid","children":[["$","article",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$23"}}],"$L24"]}]
+16:["$","nav",null,{"className":"doc-pager","aria-label":"Navegação entre documentos","children":[["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/03-goomer/","children":[["$","span",null,{"className":"eyebrow","children":"anterior"}],["$","strong",null,{"children":["← ","Goomer"]}]]}],["$","$L4",null,{"className":"next","href":"/analise/cardapio-digital-brasil/05-prompt-reconstrucao/","children":[["$","span",null,{"className":"eyebrow","children":"próximo"}],["$","strong",null,{"children":["Prompt"," →"]}]]}]]}]
+17:["$","script","script-0",{"src":"/_next/static/chunks/1ed1wf-xv72in.js","async":true}]
+18:["$","$L25",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
+8:300
+24:["$","aside",null,{"className":"toc","aria-label":"Nesta página","children":[["$","span",null,{"className":"eyebrow","children":"Nesta página"}],["$","ol",null,{"children":[["$","li","1-stack-verificada",{"children":["$","a",null,{"href":"#1-stack-verificada","children":"1. Stack verificada"}]}],["$","li","2-as-tres-decisoes-de-arquitetura-que-definem-custo-e-risco",{"children":["$","a",null,{"href":"#2-as-tres-decisoes-de-arquitetura-que-definem-custo-e-risco","children":"2. As três decisões de arquitetura que definem custo e risco"}]}],["$","li","3-arquitetura-de-reconstrucao",{"children":["$","a",null,{"href":"#3-arquitetura-de-reconstrucao","children":"3. Arquitetura de reconstrução"}]}],["$","li","4-mapa-open-source-por-capacidade",{"children":["$","a",null,{"href":"#4-mapa-open-source-por-capacidade","children":"4. Mapa open source por capacidade"}]}],["$","li","5-build-vs-buy",{"children":["$","a",null,{"href":"#5-build-vs-buy","children":"5. Build vs buy"}]}],["$","li","6-custo-de-infra",{"children":["$","a",null,{"href":"#6-custo-de-infra","children":"6. Custo de infra"}]}],["$","li","7-riscos-tecnicos",{"children":["$","a",null,{"href":"#7-riscos-tecnicos","children":"7. Riscos técnicos"}]}],["$","li","8-sequencia-de-construcao-12-semanas",{"children":["$","a",null,{"href":"#8-sequencia-de-construcao-12-semanas","children":"8. Sequência de construção (12 semanas)"}]}],["$","li","9-o-que-nao-deu-para-verificar",{"children":["$","a",null,{"href":"#9-o-que-nao-deu-para-verificar","children":"9. O que não deu para verificar"}]}]]}],["$","a",null,{"className":"toc-top","href":"#topo","children":"↑ voltar ao topo"}]]}]
+26:null
+21:true
+8:C
+20:0
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1f:"$undefined"
+19:"$undefined"

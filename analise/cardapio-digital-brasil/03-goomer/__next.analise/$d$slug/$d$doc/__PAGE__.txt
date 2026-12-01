@@ -1,0 +1,506 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/08mika-44sn50.js"
+3:"/_next/static/chunks/1ed1wf-xv72in.js"
+4:I[22016,["$2","$3"],""]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+19:"ViewportBoundary"
+1a:I[97367,["$2"],"$19"]
+1b:"MetadataBoundary"
+1c:I[97367,["$2"],"$1b"]
+1d:"$Sreact.suspense"
+:HL["/_next/static/chunks/0-6bxzc7jnu34.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"shell doc-layout","children":[["$","aside",null,{"className":"doc-sidebar","aria-label":"Documentos do dossiê","children":[["$","$L4",null,{"className":"back-link","href":"/analise/cardapio-digital-brasil/","children":["← ","Canal próprio de pedidos para foodservice no Brasil"]}],["$","span",null,{"className":"eyebrow","children":"Documentos"}],["$","ol",null,{"children":[["$","li","00-mercado",{"children":["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/00-mercado/","children":[["$","span",null,{"children":"01"}],"Mercado"]}]}],["$","li","01-brendi",{"children":["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/01-brendi/","children":[["$","span",null,{"children":"02"}],"Brendi"]}]}],["$","li","02-anota-ai",{"children":["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/02-anota-ai/","children":[["$","span",null,{"children":"03"}],"Anota AI"]}]}],["$","li","03-goomer",{"className":"current","children":["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/03-goomer/","children":[["$","span",null,{"children":"04"}],"Goomer"]}]}],["$","li","04-tecnologia",{"children":["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/04-tecnologia/","children":[["$","span",null,{"children":"05"}],"Tecnologia"]}]}],["$","li","05-prompt-reconstrucao",{"children":["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/05-prompt-reconstrucao/","children":[["$","span",null,{"children":"06"}],"Prompt"]}]}]]}]]}],["$","div",null,{"className":"doc-main","children":[["$","nav",null,{"className":"breadcrumb","aria-label":"Trilha","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","span",null,{"aria-hidden":true,"children":"/"}],["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/","children":"Canal próprio de pedidos para foodservice no Brasil"}],["$","span",null,{"aria-hidden":true,"children":"/"}],"$L11"]}],"$L12",["$L13","$L14"],"$L15"]}]]}],["$L16"],"$L17"]}],"p":"$@18","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"doc","t":"d","k":"03-goomer","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"cardapio-digital-brasil","s":[]},"h":196704,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"analise","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0-6bxzc7jnu34.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/08mika-44sn50.js","async":true}]],["$","html",null,{"lang":"pt-BR","children":["$","body",null,{"id":"topo","children":[["$","a",null,{"className":"skip-link","href":"#conteudo","children":"Pular para o conteúdo"}],["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"shell header-inner","children":[["$","$L4",null,{"href":"/","className":"brand","aria-label":"Clone Anything — início","children":[["$","span",null,{"className":"brand-mark","children":"CA"}],["$","span",null,{"className":"brand-text","children":[["$","strong",null,{"children":"Clone Anything"}],["$","small",null,{"children":"dossiês de engenharia reversa"}]]}]]}],["$","nav",null,{"className":"nav","aria-label":"Navegação principal","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","$L4",null,{"href":"/metodo/","children":"Método"}],["$","$L4",null,{"href":"/busca/","children":"Busca"}],["$","$L4",null,{"href":"/arquivo/","children":"Arquivo"}]]}]]}]}],["$","main",null,{"id":"conteudo","children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","div",null,{"className":"shell page-head","children":[["$","span",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":["Esse documento ",["$","em",null,{"children":"não existe"}],"."]}],["$","p",null,{"className":"lede","children":"Pode ter sido renomeado, ou o dossiê ainda não foi publicado. O índice abaixo tem tudo o que está no ar."}],["$","div",null,{"className":"hero-actions","children":[["$","$L4",null,{"className":"button primary","href":"/","children":"Ver dossiês"}],["$","$L4",null,{"className":"button ghost","href":"/busca/","children":"Buscar"}]]}]]}],[]]}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"shell footer-inner","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"Clone Anything"}],["$","p",null,{"className":"footer-line","children":"Engenharia reversa de negócios digitais. Toda afirmação carrega nível de evidência."}]]}],["$","div",null,{"className":"footer-meta","children":[["$","span",null,{"children":[1," dossiê(s)"]}],["$","span",null,{"children":[8," documentos"]}],["$","$L4",null,{"href":"/metodo/","children":"como eu analiso →"}]]}]]}]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Goomer — Canal próprio de pedidos para foodservice no Brasil · Clone Anything"}],["$","meta","1",{"name":"description","content":"A categoria é \"canal próprio de pedidos\": software que dá ao restaurante um cardápio transacional (link, QR, tablet, totem), recebe o pedido, opera a cozinha e o pagamento, e devolve o cliente e o dado para o restaurante — em vez de entr…"}],["$","meta","2",{"name":"robots","content":"index, follow"}]]}]}],null]}],null]}],"p":"$@1e","v":null,"s":"$8"}},"a":"$@1f","u":"$@20","b":"qXr7jav4uGHOOCp0Q-YQH"}
+21:I[81954,["$2","$3"],"Mermaid"]
+24:I[97367,["$2"],"OutletBoundary"]
+11:["$","span",null,{"children":"Goomer"}]
+12:["$","header",null,{"className":"doc-head","children":[["$","span",null,{"className":"eyebrow","children":["Goomer"," · documento ","04"," de"," ","06"]}],["$","h1",null,{"children":"Goomer — teardown (11 blocos)"}],["$","div",null,{"className":"meta-row","children":[["$","span",null,{"children":["1.948"," palavras"]}],["$","span",null,{"children":["~",9," min"]}],["$","span",null,{"children":["coleta em ","23/11/2026"]}]]}]]}]
+13:["$","$L21",null,{}]
+22:T4008,<p><strong>Coleta:</strong> 23/11/2026 · Fontes: site, <code>/planos</code> (promoção válida 3–30/11/2026), <code>/sobre-nos</code>, <code>ajuda.goomer.com.br</code> (258 páginas, GitBook), Termos e Política, bundle do painel React, Reclame Aqui (janela 01/05–31/10/2026), InfoMoney e Brazil Journal.
+Confiança global: <strong>alta</strong> para produto, preço e stack; <strong>média</strong> para base (claim).</p>
+<hr>
+<h2 id="1-o-que-e-em-uma-frase-e-a-origem">1. O que é, em uma frase — e a origem</h2>
+<p><strong>Cardápio digital + autoatendimento (QR, tablet, totem) + gestor de pedidos</strong> para bares e restaurantes. É a empresa mais antiga da categoria e a que mais vende <strong>hardware e salão</strong>, não só delivery.</p>
+<ul>
+<li>Nasceu em <strong>2014</strong>, &quot;pioneira na implementação de cardápios digitais no Brasil&quot;. <strong>[verificado no site]</strong></li>
+<li>CNPJ <strong>20.608.385/0001-81</strong>. <strong>[verificado no RA]</strong></li>
+<li>Aporte de <strong>R$ 15 milhões em 2021</strong> (Bridge One, DOMO Invest, Aimorés); DOMO já investira em 2018. <strong>[verificado na imprensa]</strong></li>
+<li><strong>Fusão com a Abrahão em 2023</strong> — sua principal concorrente em tablet. <strong>[verificado no site]</strong></li>
+<li>Base: <strong>20 mil negócios</strong>, <strong>35 mil tablets ativos</strong>, <strong>10 mi de pedidos/mês</strong>, <strong>90% de share de tablet</strong>, <strong>400 mil negócios impactados</strong>. <strong>[claims]</strong></li>
+</ul>
+<p><strong>A origem explica o produto:</strong> começou em cardápio de mesa e foi para o totem/tablet. Por isso o centro é <strong>salão e autoatendimento</strong>, e o delivery é uma extensão. A Goomer não nasceu para brigar com o iFood; nasceu para tirar o garçom do caminho.</p>
+<hr>
+<h2 id="2-o-produto-real">2. O produto real</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Módulo</th>
+<th>O que faz</th>
+<th>Confiança</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Cardápio delivery</td>
+<td>link próprio, WhatsApp, Pix/cartão, agendamento, cupom, taxa por bairro/raio</td>
+<td>alta</td>
+</tr>
+<tr>
+<td>QR Code 2.0</td>
+<td>pedido na mesa, fechamento de conta, QR por mesa</td>
+<td>alta</td>
+</tr>
+<tr>
+<td>Tablet 2.0</td>
+<td>pedido na mesa, sugestão, fechar conta, avaliação</td>
+<td>alta</td>
+</tr>
+<tr>
+<td>Totem</td>
+<td>vertical, mini e mini Clover; maquininha integrada; impressão</td>
+<td>alta</td>
+</tr>
+<tr>
+<td>Gestor de pedidos</td>
+<td>fila, status, impressão, KDS</td>
+<td>alta</td>
+</tr>
+<tr>
+<td>Cozinha</td>
+<td>impressora + tela (KDS)</td>
+<td>alta</td>
+</tr>
+<tr>
+<td>Pagamento online</td>
+<td>Pix, cartão, carteiras; repasse configurável</td>
+<td>alta</td>
+</tr>
+<tr>
+<td>Fidelidade</td>
+<td>programa por nº de pedidos, valor mínimo, desconto</td>
+<td>alta</td>
+</tr>
+<tr>
+<td>CRM</td>
+<td>clientes, e-mail marketing, botão WhatsApp</td>
+<td>alta</td>
+</tr>
+<tr>
+<td>Relatórios</td>
+<td>estatísticas, histórico, produtos</td>
+<td>alta</td>
+</tr>
+<tr>
+<td>Integrações</td>
+<td><strong>20+ PDVs</strong> (TOTVS, Colibri, Saipos, Linx, Teknisa, Alterdata...) + iFood Sob Demanda</td>
+<td>alta</td>
+</tr>
+<tr>
+<td>NaLoja</td>
+<td>cardápio no salão, taxa de serviço, verificação de localização</td>
+<td>alta</td>
+</tr>
+<tr>
+<td>Domínio próprio / Pixel</td>
+<td>SEO e rastreamento</td>
+<td>alta</td>
+</tr>
+</tbody></table></div>
+<p><strong>O que não existe:</strong> <strong>NFC-e nativo</strong>. A doc só tem &quot;CPF na nota&quot; e remete ao PDV. Fiscal é responsabilidade do sistema de gestão parceiro. <strong>[verificado pela ausência em 258 páginas]</strong>
+<strong>O que é improvisado:</strong> o <strong>Atendente Virtual</strong> é um <strong>programa Windows 10/11 64 bits</strong> que o restaurante instala no PC e loga com a conta Goomer; ele opera o WhatsApp da loja. Não é API oficial — é automação do WhatsApp Web rodando na máquina do cliente. <strong>[verificado na doc de pré-requisitos e instalação]</strong></p>
+<hr>
+<h2 id="3-recursos-entregues-ao-cliente-final">3. Recursos entregues ao cliente final</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Área de trabalho</th>
+<th>O que deixa de ser feito</th>
+<th>Maturidade</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Salão</td>
+<td>garçom anotando, fila no caixa, impressão de cardápio</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Autoatendimento</td>
+<td>pedido no balcão, operador de caixa</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Delivery</td>
+<td>pedido por telefone/WhatsApp manual</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Cozinha</td>
+<td>comanda de papel, grito</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Pagamento</td>
+<td>maquininha separada, troco</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Fidelidade/CRM</td>
+<td>planilha de cliente, e-mail manual</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Fiscal</td>
+<td><strong>continua no PDV</strong></td>
+<td>0</td>
+</tr>
+<tr>
+<td>Custo/lucro</td>
+<td><strong>não resolve</strong> (sem ficha técnica/CMV)</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Tráfego/aquisição</td>
+<td><strong>não resolve</strong></td>
+<td>0</td>
+</tr>
+<tr>
+<td>Logística</td>
+<td>iFood Sob Demanda (não tem frota)</td>
+<td>2</td>
+</tr>
+</tbody></table></div>
+<p><strong>O que o consumidor recebe:</strong> cardápio bonito, pedido sem esperar garçom, pagamento na mesa, avaliação, fidelidade simples.</p>
+<p><strong>O que a Goomer vende de verdade:</strong> <strong>equipamento + operação de salão</strong>. É a única das três que resolve o turno presencial — e a que menos resolve o financeiro.</p>
+<hr>
+<h2 id="4-como-foi-construido">4. Como foi construído</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Camada</th>
+<th>Tecnologia</th>
+<th>Evidência</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Site</td>
+<td><strong>PHP/Yii2</strong> + jQuery + Cloudflare</td>
+<td><code>yii-assets/yii.js</code>, <code>front-assets/v2</code></td>
+</tr>
+<tr>
+<td>Painel</td>
+<td><strong>React</strong> (Vite) em nginx</td>
+<td><code>build/assets/panel-*.js</code>, <code>react.dev/errors</code></td>
+</tr>
+<tr>
+<td>Docs</td>
+<td><strong>GitBook</strong> (258 páginas; algumas com 3 anos sem update)</td>
+<td><code>ajuda.goomer.com.br</code></td>
+</tr>
+<tr>
+<td>Impressão</td>
+<td><strong>QZ Tray</strong> no desktop</td>
+<td>doc de impressoras</td>
+</tr>
+<tr>
+<td>Pagamento</td>
+<td><strong>Tuna Pagamentos</strong> (&quot;Conta Tuna&quot;)</td>
+<td>Termos</td>
+</tr>
+<tr>
+<td>Atendente WhatsApp</td>
+<td><strong>app desktop Windows</strong> (login + WhatsApp Web)</td>
+<td>doc</td>
+</tr>
+<tr>
+<td>Integrações</td>
+<td>20+ PDVs, iFood Sob Demanda</td>
+<td>site + doc</td>
+</tr>
+<tr>
+<td>Borda</td>
+<td>Cloudflare</td>
+<td>headers</td>
+</tr>
+</tbody></table></div>
+<h3 id="a-decisao-de-arquitetura-mais-importante">A decisão de arquitetura mais importante</h3>
+<p><strong>Hardware + software + integração com PDV.</strong> A Goomer não tenta ser o sistema de gestão: ela se pluga no PDV (TOTVS, Linx, Saipos) e vende a camada de atendimento. Isso lhe dá distribuição (o PDV indica) e a livra do fiscal — mas a torna <strong>dependente do parceiro</strong> e <strong>commodity</strong> na ponta.</p>
+<p><strong>A decisão mais frágil:</strong> o atendente virtual em <strong>PC Windows</strong>. Exige máquina ligada, 64 bits, login manual, atualização manual, e opera WhatsApp Web. É o oposto de &quot;cloud&quot;: o cliente precisa manter um computador dedicado. E o risco de bloqueio é do restaurante.</p>
+<hr>
+<h2 id="5-modelo-de-negocio">5. Modelo de negócio</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Camada</th>
+<th>Preço</th>
+<th>Fonte</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Grátis</td>
+<td>até <strong>30 pedidos/mês</strong>; <strong>R$ 1,39</strong> por excedente</td>
+<td>planos</td>
+</tr>
+<tr>
+<td>Básico</td>
+<td><strong>R$ 99,90/mês</strong> (anual 12x R$ 59,94)</td>
+<td>planos</td>
+</tr>
+<tr>
+<td>Automatizar</td>
+<td><strong>R$ 184,90/mês</strong> (anual 12x R$ 138,68)</td>
+<td>planos</td>
+</tr>
+<tr>
+<td>Integrar</td>
+<td><strong>R$ 299,90/mês</strong> (anual 12x R$ 224,92)</td>
+<td>planos</td>
+</tr>
+<tr>
+<td>QR Code</td>
+<td><strong>+R$ 70/mês</strong> (R$ 99,90 no Integrar; 1º mês R$ 19,98 na promo)</td>
+<td>planos</td>
+</tr>
+<tr>
+<td>Totem</td>
+<td>hardware + software (sob consulta)</td>
+<td>site</td>
+</tr>
+<tr>
+<td>Pagamento</td>
+<td><strong>Pix 0,99%</strong> (D+1); <strong>crédito 3,49%</strong> + antecipação <strong>1,5%</strong> (2 dias) / <strong>0,8%</strong> (15 dias) / <strong>0%</strong> (30 dias)</td>
+<td>doc</td>
+</tr>
+<tr>
+<td>Enterprise</td>
+<td>+10 unidades ou <strong>&gt;R$ 1 mi/mês</strong> — contrato custom</td>
+<td>planos</td>
+</tr>
+<tr>
+<td>Treinamento</td>
+<td><strong>GoProfissional</strong> (plano de treinamento/revisão de conteúdo)</td>
+<td>doc</td>
+</tr>
+</tbody></table></div>
+<h3 id="preco-como-do-faturamento">Preço como % do faturamento</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>GMV/mês</th>
+<th>Plano</th>
+<th>%</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>R$ 3.000</td>
+<td>R$ 99,90</td>
+<td>3,33%</td>
+</tr>
+<tr>
+<td>R$ 7.500</td>
+<td>R$ 184,90</td>
+<td>2,47%</td>
+</tr>
+<tr>
+<td>R$ 30.000</td>
+<td>R$ 299,90</td>
+<td>1,00%</td>
+</tr>
+<tr>
+<td>R$ 100.000</td>
+<td>R$ 299,90</td>
+<td>0,30%</td>
+</tr>
+</tbody></table></div>
+<p><strong>O claim contradito:</strong> &quot;<strong>0% taxas, 100% ganhos</strong>&quot;. Verdade sobre comissão de marketplace; falso sobre o custo total:</p>
+<ul>
+<li>cartão de crédito <strong>3,49%</strong> + antecipação até <strong>1,5%</strong>;</li>
+<li>Pix <strong>0,99%</strong>;</li>
+<li>QR Code <strong>+R$ 70/mês</strong>;</li>
+<li>acima de 30 pedidos no grátis, <strong>R$ 1,39/pedido</strong>.</li>
+</ul>
+<p>O restaurante que vende 100 pedidos no plano grátis paga <strong>R$ 97,30</strong> — mais que o Básico. O &quot;grátis&quot; é isca, não plano.</p>
+<h3 id="unit-economics-estimativa">Unit economics <span class="ev ev-D" title="Nível de evidência D">estimativa</span></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Linha</th>
+<th>Cálculo</th>
+<th>Valor</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Negócios</td>
+<td>20.000 <span class="ev ev-B" title="Nível de evidência B">claim</span></td>
+<td>—</td>
+</tr>
+<tr>
+<td>ARPU mensalidade</td>
+<td>~R$ 180</td>
+<td>R$ 3,6 mi/mês</td>
+</tr>
+<tr>
+<td>Pagamento (spread)</td>
+<td>20k × R$ 20k GMV × 25% online × 1,2%</td>
+<td>~R$ 1,2 mi/mês</td>
+</tr>
+<tr>
+<td>Add-on QR</td>
+<td>20% × R$ 70</td>
+<td>~R$ 280 mil/mês</td>
+</tr>
+<tr>
+<td>Hardware/totem</td>
+<td>venda única, margem de revenda</td>
+<td>não estimado</td>
+</tr>
+<tr>
+<td><strong>Receita estimada</strong></td>
+<td></td>
+<td><strong>~R$ 5 mi/mês (~R$ 60 mi/ano)</strong></td>
+</tr>
+<tr>
+<td>Suporte + hardware</td>
+<td></td>
+<td>~R$ 1,5–2 mi/mês</td>
+</tr>
+<tr>
+<td><strong>Margem bruta estimada</strong></td>
+<td></td>
+<td><strong>55–65%</strong> (hardware puxa para baixo)</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="6-estrategia-de-aquisicao">6. Estratégia de aquisição</h2>
+<ol>
+<li><strong>Canal PDV:</strong> 20+ integrações; o PDV indica a Goomer para o salão. É distribuição barata e qualificada.</li>
+<li><strong>Hardware:</strong> totem/tablet como venda consultiva (demonstração, instalação).</li>
+<li><strong>10 anos de SEO</strong> e marca (&quot;cardápio digital&quot; no Google).</li>
+<li><strong>Cases de marca:</strong> Madero, Jerônimo, Spoleto, KFC.</li>
+<li><strong>Programa de parcerias</strong> e &quot;indique e ganhe&quot;.</li>
+<li><strong>Promoção agressiva:</strong> 80% OFF no primeiro mês do Integrar; anual com 25–40% de desconto.</li>
+</ol>
+<p><strong>O que copiar amanhã:</strong> o <strong>canal PDV</strong>. Uma integração bem-feita vale mais que 10 anúncios: o parceiro já está dentro da loja, com acesso ao dono, e não quer construir cardápio.</p>
+<hr>
+<h2 id="7-riscos-estruturais">7. Riscos estruturais</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Risco</th>
+<th>Gravidade</th>
+<th>Prob.</th>
+<th>Por quê</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>WhatsApp em PC Windows (não-oficial)</td>
+<td>Alta</td>
+<td>Alta</td>
+<td>máquina ligada, login manual, risco de ban do cliente</td>
+</tr>
+<tr>
+<td>Sem NFC-e nativo</td>
+<td>Alta</td>
+<td>Certa</td>
+<td>dependência do PDV; perde o cliente que quer um sistema só</td>
+</tr>
+<tr>
+<td>IA fraca</td>
+<td>Média-alta</td>
+<td>Alta</td>
+<td>bot de fluxo, sem áudio/foto; concorrente já faz</td>
+</tr>
+<tr>
+<td>Hardware capex</td>
+<td>Média</td>
+<td>Média</td>
+<td>estoque, assistência, troca, margem menor</td>
+</tr>
+<tr>
+<td>Site em PHP/Yii legado</td>
+<td>Baixa-média</td>
+<td>Certa</td>
+<td>dívida técnica no marketing, não no produto</td>
+</tr>
+<tr>
+<td>Docs paradas</td>
+<td>Baixa</td>
+<td>Certa</td>
+<td>páginas com 3 anos; suporte sobrecarrega</td>
+</tr>
+<tr>
+<td>Consolidação</td>
+<td>Média</td>
+<td>Média</td>
+<td>iFood/Anota podem empurrar pacote</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2 id="8-fraquezas-exploraveis-com-evidencia">8. Fraquezas exploráveis (com evidência)</h2>
+<ol>
+<li><strong>Atendente virtual exige PC Windows ligado.</strong> Doc: &quot;Windows 10 ou superior, 64 bits&quot;, login manual, atualização manual. → O clone vende &quot;funciona sem computador, sem QR, sem cair&quot;.</li>
+<li><strong>Sem nota fiscal.</strong> 258 páginas e nenhum módulo fiscal. → O clone vende NFC-e nativa + XML, o argumento que a Goomer não tem.</li>
+<li><strong>&quot;0% taxas&quot; com 3,49% no cartão + R$ 70 de QR.</strong> → O clone mostra o custo total e cobra uma linha.</li>
+<li><strong>Sem CMV/lucro por prato.</strong> → O clone entrega o DRE que a Goomer não tem.</li>
+<li><strong>Bot sem IA generativa</strong> (fluxo, sem áudio/foto). → O clone atende áudio e foto com LLM.</li>
+<li><strong>Suporte lento:</strong> 13 dias e 3 horas de resposta média no RA (embora 90,9% resolvido). → O clone promete SLA e mostra status.</li>
+</ol>
+<p><strong>Contrapeso:</strong> 42 reclamações em 6 meses e 90,9% de resolução é <strong>o melhor índice das três</strong>. A Goomer é lenta, mas resolve. Não é a fraqueza de confiança da Anota.</p>
+<hr>
+<h2 id="9-o-que-copiar-o-que-nao-copiar">9. O que copiar / o que não copiar</h2>
+<p><strong>Copiar:</strong></p>
+<ul>
+<li>canal PDV (integração como distribuição);</li>
+<li>totem/tablet como produto de margem e retenção;</li>
+<li>QR por mesa com fechamento de conta;</li>
+<li>programa de fidelidade simples;</li>
+<li>enterprise acima de R$ 1 mi/mês (contrato custom);</li>
+<li>cases de marca.</li>
+</ul>
+<p><strong>Não copiar:</strong></p>
+<ul>
+<li>atendente em PC Windows;</li>
+<li>ausência de fiscal;</li>
+<li>site em PHP legado;</li>
+<li>&quot;grátis&quot; com R$ 1,39/pedido;</li>
+<li>docs desatualizadas;</li>
+<li>hardware como centro do modelo (capex).</li>
+</ul>
+<hr>
+<h2 id="10-veredito">10. Veredito</h2>
+<p><strong>Ganha</strong> em salão/autoatendimento, integrações de PDV, marca e longevidade; é a única que resolve o turno presencial.
+<strong>Perde</strong> em WhatsApp (PC), fiscal (ausente), IA (fraca) e lucro (sem CMV/DRE).</p>
+<p><strong>Lição para o clone:</strong> a Goomer prova que <strong>hardware + PDV é um canal de distribuição imbatível</strong> — e que o cliente aceita pagar por atendimento de salão. O clone não deve competir em totem; deve ser <strong>o cérebro financeiro</strong> que a Goomer não é, e integrar ao PDV dela em vez de substituí-lo.</p>
+<hr>
+<h2 id="11-o-que-nao-deu-para-verificar">11. O que não deu para verificar</h2>
+<ul>
+<li>Base real de 20 mil, 35 mil tablets, 90% de share, 10 mi de pedidos/mês (claims).</li>
+<li>Preço do totem e do tablet (sob consulta).</li>
+<li>Receita, churn, CAC, margem de hardware.</li>
+<li>Nome/escopo do &quot;Plano Essencial&quot; e &quot;Plano Profissional&quot; citados na doc (não estão na página de planos).</li>
+<li>Preço do GoProfissional.</li>
+<li>Se o atendente virtual usa biblioteca não-oficial (Baileys/WPPConnect) ou automação de navegador — o comportamento é de WhatsApp Web.</li>
+<li>Contrato com a Tuna (taxa de repasse, prazo).</li>
+</ul>
+<p><strong>Como verificaria:</strong> pedido de demonstração com instalação do atendente em VM Windows; captura do processo/tráfego; orçamento de totem; entrevista com 5 lojas; consulta ao contrato social.</p>
+14:["$","div",null,{"className":"reader-grid","children":[["$","article",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$22"}}],"$L23"]}]
+15:["$","nav",null,{"className":"doc-pager","aria-label":"Navegação entre documentos","children":[["$","$L4",null,{"href":"/analise/cardapio-digital-brasil/02-anota-ai/","children":[["$","span",null,{"className":"eyebrow","children":"anterior"}],["$","strong",null,{"children":["← ","Anota AI"]}]]}],["$","$L4",null,{"className":"next","href":"/analise/cardapio-digital-brasil/04-tecnologia/","children":[["$","span",null,{"className":"eyebrow","children":"próximo"}],["$","strong",null,{"children":["Tecnologia"," →"]}]]}]]}]
+16:["$","script","script-0",{"src":"/_next/static/chunks/1ed1wf-xv72in.js","async":true}]
+17:["$","$L24",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
+8:300
+23:["$","aside",null,{"className":"toc","aria-label":"Nesta página","children":[["$","span",null,{"className":"eyebrow","children":"Nesta página"}],["$","ol",null,{"children":[["$","li","1-o-que-e-em-uma-frase-e-a-origem",{"children":["$","a",null,{"href":"#1-o-que-e-em-uma-frase-e-a-origem","children":"1. O que é, em uma frase — e a origem"}]}],["$","li","2-o-produto-real",{"children":["$","a",null,{"href":"#2-o-produto-real","children":"2. O produto real"}]}],["$","li","3-recursos-entregues-ao-cliente-final",{"children":["$","a",null,{"href":"#3-recursos-entregues-ao-cliente-final","children":"3. Recursos entregues ao cliente final"}]}],["$","li","4-como-foi-construido",{"children":["$","a",null,{"href":"#4-como-foi-construido","children":"4. Como foi construído"}]}],["$","li","5-modelo-de-negocio",{"children":["$","a",null,{"href":"#5-modelo-de-negocio","children":"5. Modelo de negócio"}]}],["$","li","6-estrategia-de-aquisicao",{"children":["$","a",null,{"href":"#6-estrategia-de-aquisicao","children":"6. Estratégia de aquisição"}]}],["$","li","7-riscos-estruturais",{"children":["$","a",null,{"href":"#7-riscos-estruturais","children":"7. Riscos estruturais"}]}],["$","li","8-fraquezas-exploraveis-com-evidencia",{"children":["$","a",null,{"href":"#8-fraquezas-exploraveis-com-evidencia","children":"8. Fraquezas exploráveis (com evidência)"}]}],["$","li","9-o-que-copiar-o-que-nao-copiar",{"children":["$","a",null,{"href":"#9-o-que-copiar-o-que-nao-copiar","children":"9. O que copiar / o que não copiar"}]}],["$","li","10-veredito",{"children":["$","a",null,{"href":"#10-veredito","children":"10. Veredito"}]}],["$","li","11-o-que-nao-deu-para-verificar",{"children":["$","a",null,{"href":"#11-o-que-nao-deu-para-verificar","children":"11. O que não deu para verificar"}]}]]}],["$","a",null,{"className":"toc-top","href":"#topo","children":"↑ voltar ao topo"}]]}]
+25:null
+20:true
+8:C
+1f:0
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1e:"$undefined"
+18:"$undefined"

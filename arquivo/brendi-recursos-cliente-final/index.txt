@@ -1,0 +1,306 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/08mika-44sn50.js"
+3:"/_next/static/chunks/1ed1wf-xv72in.js"
+4:I[22016,["$2","$3"],""]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+c:I[97367,["$2"],"OutletBoundary"]
+d:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[97367,["$2"],"$f"]
+12:"MetadataBoundary"
+13:I[97367,["$2"],"$12"]
+15:I[68027,["$2"],"default",1]
+:HL["/_next/static/chunks/0-6bxzc7jnu34.css","style"]
+8:X
+a:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Lb",[["$","script","script-0",{"src":"/_next/static/chunks/1ed1wf-xv72in.js","async":true,"nonce":"$undefined"}]],["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"doc","t":"d","k":"brendi-recursos-cliente-final","s":[]},"h":66048,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Qa"}]]
+7:[["children",{"s":"arquivo","h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Q9"}]]
+0:{"P":null,"c":["","arquivo","brendi-recursos-cliente-final",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0-6bxzc7jnu34.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/08mika-44sn50.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"pt-BR","children":["$","body",null,{"id":"topo","children":[["$","a",null,{"className":"skip-link","href":"#conteudo","children":"Pular para o conteúdo"}],["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"shell header-inner","children":[["$","$L4",null,{"href":"/","className":"brand","aria-label":"Clone Anything — início","children":[["$","span",null,{"className":"brand-mark","children":"CA"}],["$","span",null,{"className":"brand-text","children":[["$","strong",null,{"children":"Clone Anything"}],["$","small",null,{"children":"dossiês de engenharia reversa"}]]}]]}],["$","nav",null,{"className":"nav","aria-label":"Navegação principal","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","$L4",null,{"href":"/metodo/","children":"Método"}],["$","$L4",null,{"href":"/busca/","children":"Busca"}],["$","$L4",null,{"href":"/arquivo/","children":"Arquivo"}]]}]]}]}],["$","main",null,{"id":"conteudo","children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"shell page-head","children":[["$","span",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":["Esse documento ",["$","em",null,{"children":"não existe"}],"."]}],["$","p",null,{"className":"lede","children":"Pode ter sido renomeado, ou o dossiê ainda não foi publicado. O índice abaixo tem tudo o que está no ar."}],["$","div",null,{"className":"hero-actions","children":[["$","$L4",null,{"className":"button primary","href":"/","children":"Ver dossiês"}],["$","$L4",null,{"className":"button ghost","href":"/busca/","children":"Buscar"}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"shell footer-inner","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"Clone Anything"}],["$","p",null,{"className":"footer-line","children":"Engenharia reversa de negócios digitais. Toda afirmação carrega nível de evidência."}]]}],["$","div",null,{"className":"footer-meta","children":[["$","span",null,{"children":[1," dossiê(s)"]}],["$","span",null,{"children":[8," documentos"]}],["$","$L4",null,{"href":"/metodo/","children":"como eu analiso →"}]]}]]}]}]]}]}]]}],"p":false,"v":null},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L10",null,{"children":"$L11"}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":"$L14"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$15",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0-6bxzc7jnu34.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"qXr7jav4uGHOOCp0Q-YQH"}
+16:I[81954,["$2","$3"],"Mermaid"]
+8:C
+17:T43e4,<p>Complemento do teardown. Aqui o foco é <strong>o que o cliente recebe e usa</strong>, não o que a empresa vende.</p>
+<p>Duas camadas, porque &quot;cliente final&quot; é ambíguo neste negócio:</p>
+<ul>
+<li><strong>Camada 1 — o restaurante</strong> (quem paga a Brendi): recebe software + operação + gente.</li>
+<li><strong>Camada 2 — o consumidor do restaurante</strong> (quem compra a comida): recebe a experiência de pedido.</li>
+</ul>
+<p>Fonte primária: 103 páginas de documentação oficial (<code>ajuda.brendi.com.br</code>), cruzadas com as telas do painel. <span class="ev ev-A" title="Nível de evidência A">verificado</span> salvo indicação contrária.</p>
+<hr>
+<h1>CAMADA 1 — O que o restaurante recebe</h1>
+<p>Organizado por <strong>trabalho que deixa de ser feito</strong>, não por menu do sistema.</p>
+<h2 id="1-operacao-de-salao-e-cozinha">1. Operação de salão e cozinha</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Recurso</th>
+<th>O que resolve</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Gestor de pedidos (kanban)</td>
+<td>Pedido entra e anda sozinho por status: Em análise → A cobrar → Em preparo → Pronto → Em entrega → Finalizado. Cronômetro por pedido mostra atraso antes do cliente reclamar</td>
+</tr>
+<tr>
+<td>KDS (tela de cozinha)</td>
+<td>Produção separada do balcão; cozinha não depende de impressora</td>
+</tr>
+<tr>
+<td>Delivery board + fila de motoboy</td>
+<td>Despacho ordenado, sem caderninho</td>
+</tr>
+<tr>
+<td>Mesas e comandas</td>
+<td>Atende salão e delivery no mesmo caixa</td>
+</tr>
+<tr>
+<td>Caixa</td>
+<td>Fechamento sem planilha</td>
+</tr>
+<tr>
+<td>Novo pedido manual / editar pedido</td>
+<td>Pedido por telefone ou WhatsApp sem IA não fica de fora</td>
+</tr>
+<tr>
+<td>Pausas e &quot;informar alta demanda&quot;</td>
+<td>Para de vender antes de quebrar a operação</td>
+</tr>
+<tr>
+<td>Relatório diário automático</td>
+<td>Dono abre o dia sabendo o que aconteceu</td>
+</tr>
+<tr>
+<td>Impressão avançada</td>
+<td><strong>Assistente Brendi 0.3.0</strong>, app desktop instalado no computador da loja, para imprimir notinha com QR</td>
+</tr>
+</tbody></table></div>
+<p><strong>Maturidade: alta.</strong> Isso é software operacional de verdade, não wrapper.</p>
+<h2 id="2-fiscal-e-contabil-o-recurso-mais-subestimado">2. Fiscal e contábil — o recurso mais subestimado</h2>
+<p>Módulo <strong>NFC-e</strong> completo: certificado digital, código de segurança (CSC), numeração e tratamento de recusa da SEFAZ, classificação fiscal automática do cardápio (com revisão do que a automação não decide), emissão em lote, cancelamento, envio da nota ao cliente, <strong>exportação de XML para o contador</strong> e preparação para <strong>IBS/CBS da Reforma Tributária</strong>. <span class="ev ev-A" title="Nível de evidência A">verificado</span></p>
+<p>Por que isso importa: nota fiscal é a barreira que separa &quot;cardápio digital&quot; de &quot;sistema de gestão&quot;. É também o que faz o dono levar o sistema a sério e o que aumenta brutalmente o custo de troca — os dados fiscais do ano estão lá dentro.</p>
+<h2 id="3-cardapio-e-precificacao">3. Cardápio e precificação</h2>
+<ul>
+<li>Editor completo: categorias, produtos, complementos, banners, estoques (ativo / inativo / em falta), desconto com preço &quot;de/por&quot;, tamanho de porção, &quot;serve até&quot;, duplicar produto.</li>
+<li><strong>Descrição gerada por IA</strong> dentro do editor.</li>
+<li><strong>Importação de cardápio por IA</strong> (<code>/ai-menu-import</code>).</li>
+<li><strong>Pizzas</strong>: configuração por sabor/fração — detalhe que só quem atende pizzaria sabe que precisa.</li>
+<li><strong>Insumos + ficha técnica</strong> → alimenta CMV e margem de contribuição por prato.</li>
+<li><strong>Custos fixos</strong> → calcula <strong>ponto de equilíbrio em R$ e em pedidos por dia</strong>, cruzando com a margem de contribuição dos pratos com ficha técnica completa. <span class="ev ev-A" title="Nível de evidência A">verificado</span></li>
+</ul>
+<p>Esse último é o recurso mais poderoso e o mais escondido do produto: ele responde &quot;quantos pedidos por dia eu preciso para não perder dinheiro&quot;. Nenhum marketplace dá isso ao restaurante.</p>
+<h2 id="4-atendimento-com-ia-brenda">4. Atendimento com IA (Brenda)</h2>
+<ul>
+<li>Atende 24h: texto, <strong>áudio, foto e figurinha</strong>.</li>
+<li>Personalidade, avatar e <strong>voz</strong> configuráveis; teste de conversa antes de publicar.</li>
+<li><strong>Emulação da voz do dono</strong> por IA, autorizada na cláusula 12 dos Termos. <span class="ev ev-A" title="Nível de evidência A">verificado</span></li>
+<li>Base de conhecimento (mesas, telefone, redes, instruções).</li>
+<li>Escalonamento para humano com notificação.</li>
+<li><strong>Recuperador de conversas</strong>: cliente para de responder → a Brenda manda cupom → venda recuperada é medida.</li>
+<li><strong>Feedbacks</strong>: pede e trata avaliação do pedido.</li>
+<li>Lista de bloqueio (quem não é atendido, quem não recebe disparo).</li>
+<li>Controle de risco: limite diário de disparo por número, exigência de número &quot;aquecido&quot;, aviso explícito de que a Meta pode banir.</li>
+</ul>
+<h2 id="5-retencao-e-recompra">5. Retenção e recompra</h2>
+<ul>
+<li><strong>Disparos inteligentes</strong> — 3 campanhas automáticas: Novos Clientes (&lt;2 pedidos), Aumento de Frequência (base toda), Recuperador (&gt;3 meses sem pedir).<ul>
+<li>A Brendi monta a leva do dia sozinha e envia <strong>no horário em que cada cliente costuma pedir</strong>, não em horário único.</li>
+<li>Faixas de desconto de &quot;Conservadora&quot; a &quot;Extrema&quot; (ex.: R$ 8 a R$ 20 fixo, ou 10% a 20%).</li>
+<li>Frete grátis configurável, pedido mínimo próprio por campanha.</li>
+<li>Limite diário de mensagens para proteger o número.</li>
+</ul>
+</li>
+<li><strong>Disparos programados</strong> + estatísticas de disparo.</li>
+<li><strong>Programas de fidelidade</strong> (cashback).</li>
+<li><strong>Cupons</strong> com regras e proteção de margem.</li>
+<li><strong>Indique e ganhe</strong> (para o consumidor do restaurante) e programa de indicação do lojista.</li>
+</ul>
+<h2 id="6-aquisicao-de-cliente-novo">6. Aquisição de cliente novo</h2>
+<ul>
+<li><strong>Anderson (tráfego pago)</strong>: campanhas Meta, Google, <strong>anúncios dentro do iFood</strong> (com calculadora que já embute a taxa do marketplace no cálculo do plano), social media (Kleber), orçamento revisto toda semana, aprovação do lojista antes de qualquer mudança.</li>
+<li><strong>Raspadinha</strong> — o hack mais criativo do produto: imprime QR code na sacola dos pedidos de <strong>iFood e 99Food</strong>; o cliente escaneia, raspa na tela e pode ganhar um produto grátis <strong>válido só pedindo pelo cardápio próprio</strong>. Converte cliente de marketplace em cliente do canal próprio, com mecânica de jogo. Exige impressão avançada ativa.</li>
+<li><strong>Google Meu Negócio</strong> mantido em dia.</li>
+<li>Rastreamento: GA4, GTM, Meta Pixel, Google Ads, UTM por pedido.</li>
+</ul>
+<h2 id="7-gestao-com-ia-fred-a-segunda-camada-de-cobranca">7. Gestão com IA (Fred) — a segunda camada de cobrança</h2>
+<ul>
+<li><strong>DRE</strong> por dia/semana/mês/trimestre/ano, com <strong>projeção</strong> do período em curso.<ul>
+<li>Linhas: valor dos produtos, pedidos, ticket médio, taxa de entrega média, cupons, descontos, cashback, frete grátis, comissão de marketplace, taxa de pagamento online, mensalidade, investimento em tráfego → <strong>faturamento líquido</strong>.</li>
+<li>Comissão de iFood/99 é <strong>estimada</strong> em 12% + 5,2% de pagamento — a doc admite que não é o valor exato. <span class="ev ev-A" title="Nível de evidência A">verificado</span></li>
+</ul>
+</li>
+<li><strong>Estratégias</strong> semanais, <strong>qualidade</strong>, <strong>resultados</strong>, agentes do Fred e <strong>chat</strong> com o gestor.</li>
+<li><strong>Plano de Aceleração</strong>: orçamento semanal que o Fred pode investir em desconto e promoção.</li>
+<li><strong>Plano e uso</strong>: cota semanal de ações por agente, escolha entre &quot;travar sem cobrar&quot; ou &quot;cobrar extra&quot; por ação com limite semanal, upgrade/downgrade de plano, cobrança por PIX. <span class="ev ev-A" title="Nível de evidência A">verificado</span></li>
+</ul>
+<p>Este é o achado comercial mais importante do produto: <strong>o teto de R$ 300 da mensalidade é compensado por uma camada de assinatura de gestão por cota, mais uso extra por ação.</strong> O plano visível é a porta; a monetização real tem mais andares.</p>
+<h2 id="8-logistica">8. Logística</h2>
+<ul>
+<li><strong>App do motoboy</strong> próprio (App Store e Google Play, &quot;Brendi para Entregadores&quot;): rota, navegação até o cliente, troco, leitura do QR da comanda, finalizar na entrega, quanto vai receber.</li>
+<li>Roteirização no painel, rastreamento no mapa para o cliente, avisos automáticos no WhatsApp a cada etapa.</li>
+<li>Zonas de entrega desenhadas por polígono (Leaflet-Geoman).</li>
+<li><strong>Acerto/pagamento de motoboy</strong> dentro do sistema.</li>
+</ul>
+<h2 id="9-dados">9. Dados</h2>
+<p>Dez relatórios nomeados: Resumo, Vendas (com <strong>origem por canal e UTM</strong>, export CSV), Produtos e Cardápio, Clientes, Cupons, Histórico de Pedidos, Qualidade, Indicações, <strong>Brenda</strong> (desempenho da IA) e UTM. Mais o relatório diário automático e a aba Insights.</p>
+<h2 id="10-financeiro">10. Financeiro</h2>
+<p>Extrato, mensalidade, relatório financeiro, configurações, <strong>conta de repasse</strong> (repasse no dia seguinte após as 12h), <strong>Saldo Brendi</strong> (carteira interna debitada automaticamente), taxa de pagamento transparente (R$ 0,40 + 0,5%).</p>
+<h2 id="11-governanca-e-escala">11. Governança e escala</h2>
+<p>Quatro papéis com escopo real (Dono, Gerente, Gestor de Tráfego, Operador) — inclusive o Operador podendo emitir nota e o Gestor de Tráfego não podendo mudar plano. Multi-loja (<code>multilojas</code>), marcas, loja sandbox, gestão de usuários.</p>
+<h2 id="12-integracoes-e-api">12. Integrações e API</h2>
+<p>iFood (com <strong>Entrega Sob Demanda</strong>), 99Food, Keeta; PDV: Saipos, Colibri, Foody, Pick N Go, Glow; tracking: GA4, GTM, Meta Pixel, Google Ads; <strong>API pública</strong> com gestão de apps e secrets.</p>
+<h2 id="13-suporte-e-educacao">13. Suporte e educação</h2>
+<ul>
+<li><strong>Wilson</strong>: gente de verdade das 9h à meia-noite, todos os dias, inclusive fim de semana. Promessa central da marca (&quot;Suporte humanizado&quot;).</li>
+<li><strong>Migração assistida</strong>, com promessa de &quot;no ar em 15 minutos&quot;.</li>
+<li><strong>103 páginas de documentação</strong>, com vídeo em praticamente todo fluxo, glossário, primeiros passos, &quot;configurar com a Brenda&quot;, &quot;potencialize suas vendas&quot;.</li>
+<li>Tutoriais no próprio painel + central de ajuda externa.</li>
+<li>Programa de parceiros: consultoria de agências/consultores de food service junto com a implantação.</li>
+</ul>
+<h2 id="14-superficies-entregues">14. Superfícies entregues</h2>
+<p>Painel web (Vue/Quasar) · App do motoboy (iOS + Android) · App aíChef (iOS) · Assistente de impressão desktop · Cardápio web do consumidor (PWA).</p>
+<hr>
+<h1>CAMADA 2 — O que o consumidor do restaurante recebe</h1>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Recurso</th>
+<th>Detalhe</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Pedido sem app e sem cadastro</td>
+<td>Cardápio por link/QR, finaliza direto no WhatsApp</td>
+</tr>
+<tr>
+<td>Pagamento</td>
+<td>Pix, cartão, dinheiro; agendamento de pedido</td>
+</tr>
+<tr>
+<td>Recomendação</td>
+<td>IA sugere adicional e sobremesa dentro da conversa</td>
+</tr>
+<tr>
+<td>Acompanhamento</td>
+<td>Mapa da entrega + aviso no WhatsApp em cada etapa (saiu para entrega, chegou)</td>
+</tr>
+<tr>
+<td>Fidelidade</td>
+<td>Cashback, cupons, programa de pontos</td>
+</tr>
+<tr>
+<td>Recuperação</td>
+<td>Se o cliente para de responder, recebe cupom para fechar</td>
+</tr>
+<tr>
+<td>Recompra ativa</td>
+<td>Mensagem no horário em que ele costuma pedir, não em horário de bloco</td>
+</tr>
+<tr>
+<td>Avaliação</td>
+<td>Recebe pedido de avaliação após o pedido</td>
+</tr>
+<tr>
+<td>Brinde</td>
+<td>Raspadinha com produto grátis a partir de QR na sacola do marketplace</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h1>Avaliação de maturidade</h1>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Área</th>
+<th>Nota</th>
+<th>Comentário</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Operação (pedido/cozinha/caixa)</td>
+<td>●●●●</td>
+<td>Equivalente a PDV de mercado</td>
+</tr>
+<tr>
+<td>Fiscal (NFC-e)</td>
+<td>●●●●</td>
+<td>Diferencial real e barreira de troca</td>
+</tr>
+<tr>
+<td>Custos e CMV (ficha técnica, ponto de equilíbrio)</td>
+<td>●●●●</td>
+<td>Mais profundo que a maioria dos concorrentes</td>
+</tr>
+<tr>
+<td>Atendimento IA</td>
+<td>●●●●</td>
+<td>Áudio/figurinha/voz; o melhor da categoria no Brasil</td>
+</tr>
+<tr>
+<td>Retenção e disparos</td>
+<td>●●●○</td>
+<td>Bem desenhado, limitado pelo risco de banimento</td>
+</tr>
+<tr>
+<td>Aquisição (ads operado)</td>
+<td>●●●●</td>
+<td>Raro no mercado: software + operação humana</td>
+</tr>
+<tr>
+<td>Gestão (Fred/DRE)</td>
+<td>●●●○</td>
+<td>Conceito forte, execução nova, DRE com estimativas de marketplace</td>
+</tr>
+<tr>
+<td>Logística</td>
+<td>●●●○</td>
+<td>App próprio do motoboy é raro; falta marketplace de frota terceira</td>
+</tr>
+<tr>
+<td>Dados e relatórios</td>
+<td>●●●○</td>
+<td>Muitos relatórios, mas sem benchmark externo do setor</td>
+</tr>
+<tr>
+<td>Suporte</td>
+<td>●●●●</td>
+<td>9h–0h humano + 103 páginas de doc é acima da média</td>
+</tr>
+<tr>
+<td>App para o consumidor final</td>
+<td>●○○○</td>
+<td>Só web/PWA — sem push nativo</td>
+</tr>
+<tr>
+<td>Crédito / capital de giro</td>
+<td>○○○○</td>
+<td>Não existe na documentação</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h1>Lacunas e onde dá para fazer melhor</h1>
+<p>Cada linha é uma decisão de produto que eu tomaria <strong>contra</strong> a Brendi, com o porquê econômico.</p>
+<ol>
+<li><strong>App do consumidor de verdade.</strong> A Brendi aposta em web/PWA. Push nativo + ícone na tela é o que sustenta recompra sem depender de mensagem paga. Custo baixo, impacto direto em frequência.</li>
+<li><strong>DRE com dado fiscal real, não estimativa.</strong> Eles estimam a comissão de iFood em 12% + 5,2%. Quem importar a <strong>fatura real do marketplace</strong> (extrato/API) entrega o único DRE confiável do mercado — e vira o relatório que o contador assina. É a maior brecha técnica do produto deles.</li>
+<li><strong>Cobrança por resultado em vez de cota.</strong> Fred cobra por ação e trava quando a cota acaba (&quot;meu gestor parou de trabalhar&quot;). Cobrar % do faturamento <strong>incremental recuperado</strong> alinha incentivo e remove o teto psicológico do plano.</li>
+<li><strong>Crédito e antecipação de recebíveis.</strong> O sistema vê o faturamento diário do restaurante — isso é underwriting pronto. Antecipar repasse do canal próprio é receita de maior margem que a mensalidade e prende o cliente. Não existe na documentação da Brendi.</li>
+<li><strong>Compra de insumos com a ficha técnica que já existe.</strong> Eles já têm insumos, ficha técnica e CMV por prato. Falta transformar isso em compra coletiva/negociada. É a monetização natural do dado que já está no sistema.</li>
+<li><strong>Self-order na mesa (QR) com o mesmo motor.</strong> Há mesas e comandas no painel, mas o pedido na mesa ainda passa pelo garçom. Reutilizar 100% do cardápio para self-order é receita de salão sem custo novo.</li>
+<li><strong>WhatsApp oficial com franquia de conversas.</strong> Em vez de esconder o custo, embutir franquia e vender &quot;número blindado&quot; como argumento premium. Troca a vantagem de custo por eliminar o churn catastrófico de banimento.</li>
+<li><strong>Trocar o teto de R$ 300 por faixas decrescentes.</strong> Ex.: 4% até R$ 7,5k, 2,5% até R$ 20k, 1,5% acima, com mínimo e máximo. Monetiza a conta grande, que hoje paga o mesmo que a pequena.</li>
+<li><strong>Benchmark de setor nos relatórios.</strong> &quot;Seu ticket médio está 12% abaixo de pizzarias do seu porte na sua região&quot; é o que faz o dono abrir o painel todo dia. Nenhum concorrente entrega isso.</li>
+<li><strong>Fidelidade de rede.</strong> Cashback preso a um restaurante não gera efeito de rede. Um programa cross-restaurante (o cliente acumula e usa em qualquer loja da rede) cria o único ativo que marketplace tem e SaaS não: demanda própria.</li>
+</ol>
+<hr>
+<h1>O que não deu para verificar</h1>
+<ul>
+<li>Preços e cotas do plano de Gestão (Fred): carregados por loja, não ficam no HTML.</li>
+<li>Escopo e preço do plano <strong>aíChef</strong>.</li>
+<li>Taxa efetiva de repasse e se há antecipação (não aparece na doc).</li>
+<li>Adoção real de cada recurso — sem telemetria pública, é impossível saber o que o cliente usa de fato versus o que existe no menu.</li>
+</ul>
+b:["$","div",null,{"className":"shell doc-layout single","children":["$","div",null,{"className":"doc-main","children":[["$","nav",null,{"className":"breadcrumb","aria-label":"Trilha","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","span",null,{"aria-hidden":true,"children":"/"}],["$","$L4",null,{"href":"/arquivo/","children":"Arquivo"}],["$","span",null,{"aria-hidden":true,"children":"/"}],["$","span",null,{"children":"Brendi — Recursos entregues ao cliente final"}]]}],["$","header",null,{"className":"doc-head","children":[["$","span",null,{"className":"eyebrow","children":"Arquivo · documento preservado"}],["$","h1",null,{"children":"Brendi — Recursos entregues ao cliente final"}],["$","div",null,{"className":"meta-row","children":[["$","span",null,{"children":["2.210"," palavras"]}],["$","span",null,{"children":["~",11," min"]}]]}]]}],[["$","$L16",null,{}],["$","div",null,{"className":"reader-grid","children":[["$","article",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$17"}}],"$L18"]}]],"$L19"]}]}]
+18:["$","aside",null,{"className":"toc","aria-label":"Nesta página","children":[["$","span",null,{"className":"eyebrow","children":"Nesta página"}],["$","ol",null,{"children":[["$","li","1-operacao-de-salao-e-cozinha",{"children":["$","a",null,{"href":"#1-operacao-de-salao-e-cozinha","children":"1. Operação de salão e cozinha"}]}],["$","li","2-fiscal-e-contabil-o-recurso-mais-subestimado",{"children":["$","a",null,{"href":"#2-fiscal-e-contabil-o-recurso-mais-subestimado","children":"2. Fiscal e contábil — o recurso mais subestimado"}]}],["$","li","3-cardapio-e-precificacao",{"children":["$","a",null,{"href":"#3-cardapio-e-precificacao","children":"3. Cardápio e precificação"}]}],["$","li","4-atendimento-com-ia-brenda",{"children":["$","a",null,{"href":"#4-atendimento-com-ia-brenda","children":"4. Atendimento com IA (Brenda)"}]}],["$","li","5-retencao-e-recompra",{"children":["$","a",null,{"href":"#5-retencao-e-recompra","children":"5. Retenção e recompra"}]}],["$","li","6-aquisicao-de-cliente-novo",{"children":["$","a",null,{"href":"#6-aquisicao-de-cliente-novo","children":"6. Aquisição de cliente novo"}]}],["$","li","7-gestao-com-ia-fred-a-segunda-camada-de-cobranca",{"children":["$","a",null,{"href":"#7-gestao-com-ia-fred-a-segunda-camada-de-cobranca","children":"7. Gestão com IA (Fred) — a segunda camada de cobrança"}]}],["$","li","8-logistica",{"children":["$","a",null,{"href":"#8-logistica","children":"8. Logística"}]}],["$","li","9-dados",{"children":["$","a",null,{"href":"#9-dados","children":"9. Dados"}]}],["$","li","10-financeiro",{"children":["$","a",null,{"href":"#10-financeiro","children":"10. Financeiro"}]}],["$","li","11-governanca-e-escala",{"children":["$","a",null,{"href":"#11-governanca-e-escala","children":"11. Governança e escala"}]}],["$","li","12-integracoes-e-api",{"children":["$","a",null,{"href":"#12-integracoes-e-api","children":"12. Integrações e API"}]}],["$","li","13-suporte-e-educacao",{"children":["$","a",null,{"href":"#13-suporte-e-educacao","children":"13. Suporte e educação"}]}],["$","li","14-superficies-entregues",{"children":["$","a",null,{"href":"#14-superficies-entregues","children":"14. Superfícies entregues"}]}]]}],["$","a",null,{"className":"toc-top","href":"#topo","children":"↑ voltar ao topo"}]]}]
+19:["$","nav",null,{"className":"doc-pager","children":[["$","$L4",null,{"href":"/arquivo/","children":[["$","span",null,{"className":"eyebrow","children":"arquivo"}],["$","strong",null,{"children":"← Ver todos os documentos"}]]}],["$","$L4",null,{"className":"next","href":"/","children":[["$","span",null,{"className":"eyebrow","children":"dossiês"}],["$","strong",null,{"children":"Ir para o acervo →"}]]}]]}]
+11:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+e:null
+14:[["$","title","0",{"children":"Brendi — Recursos entregues ao cliente final · Clone Anything"}],["$","meta","1",{"name":"description","content":"Teardowns de empresas, produtos e modelos de negócio: preço em todas as camadas, stack verificada, open source com licença e prompt de reconstrução."}],["$","meta","2",{"name":"robots","content":"index, follow"}]]

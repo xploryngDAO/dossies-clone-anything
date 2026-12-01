@@ -1,0 +1,398 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/08mika-44sn50.js"
+3:"/_next/static/chunks/1ed1wf-xv72in.js"
+4:I[22016,["$2","$3"],""]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+c:I[97367,["$2"],"OutletBoundary"]
+d:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[97367,["$2"],"$f"]
+12:"MetadataBoundary"
+13:I[97367,["$2"],"$12"]
+15:I[68027,["$2"],"default",1]
+:HL["/_next/static/chunks/0-6bxzc7jnu34.css","style"]
+8:X
+a:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Lb",[["$","script","script-0",{"src":"/_next/static/chunks/1ed1wf-xv72in.js","async":true,"nonce":"$undefined"}]],["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"doc","t":"d","k":"brendi-teardown","s":[]},"h":66048,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Qa"}]]
+7:[["children",{"s":"arquivo","h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Q9"}]]
+0:{"P":null,"c":["","arquivo","brendi-teardown",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0-6bxzc7jnu34.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/08mika-44sn50.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"pt-BR","children":["$","body",null,{"id":"topo","children":[["$","a",null,{"className":"skip-link","href":"#conteudo","children":"Pular para o conteúdo"}],["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"shell header-inner","children":[["$","$L4",null,{"href":"/","className":"brand","aria-label":"Clone Anything — início","children":[["$","span",null,{"className":"brand-mark","children":"CA"}],["$","span",null,{"className":"brand-text","children":[["$","strong",null,{"children":"Clone Anything"}],["$","small",null,{"children":"dossiês de engenharia reversa"}]]}]]}],["$","nav",null,{"className":"nav","aria-label":"Navegação principal","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","$L4",null,{"href":"/metodo/","children":"Método"}],["$","$L4",null,{"href":"/busca/","children":"Busca"}],["$","$L4",null,{"href":"/arquivo/","children":"Arquivo"}]]}]]}]}],["$","main",null,{"id":"conteudo","children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"shell page-head","children":[["$","span",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":["Esse documento ",["$","em",null,{"children":"não existe"}],"."]}],["$","p",null,{"className":"lede","children":"Pode ter sido renomeado, ou o dossiê ainda não foi publicado. O índice abaixo tem tudo o que está no ar."}],["$","div",null,{"className":"hero-actions","children":[["$","$L4",null,{"className":"button primary","href":"/","children":"Ver dossiês"}],["$","$L4",null,{"className":"button ghost","href":"/busca/","children":"Buscar"}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"shell footer-inner","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"Clone Anything"}],["$","p",null,{"className":"footer-line","children":"Engenharia reversa de negócios digitais. Toda afirmação carrega nível de evidência."}]]}],["$","div",null,{"className":"footer-meta","children":[["$","span",null,{"children":[1," dossiê(s)"]}],["$","span",null,{"children":[8," documentos"]}],["$","$L4",null,{"href":"/metodo/","children":"como eu analiso →"}]]}]]}]}]]}]}]]}],"p":false,"v":null},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L10",null,{"children":"$L11"}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":"$L14"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$15",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0-6bxzc7jnu34.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"qXr7jav4uGHOOCp0Q-YQH"}
+16:I[81954,["$2","$3"],"Mermaid"]
+8:C
+17:T6899,<p><strong>Data da coleta:</strong> 23/11/2026 · Fontes: site, bundle JS do app, docs oficiais (<code>ajuda.brendi.com.br</code>), Termos de Uso, busca web.
+Tudo marcado como <span class="ev ev-A" title="Nível de evidência A">verificado</span> tem evidência direta. <span class="ev ev-D" title="Nível de evidência D">estimativa</span> é cálculo meu. <span class="ev ev-B" title="Nível de evidência B">claim</span> é número que a empresa publica e não é auditável.</p>
+<hr>
+<h2 id="1-o-que-e-em-uma-frase">1. O que é, em uma frase</h2>
+<p>SaaS de <strong>canal próprio de delivery</strong> para restaurantes brasileiros: cardápio digital com link próprio + atendimento automático por IA no WhatsApp + disparos/fidelidade + operação de tráfego pago. A tese é ser &quot;o iFood no WhatsApp&quot;: você fica com o cliente, o dado e a margem, pagando mensalidade em vez de comissão.</p>
+<p>Fundada em 2020 em São José dos Campos por três ex-alunos do ITA (CEO <strong>Daniel Frageri</strong>), CNPJ 37.593.578/0001-09 (Brendi Serviços Tecnológicos Ltda). <span class="ev ev-A" title="Nível de evidência A">verificado</span>
+Aportes: R$ 650 mil (2022, com Locaweb) e US$ 6,6 milhões (Propel Ventures). <span class="ev ev-A" title="Nível de evidência A">verificado</span></p>
+<h3 id="a-origem-explica-o-produto">A origem explica o produto</h3>
+<p>Do próprio &quot;Sobre nós&quot;: a Brendi <strong>começou como agência de marketing</strong> de delivery (2021), <strong>quebrou</strong> em 2022 porque gerava tráfego mas o atendimento manual não sustentava, e renasceu em 2023 como IA de atendimento. <span class="ev ev-A" title="Nível de evidência A">verificado</span></p>
+<p>Isso não é curiosidade biográfica — é a chave de leitura de tudo:</p>
+<ul>
+<li>o produto tem <strong>DNA de agência</strong>, por isso &quot;tráfego pago operado&quot; é módulo nativo e não parceria;</li>
+<li>o canal de venda principal são <strong>agências e consultores</strong> (programa de parceiros), porque eles já têm a relação com o restaurante;</li>
+<li>o discurso é de <strong>dor operacional</strong> (&quot;sai do balcão&quot;), não de feature.</li>
+</ul>
+<hr>
+<h2 id="2-o-produto-real-o-que-existe-de-fato">2. O produto real (o que existe de fato)</h2>
+<p>A documentação oficial é a fonte de verdade — e mostra bem mais maturidade do que a landing page sugere.</p>
+<h3 id="nucleo">Núcleo</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Módulo</th>
+<th>O que faz</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Cardápio digital</td>
+<td>Link/domínio próprio, Pix e cartão, agendamento, sugestão de adicional, &quot;gerando descrição&quot; por IA, importação de cardápio por IA (<code>/ai-menu-import</code>)</td>
+</tr>
+<tr>
+<td>Atendimento (Brenda)</td>
+<td>IA no WhatsApp 24h: entende texto, áudio, foto e figurinha; fecha pedido; tira dúvida; chama humano</td>
+</tr>
+<tr>
+<td>Gestor de pedidos</td>
+<td>Kanban por status (Em análise → A cobrar → Em preparo → Pronto → Em entrega → Finalizado)</td>
+</tr>
+<tr>
+<td>Cozinha</td>
+<td>KDS (<code>/menu/kds</code>), fila de produção, &quot;delivery board&quot;, alerta de atraso</td>
+</tr>
+<tr>
+<td>Motoboys</td>
+<td>Fila de despacho, acerto de entregas, zonas por polígono</td>
+</tr>
+<tr>
+<td>Retenção</td>
+<td>Disparos em massa, recuperador de clientes inativos, cupons, cashback/fidelidade</td>
+</tr>
+<tr>
+<td>Tráfego pago</td>
+<td>Campanhas Meta, criativos e ajuste semanal operados (agente &quot;Anderson&quot;)</td>
+</tr>
+<tr>
+<td>Relatórios</td>
+<td>Lucro por prato, CMV, caixa, faturamento por canal</td>
+</tr>
+<tr>
+<td>Multi-loja</td>
+<td>Subdomínio <code>multilojas</code>, papéis (Dono, Gerente, Gestor de Tráfego, Operador), sandbox</td>
+</tr>
+<tr>
+<td>Integrações</td>
+<td>iFood, 99Food, Keeta; PDV: Saipos, Colibri, Foody, Pick N Go, Glow; tracking: GA4, GTM, Meta Pixel, Google Ads; <strong>API pública</strong></td>
+</tr>
+</tbody></table></div>
+<h3 id="o-truque-de-produto-11-personas-sobre-11-modulos">O truque de produto: 11 personas sobre 11 módulos</h3>
+<p>Brenda (atendimento), Anderson (ads), Kleber (social), Hugo (entregas), Finn (caixa), Wilson (suporte), Gabriel (cardápio), Rosi (cozinha), Fred (metas), Marta (recompra), Melissa (marketplace). <span class="ev ev-A" title="Nível de evidência A">verificado</span></p>
+<p>Não são 11 IAs. São <strong>11 superfícies de um mesmo sistema</strong>, cada uma com nome, rosto e uma frase de valor. Isso resolve dois problemas de uma vez: (a) transforma uma lista de features em &quot;um time que trabalha por você&quot;; (b) vende <strong>serviço</strong> como se fosse <strong>software</strong> — o que justifica preço e reduz comparação com concorrente de cardápio.</p>
+<h3 id="o-detalhe-que-quase-ninguem-ve-clonagem-de-voz">O detalhe que quase ninguém vê: clonagem de voz</h3>
+<p>Cláusula 12 dos Termos: o cliente <strong>autoriza a coleta de amostras da própria voz</strong> para &quot;geração, personalização e operação de atendimentos automatizados por IA&quot;. <span class="ev ev-A" title="Nível de evidência A">verificado</span></p>
+<p>Ou seja: a Brenda pode responder em áudio <strong>com a voz do dono</strong>. É o maior diferencial de percepção do produto — e o maior passivo de LGPD (dado biométrico, consentimento revogável, retenção não especificada).</p>
+<h3 id="aichef-plano-de-entrada-nao-aquisicao">aíChef = plano de entrada, não aquisição</h3>
+<p>A doc fala em &quot;plano aíChef&quot; para lojas de perfil mais simples, com migração para a Brendi (&quot;lojas que vieram do aíChef&quot;). Existe app iOS &quot;aíChef – delivery por conversa&quot;. <span class="ev ev-A" title="Nível de evidência A">verificado</span> Não achei domínio próprio no ar: funciona como <strong>marca de entrada / funil</strong>, não como empresa separada.</p>
+<hr>
+<h2 id="3-como-foi-construido">3. Como foi construído</h2>
+<h3 id="stack-completa-verificado">Stack completa <span class="ev ev-A" title="Nível de evidência A">verificado</span></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Camada</th>
+<th>Tecnologia</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Site de marketing</td>
+<td><strong>Astro 5.18.1</strong>, estático, atrás do <strong>Cloudflare</strong>, fontes self-hosted, CSP estrita, sitemap e robots gerenciados pelo Cloudflare</td>
+</tr>
+<tr>
+<td>Blog</td>
+<td><strong>WordPress</strong> em <code>/blog</code> + plugin <strong>AI Growth Agent (AI Growth SEO v4.22.3)</strong> → conteúdo SEO gerado/otimizado por IA, incluindo Web Stories</td>
+</tr>
+<tr>
+<td>Documentação</td>
+<td><strong>Mintlify</strong> (<code>ajuda.brendi.com.br</code>)</td>
+</tr>
+<tr>
+<td>App (painel)</td>
+<td>SPA <strong>Vue 3 + Quasar + Vite</strong>, bundle em CDN próprio (<code>assets.brendi.com.br</code>), code-splitting por rota</td>
+</tr>
+<tr>
+<td>Backend</td>
+<td><strong>Firebase</strong> (Auth via identitytoolkit, <strong>Firestore</strong>), <strong>Cloud Functions</strong> em <code>us-central1</code> do projeto <code>brendi-app</code></td>
+</tr>
+<tr>
+<td>Streaming de IA</td>
+<td><code>POST /brenda-agent/chat/stream/mine</code> — resposta em <strong>SSE</strong></td>
+</tr>
+<tr>
+<td>Mapas</td>
+<td>Google Maps JS (places, geometry) + <strong>Leaflet + Leaflet-Geoman</strong> → desenho de polígonos = zonas e taxas de entrega</td>
+</tr>
+<tr>
+<td>Observabilidade</td>
+<td><strong>Sentry</strong> + <strong>PostHog</strong> + GA4 (<code>G-RMNQL351T8</code>) + GTM (<code>GTM-W85V8NQ</code>)</td>
+</tr>
+<tr>
+<td>Subdomínios</td>
+<td><code>app</code>, <code>assets</code>, <code>multilojas</code>, <code>redes</code>, <code>suporte</code>, <code>ajuda</code>, <code>desk.brenditech.com</code></td>
+</tr>
+</tbody></table></div>
+<h3 id="rotas-do-painel-mapa-do-produto-real">Rotas do painel (mapa do produto real)</h3>
+<p><code>/menu</code> <code>/menu/kds</code> <code>/menu/kitchen</code> <code>/menu/delivery-board</code> <code>/menu/motoboy-queue</code> <code>/menu/attendance/settings</code> <code>/menu/retention/whatsapp</code> <code>/couriers</code> <code>/coupons</code> <code>/reports</code> <code>/finance</code> <code>/financial</code> <code>/insights</code> <code>/integrations</code> <code>/agents</code> <code>/brenda-gestora</code> <code>/brenda-gestora/agents</code> <code>/campanha/meta-ads</code> <code>/social</code> <code>/content</code> <code>/reactivation</code> <code>/acquisition</code> <code>/ai-menu-import</code> <code>/presencial</code> <code>/store-admin</code></p>
+<h3 id="a-decisao-de-arquitetura-mais-importante-e-a-mais-arriscada">A decisão de arquitetura mais importante (e a mais arriscada)</h3>
+<p>O WhatsApp é conectado por <strong>QR Code (WhatsApp Web / não-oficial)</strong>. A própria doc diz, textualmente:</p>
+<blockquote>
+<p>&quot;Como não é a forma oficial de usar o WhatsApp para atendimento automático, o <strong>WhatsApp pode restringir ou banir o número</strong> se a loja enviar muitas mensagens.&quot;</p>
+</blockquote>
+<p>E exige três confirmações do lojista antes de conectar: número &quot;aquecido&quot;, uso orgânico no início, ciência do risco de banimento. <span class="ev ev-A" title="Nível de evidência A">verificado</span></p>
+<p>Há uma <strong>conexão oficial com a Meta</strong> em rollout, flag-ada (&quot;Em liberação&quot;, aparece só para parte das lojas). Duas rotas convivem, com a oficial chamada de &quot;Conexão rápida&quot;.</p>
+<p><strong>Por que fizeram isso:</strong> custo marginal. Conexão não-oficial = <strong>zero custo por mensagem</strong>. API oficial da Meta custa por conversa. Com 70 milhões de atendimentos acumulados, isso é a diferença entre margem de software e margem de call center. É também a razão pela qual o plano mais barato consegue custar R$ 120.</p>
+<h3 id="detalhe-de-infra-que-vaza">Detalhe de infra que vaza</h3>
+<p><code>/sitemap.xml</code> responde <code>301 → http://brendi.com.br:8080/sitemap-index.xml</code>. Ou seja: <strong>nginx interno na 8080</strong> servindo o Astro, na frente do Cloudflare. Pequeno vazamento, mas mostra que a borda é Cloudflare + nginx próprio, não Vercel/Netlify.</p>
+<hr>
+<h2 id="4-modelo-de-negocio">4. Modelo de negócio</h2>
+<h3 id="preco-verificado-na-doc-de-assinatura">Preço <strong>[verificado na doc de assinatura]</strong></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Faturamento no canal Brendi (mês)</th>
+<th>Mensalidade</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Até R$ 3.000</td>
+<td><strong>R$ 120 fixo</strong></td>
+</tr>
+<tr>
+<td>R$ 3.000 a R$ 7.500</td>
+<td><strong>4% do faturamento</strong></td>
+</tr>
+<tr>
+<td>Acima de R$ 7.500</td>
+<td><strong>R$ 300 fixo</strong></td>
+</tr>
+</tbody></table></div>
+<p>Lojas antigas: mínimo R$ 60 e primeira faixa até R$ 1.500. A mensalidade mínima de R$ 120 vale para lojas criadas a partir de 18/06/2026. <span class="ev ev-A" title="Nível de evidência A">verificado</span></p>
+<h3 id="receitas-empilhadas">Receitas empilhadas</h3>
+<ol>
+<li><strong>Mensalidade</strong> — R$ 120 a R$ 300.</li>
+<li><strong>Pagamentos online</strong> — R$ 0,40 + 0,5% por pedido; repasse D+1 após as 12h. Exemplo da própria doc: pedido de R$ 50 no Pix = R$ 0,65. <span class="ev ev-A" title="Nível de evidência A">verificado</span></li>
+<li><strong>Tráfego pago</strong> — R$ 60/semana de operação (≈ R$ 240/mês) + mídia a partir de R$ 10/dia, 100% para o anúncio. <span class="ev ev-A" title="Nível de evidência A">verificado</span> Note: o upsell de ads vale <strong>mais que a mensalidade</strong>.</li>
+<li><strong>Carteira (&quot;Saldo Brendi&quot;)</strong> — a mensalidade é debitada de saldo interno; entrada por Pix. Isso é float, não só cobrança.</li>
+<li><strong>Parceiros</strong> — 30% de comissão recorrente nos primeiros meses; 300+ agências ativas. <span class="ev ev-A" title="Nível de evidência A">verificado</span></li>
+<li><strong>Referral / creators / cupom</strong> — programas de aquisição, não de receita.</li>
+</ol>
+<h3 id="a-matematica-do-modelo-estimativa">A matemática do modelo <span class="ev ev-D" title="Nível de evidência D">estimativa</span></h3>
+<ul>
+<li>9.500 lojas × ticket médio ~R$ 200 = <strong>~R$ 1,9 M/mês ≈ R$ 22,8 M/ano</strong> (~US$ 4 M).</li>
+<li>Contra US$ 6,6 M levantados: <strong>~5,7x ARR</strong>. Múltiplo apertado mas plausível em estágio de crescimento.</li>
+<li><strong>Pagamentos</strong>: se 30% dos 50 mi pedidos foram pagos online com ticket ~R$ 60 → ~R$ 0,70/pedido → <strong>~R$ 10 M acumulados</strong>.</li>
+<li><strong>Ads ops</strong>: se 20% das lojas assinam a R$ 240/mês → <strong>~R$ 456 mil/mês</strong>.</li>
+<li>Mix provável: ~65–70% mensalidade, ~20% pagamentos, ~10–15% serviços.</li>
+</ul>
+<h3 id="o-teto-de-r-300-e-uma-escolha-estrategica-e-um-problema">O teto de R$ 300 é uma escolha estratégica e um problema</h3>
+<ul>
+<li><strong>A favor:</strong> mata a objeção &quot;comissão&quot; de forma brutalmente simples e vira argumento de venda contra o iFood (12% a 27% por pedido, plano básico 12% + 3,2% de pagamento). <strong>[verificado no site do iFood]</strong></li>
+<li><strong>Contra:</strong> acima de R$ 7.500 de GMV a Brendi cobra 1,5% ou menos — e no limite, quase nada. Uma loja que fatura R$ 100 mil/mês paga os mesmos R$ 300. <strong>Ela não consegue monetizar a conta grande</strong> pelo core, só por ads e pagamentos. Isso empurra a empresa para volume e para cima de contas pequenas, onde o churn é maior.</li>
+</ul>
+<h3 id="sobre-0-de-comissao">Sobre &quot;0% de comissão&quot;</h3>
+<p>Entre R$ 3.000 e R$ 7.500 a cobrança é <strong>4% do faturamento</strong> — economicamente é uma comissão, com teto. O claim &quot;0% de comissão&quot; é verdadeiro só na leitura literal (não é percentual por pedido no topo e na base). <strong>É o ponto mais frágil do posicionamento</strong> se um concorrente quiser atacar: o gráfico real é uma rampa de 4% que satura em R$ 300.</p>
+<hr>
+<h2 id="5-estrategia-de-aquisicao-o-que-da-para-copiar-amanha">5. Estratégia de aquisição (o que dá para copiar amanhã)</h2>
+<p>Isso aqui é tão bem montado quanto o produto:</p>
+<ol>
+<li><strong>Ferramentas gratuitas como ímã de intenção</strong>: <code>calculadora-taxa-ifood</code>, <code>calculadora-taxas-delivery</code>, <code>comparativo-ifood-99food-keeta</code>, <code>cmv</code>, <code>keeta-para-restaurantes</code>. Capturam quem está pesquisando &quot;quanto o iFood leva&quot;.</li>
+<li><strong>SEO programático</strong>: 28 páginas no sitemap, uma por dor/produto (&quot;sistema para delivery&quot;, &quot;recuperador de clientes&quot;, &quot;programa de fidelidade&quot;, &quot;cupom&quot;, &quot;disparos&quot;).</li>
+<li><strong>Blog com conteúdo gerado por IA</strong> em escala, via plugin de SEO. Custo marginal ~zero.</li>
+<li><strong>Páginas de comparação por concorrente/marketplace</strong> — a mesma jogada que o iFood usa contra a concorrência, aplicada contra o iFood.</li>
+<li><strong>Canal de parceiros com 30% recorrente</strong> — CAC pago em receita futura, não em caixa antecipado.</li>
+<li><strong>Onboarding de 5 campos</strong> (nome, empresa, computador?, como conheceu, faturamento) — qualificação embutida no cadastro.</li>
+<li><strong>Teste de 15 dias sem cartão</strong> + migração assistida em 15 min (&quot;no ar em 15 minutos&quot;) como promessa de atrito zero.</li>
+</ol>
+<hr>
+<h2 id="6-riscos-estruturais">6. Riscos estruturais</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Risco</th>
+<th>Gravidade</th>
+<th>Por quê</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Banimento de WhatsApp</strong></td>
+<td>Alta</td>
+<td>A conexão principal é não-oficial e a doc admite o risco. Um produto de <strong>disparos em massa</strong> sobre conexão não-oficial é a receita exata para bloqueio. Um evento de ban em escala = churn em massa.</td>
+</tr>
+<tr>
+<td><strong>Migração para API oficial encarece o core</strong></td>
+<td>Alta</td>
+<td>Cada conversa passa a custar. O plano de R$ 120 pode deixar de fechar a conta.</td>
+</tr>
+<tr>
+<td><strong>Teto de R$ 300</strong></td>
+<td>Média</td>
+<td>Não monetiza conta grande; ARPU baixo força volume e pressão de churn.</td>
+</tr>
+<tr>
+<td><strong>Custo de inferência</strong></td>
+<td>Média</td>
+<td>Áudio + foto + figurinha + 70 mi atendimentos. Mesmo a US$ 0,01/conversa dá ~US$ 700 mil acumulados.</td>
+</tr>
+<tr>
+<td><strong>LGPD / voz</strong></td>
+<td>Média-alta</td>
+<td>Biometria de voz + IA + pagamentos + WhatsApp não-oficial. Superfície grande, e a cláusula de voz é a mais exposta.</td>
+</tr>
+<tr>
+<td><strong>Claims não auditáveis</strong></td>
+<td>Baixa</td>
+<td>&quot;+70 mi atendimentos&quot;, &quot;+R$ 2 bi faturados&quot;, &quot;aumento de até 80% nas vendas&quot;. Números de marketing sem lastro público.</td>
+</tr>
+<tr>
+<td><strong>Dependência de Firebase</strong></td>
+<td>Baixa-média</td>
+<td>Firestore + Functions em us-central1. Escala bem, mas custo de leitura/escrita em pico de pedidos é previsível e pouco elástico.</td>
+</tr>
+</tbody></table></div>
+<p><strong>Onde a Brendi é realmente boa:</strong> a combinação de (a) custo marginal quase zero de atendimento, (b) canal de parceiros que já vende, (c) preço ancorado na dor do iFood e (d) produto que parece serviço. Nenhum concorrente brasileiro junta as quatro coisas.</p>
+<hr>
+<h2 id="7-servicos-similares-comparativo">7. Serviços similares — comparativo</h2>
+<h3 id="precos-verificados-mensais-salvo-indicado">Preços verificados (mensais, salvo indicado)</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Serviço</th>
+<th>Entrada</th>
+<th>Plano principal</th>
+<th>Teto</th>
+<th>Modelo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Brendi</strong></td>
+<td>R$ 120</td>
+<td>4% do GMV entre R$ 3k–7,5k</td>
+<td><strong>R$ 300</strong></td>
+<td>Mensalidade + pagamento (0,40 + 0,5%) + ads R$ 60/sem</td>
+</tr>
+<tr>
+<td><strong>Anota AI</strong></td>
+<td>R$ 99,99 (≤150 pedidos)</td>
+<td>R$ 199,99 (151–250)</td>
+<td><strong>R$ 299,99</strong></td>
+<td>Preço por <strong>volume de pedidos</strong>; anual 12x R$ 99,99 ilimitado</td>
+</tr>
+<tr>
+<td><strong>Goomer</strong></td>
+<td>Grátis (R$ 1,39/pedido excedente)</td>
+<td>Básico R$ 99,90 / Automatizar R$ 184,90 / Integrar R$ 299,90</td>
+<td>R$ 299,90</td>
+<td>Por plano/feature</td>
+</tr>
+<tr>
+<td><strong>Cardápio Web</strong></td>
+<td>R$ 209,99 (R$ 179,99 anual)</td>
+<td>—</td>
+<td>—</td>
+<td>Por plano</td>
+</tr>
+<tr>
+<td><strong>OlaClick</strong></td>
+<td>Grátis</td>
+<td>Advanced R$ 73,30 (R$ 64 anual, 400 pedidos)</td>
+<td>—</td>
+<td>Por plano</td>
+</tr>
+<tr>
+<td><strong>iFood</strong></td>
+<td>12% + 3,2% pagamento</td>
+<td>até 27% (entrega parceiro)</td>
+<td>—</td>
+<td><strong>Comissão por pedido</strong></td>
+</tr>
+<tr>
+<td><strong>Owner.com</strong> (EUA, benchmark)</td>
+<td>$249 + 5%</td>
+<td>$499 flat</td>
+<td>—</td>
+<td>Assinatura + % (e 5% do cliente)</td>
+</tr>
+</tbody></table></div>
+<h3 id="leitura-do-quadro">Leitura do quadro</h3>
+<ul>
+<li><strong>O teto de R$ 300 não é coincidência</strong>: Anota AI termina em R$ 299,99 e Goomer em R$ 299,90. Existe um <strong>preço psicológico de mercado em R$ 300</strong> para &quot;sistema de delivery completo&quot; no Brasil. Brendi entrou exatamente nele.</li>
+<li><strong>A Brendi inovou na métrica de cobrança</strong>: Anota AI cobra por <em>pedido</em>, Goomer por <em>feature</em>, Brendi por <em>faturamento</em>. Cobrar por faturamento alinha o preço ao valor e faz o cliente crescer &quot;sem susto&quot; — mas limita a receita.</li>
+<li><strong>Ela é a mais barata da faixa</strong>: R$ 120 de entrada contra R$ 209,99 do Cardápio Web. É aquisição agressiva por preço, subsidiada pelo custo zero de WhatsApp.</li>
+<li><strong>Ninguém no Brasil empilha ads operado + fidelidade + IA no mesmo pacote</strong> por esse preço. O concorrente mais próximo em escopo é a Anota AI; em cardápio, Cardápio Web e Goomer; em ambição, o Owner.com.</li>
+<li><strong>Contra o iFood a conta fecha fácil no discurso</strong>: R$ 300 ≈ comissão de 2 a 3 pedidos de R$ 60. O argumento é matematicamente trivial de entender — e por isso funciona.</li>
+</ul>
+<h3 id="onde-cada-um-ganha">Onde cada um ganha</h3>
+<ul>
+<li><strong>Brendi ganha</strong> em: escopo empilhado, preço de entrada, IA conversacional (áudio/figurinha), operação de anúncio inclusa, canal de parceiros.</li>
+<li><strong>Anota AI ganha</strong> em: previsibilidade de preço por volume e marca/volume instalado em IA de WhatsApp.</li>
+<li><strong>Goomer ganha</strong> em: ecossistema e integrações de PDV/marketplace, tempo de mercado.</li>
+<li><strong>Cardápio Web ganha</strong> em: robustez de cardápio e base instalada de operação.</li>
+<li><strong>iFood ganha</strong> em: demanda. É onde o cliente está — e é justamente por isso que a Brendi vende &quot;não saia do iFood, some a ele&quot;.</li>
+</ul>
+<hr>
+<h2 id="8-se-eu-fosse-clonar-o-blueprint">8. Se eu fosse clonar: o blueprint</h2>
+<p>Ordem que eu seguiria, do que dá receita mais rápido para o que é defensável.</p>
+<h3 id="fase-1-nucleo-que-ja-vende-4-6-semanas">Fase 1 — Núcleo que já vende (4–6 semanas)</h3>
+<p>Cardápio digital com link próprio + Pix/cartão + gestor de pedidos (kanban) + KDS simples.
+<strong>Stack:</strong> Next.js ou Vue+Quasar, Postgres (não Firestore — o modelo é relacional: loja, produto, pedido, item, cupom), Stripe/Mercado Pago Connect para split, S3+CloudFront para imagens.
+<strong>Por que Postgres:</strong> relatórios de lucro por prato e CMV exigem agregação; Firestore encarece isso.</p>
+<h3 id="fase-2-o-diferencial-2-4-semanas">Fase 2 — O diferencial (2–4 semanas)</h3>
+<p>Atendimento IA no WhatsApp. <strong>Aqui eu não copiaria a Brendi</strong>: iria de <strong>API oficial da Meta (Cloud API)</strong> desde o dia 1. O custo por conversa é real, mas:</p>
+<ul>
+<li>não há risco de banir o número do cliente (o pior churn possível);</li>
+<li>permite template message aprovado para disparos (a Brendi depende de conexão não-oficial justamente porque disparo em massa fora de template é o que a Meta proíbe);</li>
+<li>o preço do plano pode ser 15–20% maior e ainda vence no comparativo.
+<strong>Modelo:</strong> LLM com function calling sobre o catálogo (não RAG genérico) — o pedido é uma transação, não uma conversa. Áudio: Whisper. Figurinha/foto: ignorar honestamente é melhor que errar.
+<strong>Custo por conversa</strong> a controlar: cache de catálogo, contexto curto, modelo pequeno para intenção e grande só para exceção.</li>
+</ul>
+<h3 id="fase-3-retencao-2-semanas">Fase 3 — Retenção (2 semanas)</h3>
+<p>Recuperador de inativo (job diário sobre último pedido), cupom com margem protegida, cashback. É o que sustenta LTV e o que a Brendi chama de Marta/Melissa.</p>
+<h3 id="fase-4-aquisicao-continua-e-o-verdadeiro-moat">Fase 4 — Aquisição (contínua, é o verdadeiro moat)</h3>
+<p>Ferramentas gratuitas de calculadora de taxa de marketplace + páginas de comparação + programa de parceiros com 30% recorrente. <strong>O produto é copiável em 2 meses; a rede de agências não.</strong></p>
+<h3 id="o-que-eu-faria-diferente-da-brendi">O que eu faria diferente da Brendi</h3>
+<ol>
+<li><strong>Conexão oficial da Meta desde o início</strong> — troca uma vantagem de custo por eliminar o risco existencial.</li>
+<li><strong>Cobrar por faixa com teto maior</strong> (ex.: R$ 300 até R$ 10k, R$ 500 acima) — o teto de R$ 300 dela é dinheiro deixado na mesa em conta grande.</li>
+<li><strong>Não chamar de &quot;0% comissão&quot;</strong> se houver faixa percentual. Vender &quot;previsível e com teto&quot; é mais defensável e não arma o concorrente.</li>
+<li><strong>Relatório de lucro por prato como produto principal</strong>, não como aba. É a única coisa que o iFood nunca vai dar ao restaurante, e é o que o dono mostra para o contador.</li>
+<li><strong>Multi-canal desde o início</strong> (iFood + 99Food + Keeta num único gestor). A Brendi já faz isso, mas como integração; como proposta central ela venderia melhor: &quot;pare de ter 3 tablets&quot;.</li>
+</ol>
+<h3 id="custo-estimado-de-operacao-estimativa">Custo estimado de operação <span class="ev ev-D" title="Nível de evidência D">estimativa</span></h3>
+<ul>
+<li>Infra (Postgres gerenciado + funções + CDN + storage): R$ 300–800/mês até 200 lojas.</li>
+<li>LLM: ~R$ 0,03–0,15 por conversa de pedido concluída (áudio mais caro).</li>
+<li>WhatsApp oficial: por conversa iniciada pelo negócio (templates) ou janela de 24h iniciada pelo cliente.</li>
+<li><strong>Ponto de equilíbrio por loja:</strong> com mensalidade de R$ 120 e ~600 conversas/mês, o custo de IA + WhatsApp consome a maior parte. <strong>É por isso que a Brendi usa QR.</strong> Clonar com API oficial exige preço de entrada maior ou franquia de conversas.</li>
+</ul>
+<hr>
+<h2 id="9-veredito">9. Veredito</h2>
+<p><strong>O que a Brendi é:</strong> uma empresa de marketing que virou software. O produto é bom, mas o que ela realmente vendeu foi <strong>a decisão de sair do balcão</strong> — e ela empacotou essa decisão em 11 personagens com nome.</p>
+<p><strong>O que ela acertou:</strong> cobrar por faturamento em vez de por pedido (alinhamento de incentivo raro no mercado brasileiro), teto de R$ 300 como arma contra o iFood, conexão WhatsApp de custo zero para sustentar preço de entrada, e um canal de parceiros que resolve CAC.</p>
+<p><strong>O que ela deixou aberto:</strong> risco de banimento em escala, impossibilidade de monetizar conta grande, e um &quot;0% de comissão&quot; que não sobrevive a 5 minutos de auditoria de um concorrente bem-intencionado.</p>
+<p><strong>O que eu copiaria sem pensar:</strong> a escada de preço por faturamento, o empilhamento de ads operado + fidelidade no mesmo pacote, e as calculadoras de taxa como ímã de SEO.</p>
+<p><strong>O que eu não copiaria:</strong> a conexão QR como caminho principal, o teto de R$ 300, e a nomenclatura de &quot;comissão zero&quot;.</p>
+<hr>
+<h3 id="o-que-nao-deu-para-verificar">O que não deu para verificar</h3>
+<ul>
+<li>Números de escala (9.500 lojas, R$ 2 bi, 50 mi pedidos, 70 mi atendimentos) — claims da empresa, sem lastro público.</li>
+<li>ARPU real, churn, CAC e payback — não públicos.</li>
+<li>Qual LLM roda a Brenda por trás das Cloud Functions (não aparece no bundle; está no servidor).</li>
+<li>Detalhes do plano aíChef (preço e escopo) — não há página pública.</li>
+<li>Custo real da migração para a API oficial da Meta.</li>
+</ul>
+b:["$","div",null,{"className":"shell doc-layout single","children":["$","div",null,{"className":"doc-main","children":[["$","nav",null,{"className":"breadcrumb","aria-label":"Trilha","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","span",null,{"aria-hidden":true,"children":"/"}],["$","$L4",null,{"href":"/arquivo/","children":"Arquivo"}],["$","span",null,{"aria-hidden":true,"children":"/"}],["$","span",null,{"children":"Brendi — Teardown completo + concorrentes"}]]}],["$","header",null,{"className":"doc-head","children":[["$","span",null,{"className":"eyebrow","children":"Arquivo · documento preservado"}],["$","h1",null,{"children":"Brendi — Teardown completo + concorrentes"}],["$","div",null,{"className":"meta-row","children":[["$","span",null,{"children":["3.223"," palavras"]}],["$","span",null,{"children":["~",15," min"]}]]}]]}],[["$","$L16",null,{}],["$","div",null,{"className":"reader-grid","children":[["$","article",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$17"}}],"$L18"]}]],"$L19"]}]}]
+18:["$","aside",null,{"className":"toc","aria-label":"Nesta página","children":[["$","span",null,{"className":"eyebrow","children":"Nesta página"}],["$","ol",null,{"children":[["$","li","1-o-que-e-em-uma-frase",{"children":["$","a",null,{"href":"#1-o-que-e-em-uma-frase","children":"1. O que é, em uma frase"}]}],["$","li","2-o-produto-real-o-que-existe-de-fato",{"children":["$","a",null,{"href":"#2-o-produto-real-o-que-existe-de-fato","children":"2. O produto real (o que existe de fato)"}]}],["$","li","3-como-foi-construido",{"children":["$","a",null,{"href":"#3-como-foi-construido","children":"3. Como foi construído"}]}],["$","li","4-modelo-de-negocio",{"children":["$","a",null,{"href":"#4-modelo-de-negocio","children":"4. Modelo de negócio"}]}],["$","li","5-estrategia-de-aquisicao-o-que-da-para-copiar-amanha",{"children":["$","a",null,{"href":"#5-estrategia-de-aquisicao-o-que-da-para-copiar-amanha","children":"5. Estratégia de aquisição (o que dá para copiar amanhã)"}]}],["$","li","6-riscos-estruturais",{"children":["$","a",null,{"href":"#6-riscos-estruturais","children":"6. Riscos estruturais"}]}],["$","li","7-servicos-similares-comparativo",{"children":["$","a",null,{"href":"#7-servicos-similares-comparativo","children":"7. Serviços similares — comparativo"}]}],["$","li","8-se-eu-fosse-clonar-o-blueprint",{"children":["$","a",null,{"href":"#8-se-eu-fosse-clonar-o-blueprint","children":"8. Se eu fosse clonar: o blueprint"}]}],["$","li","9-veredito",{"children":["$","a",null,{"href":"#9-veredito","children":"9. Veredito"}]}]]}],["$","a",null,{"className":"toc-top","href":"#topo","children":"↑ voltar ao topo"}]]}]
+19:["$","nav",null,{"className":"doc-pager","children":[["$","$L4",null,{"href":"/arquivo/","children":[["$","span",null,{"className":"eyebrow","children":"arquivo"}],["$","strong",null,{"children":"← Ver todos os documentos"}]]}],["$","$L4",null,{"className":"next","href":"/","children":[["$","span",null,{"className":"eyebrow","children":"dossiês"}],["$","strong",null,{"children":"Ir para o acervo →"}]]}]]}]
+11:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+e:null
+14:[["$","title","0",{"children":"Brendi — Teardown completo + concorrentes · Clone Anything"}],["$","meta","1",{"name":"description","content":"Teardowns de empresas, produtos e modelos de negócio: preço em todas as camadas, stack verificada, open source com licença e prompt de reconstrução."}],["$","meta","2",{"name":"robots","content":"index, follow"}]]
