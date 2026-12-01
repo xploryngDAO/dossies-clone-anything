@@ -1,0 +1,682 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/08mika-44sn50.js"
+3:"/_next/static/chunks/1ed1wf-xv72in.js"
+4:I[22016,["$2","$3"],""]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+1a:"ViewportBoundary"
+1b:I[97367,["$2"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[97367,["$2"],"$1c"]
+1e:"$Sreact.suspense"
+:HL["/_next/static/chunks/0-6bxzc7jnu34.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"shell doc-layout","children":[["$","aside",null,{"className":"doc-sidebar","aria-label":"Documentos do dossiê","children":[["$","$L4",null,{"className":"back-link","href":"/analise/reviews-ecommerce-brasil/","children":["← ","Reviews e reputação de e-commerce no Brasil (2026)"]}],["$","span",null,{"className":"eyebrow","children":"Documentos"}],["$","ol",null,{"children":[["$","li","00-mercado",{"children":["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/00-mercado/","children":[["$","span",null,{"children":"01"}],"Mercado"]}]}],["$","li","01-konfidency",{"children":["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/01-konfidency/","children":[["$","span",null,{"children":"02"}],"Konfidency"]}]}],["$","li","02-ra-reviews",{"children":["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/02-ra-reviews/","children":[["$","span",null,{"children":"03"}],"RA Reviews (ex-Trustvox)"]}]}],["$","li","03-avala",{"children":["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/03-avala/","children":[["$","span",null,{"children":"04"}],"AVALA Reviews"]}]}],["$","li","04-tecnologia",{"className":"current","children":["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/04-tecnologia/","children":[["$","span",null,{"children":"05"}],"Tecnologia"]}]}],["$","li","05-prompt-reconstrucao",{"children":["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/05-prompt-reconstrucao/","children":[["$","span",null,{"children":"06"}],"Prompt"]}]}]]}]]}],["$","div",null,{"className":"doc-main","children":[["$","nav",null,{"className":"breadcrumb","aria-label":"Trilha","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","span",null,{"aria-hidden":true,"children":"/"}],["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/","children":"Reviews e reputação de e-commerce no Brasil (2026)"}],"$L11","$L12"]}],"$L13",["$L14","$L15"],"$L16"]}]]}],["$L17"],"$L18"]}],"p":"$@19","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"doc","t":"d","k":"04-tecnologia","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"reviews-ecommerce-brasil","s":[]},"h":196704,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"analise","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0-6bxzc7jnu34.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/08mika-44sn50.js","async":true}]],["$","html",null,{"lang":"pt-BR","children":["$","body",null,{"id":"topo","children":[["$","a",null,{"className":"skip-link","href":"#conteudo","children":"Pular para o conteúdo"}],["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"shell header-inner","children":[["$","$L4",null,{"href":"/","className":"brand","aria-label":"Clone Anything — início","children":[["$","span",null,{"className":"brand-mark","children":"CA"}],["$","span",null,{"className":"brand-text","children":[["$","strong",null,{"children":"Clone Anything"}],["$","small",null,{"children":"dossiês de engenharia reversa"}]]}]]}],["$","nav",null,{"className":"nav","aria-label":"Navegação principal","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","$L4",null,{"href":"/metodo/","children":"Método"}],["$","$L4",null,{"href":"/busca/","children":"Busca"}],["$","$L4",null,{"href":"/arquivo/","children":"Arquivo"}]]}]]}]}],["$","main",null,{"id":"conteudo","children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","div",null,{"className":"shell page-head","children":[["$","span",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":["Esse documento ",["$","em",null,{"children":"não existe"}],"."]}],["$","p",null,{"className":"lede","children":"Pode ter sido renomeado, ou o dossiê ainda não foi publicado. O índice abaixo tem tudo o que está no ar."}],["$","div",null,{"className":"hero-actions","children":[["$","$L4",null,{"className":"button primary","href":"/","children":"Ver dossiês"}],["$","$L4",null,{"className":"button ghost","href":"/busca/","children":"Buscar"}]]}]]}],[]]}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"shell footer-inner","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"Clone Anything"}],["$","p",null,{"className":"footer-line","children":"Engenharia reversa de negócios digitais. Toda afirmação carrega nível de evidência."}]]}],["$","div",null,{"className":"footer-meta","children":[["$","span",null,{"children":[3," dossiê(s)"]}],["$","span",null,{"children":[20," documentos"]}],["$","$L4",null,{"href":"/metodo/","children":"como eu analiso →"}]]}]]}]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Tecnologia — Reviews e reputação de e-commerce no Brasil (2026) · Clone Anything"}],["$","meta","1",{"name":"description","content":"O que conta como concorrente: software que coleta avaliação pós-compra, modera e exibe prova social na loja (widget, estrelas, fotos/vídeos), com ou sem envio ao Google. O trabalho é o mesmo: transformar comprador em review exibível."}],["$","meta","2",{"name":"robots","content":"index, follow"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$8"}},"a":"$@20","u":"$@21","b":"Z-o_G_tMXwjTBhX6Hbwyi"}
+22:I[81954,["$2","$3"],"Mermaid"]
+25:I[97367,["$2"],"OutletBoundary"]
+11:["$","span",null,{"aria-hidden":true,"children":"/"}]
+12:["$","span",null,{"children":"Tecnologia"}]
+13:["$","header",null,{"className":"doc-head","children":[["$","span",null,{"className":"eyebrow","children":["Tecnologia"," · documento ","05"," de"," ","06"]}],["$","h1",null,{"children":"Tecnologia — como as três construíram e como reconstruir melhor"}],["$","div",null,{"className":"meta-row","children":[["$","span",null,{"children":["2.265"," palavras"]}],["$","span",null,{"children":["~",11," min"]}],["$","span",null,{"children":["coleta em ","23/11/2026"]}]]}]]}]
+14:["$","$L22",null,{}]
+23:T4cb1,<p><strong>Coleta:</strong> 23/11/2026</p>
+<p>As três empresas usam stacks maduras e baratas; a diferença está na <strong>arquitetura de coleta</strong> e no <strong>grau de acoplamento</strong>. Konfidency tem app próprio e API Node/Mongo; RA Reviews tem o grafo do Reclame Aqui; AVALA tem Azure + Paddle. A reconstrução deve ser Postgres multi-tenant, widget mínimo e WhatsApp oficial.</p>
+<h2 id="1-stack-verificada">1. Stack verificada</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Camada</th>
+<th>Konfidency</th>
+<th>RA Reviews</th>
+<th>AVALA</th>
+<th>Como verifiquei</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Site</td>
+<td>Framer (04/09/2026)</td>
+<td>dentro de <code>solucoes.reclameaqui.com.br</code></td>
+<td>Vite estático</td>
+<td>HTML, headers, <code>generator</code></td>
+</tr>
+<tr>
+<td>Borda</td>
+<td>Cloudflare</td>
+<td>Cloudflare</td>
+<td>Cloudflare</td>
+<td>headers</td>
+</tr>
+<tr>
+<td>Dashboard</td>
+<td>React CRA (<code>main.[hash].js</code>)</td>
+<td>Astro (&quot;Dash v2&quot;)</td>
+<td>React + React Router (Vite)</td>
+<td>bundles e HTML</td>
+</tr>
+<tr>
+<td>Hospedagem do front</td>
+<td>AWS S3 + CodeBuild</td>
+<td>infra do grupo</td>
+<td>Azure Blob static website</td>
+<td><code>x-amz-meta-codebuild-*</code>, <code>x-azure-ref</code></td>
+</tr>
+<tr>
+<td>API</td>
+<td>Node + <strong>MongoDB + Redis</strong></td>
+<td>API própria (JSON)</td>
+<td>Azure App Service</td>
+<td><code>/health</code>, <code>request-context</code></td>
+</tr>
+<tr>
+<td>Mídia</td>
+<td>S3 presigned (foto/vídeo)</td>
+<td>GCS (widget)</td>
+<td>storage próprio</td>
+<td>rotas <code>/presign</code>, <code>x-guploader</code></td>
+</tr>
+<tr>
+<td>Pagamento</td>
+<td>não exposto</td>
+<td>não exposto</td>
+<td><strong>Paddle</strong></td>
+<td>FAQ + CSS do Paddle</td>
+</tr>
+<tr>
+<td>Suporte</td>
+<td><strong>Crisp + Intercom</strong></td>
+<td><strong>Salesforce Experience</strong></td>
+<td>chat 24/7 (não identificado)</td>
+<td>HTML/redirects</td>
+</tr>
+<tr>
+<td>Analytics</td>
+<td>GTM + GA4</td>
+<td>GA</td>
+<td>não exposto</td>
+<td>scripts</td>
+</tr>
+<tr>
+<td>IA</td>
+<td>resumo, Q&amp;A (modelo não exposto)</td>
+<td>moderação (modelo não exposto)</td>
+<td>AVALA AI (modelo não exposto)</td>
+<td>artigos/páginas</td>
+</tr>
+</tbody></table></div>
+<p>Nenhuma das três expõe o modelo de IA no bundle. Todas usam Cloudflare. Duas usam storage estático para o front (S3/Azure) — padrão de custo baixo e deploy simples.</p>
+<h2 id="2-decisoes-de-arquitetura">2. Decisões de arquitetura</h2>
+<p><strong>Konfidency — coleta fora da loja.</strong> O app <code>kfy.app</code> recebe o pedido por API e devolve a avaliação; a loja só instala o widget. Isso permitiu integrar Shopify, VTEX, Magazord, Magento, VNDA e Nuvemshop com um fluxo só. <strong>Custo:</strong> dois scripts, onboarding assistido, dependência de demo. <strong>Risco:</strong> o link de avaliação carrega e-mail na query string — PII em log, analytics e referrer.</p>
+<p><strong>RA Reviews — reviews no grafo do Reclame Aqui.</strong> A avaliação de produto e a reclamação vivem no mesmo corpus, o que permite publicar nos dois lugares e treinar moderação com 37 milhões de exemplos. <strong>Custo:</strong> acoplamento ao core do grupo, releases lentos, dashboard legado. <strong>Risco:</strong> qualquer incidente no Reclame Aqui derruba a operação de reviews.</p>
+<p><strong>AVALA — merchant of record terceirizado.</strong> Paddle resolve imposto, câmbio e chargeback em seis países; Azure Blob serve o front por centavos. <strong>Custo:</strong> sem NF-e/PIX no Brasil, contrato em espanhol, dois fornecedores únicos. <strong>Risco:</strong> a própria política admite e-mail em arquivo público — um problema de design de endpoint, não de infra.</p>
+<h2 id="3-arquitetura-de-reconstrucao">3. Arquitetura de reconstrução</h2>
+<div class="mermaid-block"><pre class="mermaid">flowchart TB
+  subgraph Lojas[&quot;Lojas (Nuvemshop, Shopify, VTEX)&quot;]
+    W[&quot;Widget JS &lt; 15 KB&lt;br/&gt;+ dados estruturados&quot;]
+    H[&quot;Webhook de pedido&quot;]
+  end
+  subgraph Edge[&quot;Borda&quot;]
+    CDN[&quot;CloudFront + WAF&quot;]
+  end
+  subgraph App[&quot;Aplicação (AWS sa-east-1)&quot;]
+    API[&quot;NestJS API&lt;br/&gt;REST + webhooks&quot;]
+    DASH[&quot;Next.js dashboard&quot;]
+    WRK[&quot;Workers BullMQ&lt;br/&gt;e-mail, WhatsApp, IA&quot;]
+    MOD[&quot;Fila de moderação&lt;br/&gt;+ revisão humana&quot;]
+  end
+  subgraph Dados[&quot;Dados&quot;]
+    PG[(&quot;Postgres 17&lt;br/&gt;RLS por tenant&quot;)]
+    RD[(&quot;Redis&lt;br/&gt;rate limit + fila&quot;)]
+    S3[(&quot;S3&lt;br/&gt;mídia + quarentena&quot;)]
+    VEC[(&quot;pgvector&lt;br/&gt;base de conhecimento&quot;)]
+  end
+  subgraph Externos[&quot;Terceiros&quot;]
+    META[&quot;Meta Cloud API&lt;br/&gt;template utility&quot;]
+    SES[&quot;Amazon SES&lt;br/&gt;domínio do lojista&quot;]
+    LLM[&quot;LiteLLM → GPT-5 mini&lt;br/&gt;Gemini Flash&quot;]
+    PAY[&quot;Stripe + Asaas&lt;br/&gt;PIX/boleto/cartão&quot;]
+    NFE[&quot;Focus NFe&lt;br/&gt;NF-e da assinatura&quot;]
+    GH[&quot;Google Merchant&lt;br/&gt;Product Ratings&quot;]
+  end
+  W --&gt; CDN --&gt; API
+  H --&gt; API
+  DASH --&gt; API
+  API --&gt; PG
+  API --&gt; RD
+  API --&gt; S3
+  API --&gt; WRK
+  WRK --&gt; META
+  WRK --&gt; SES
+  WRK --&gt; LLM
+  LLM --&gt; VEC
+  API --&gt; PAY
+  PAY --&gt; NFE
+  API --&gt; GH
+  WRK --&gt; MOD --&gt; PG
+</pre></div>
+<p><strong>Justificativa bloco a bloco:</strong></p>
+<ul>
+<li><strong>Postgres com RLS</strong> em vez de MongoDB: o domínio é relacional (loja → pedido → solicitação → avaliação → mídia → resposta) e o produto é agregação (média, distribuição, série temporal). RLS resolve multi-tenant sem middleware e permite relatório com SQL. Mongo foi a escolha da Konfidency e explica a ausência de relatórios profundos.</li>
+<li><strong>Widget em JS puro, &lt; 15 KB:</strong> o widget roda na página de produto de terceiros; cada KB é conversão do lojista. Nada de React no widget. Dados estruturados injetados no HTML (server-side ou edge), não por JS — Google precisa ver o JSON-LD na renderização inicial.</li>
+<li><strong>Workers separados da API:</strong> coleta, e-mail, WhatsApp e IA são jobs com retry e idempotência. BullMQ basta até ~50 mil tenants; depois, Temporal.</li>
+<li><strong>Meta Cloud API direto, sem BSP:</strong> economia de 15–30% e controle do template. O risco é operacional (verificação de negócio, qualidade do número), não técnico.</li>
+<li><strong>SES com domínio do lojista:</strong> DKIM/SPF por tenant; fallback Postmark para entregabilidade.</li>
+<li><strong>LiteLLM como gateway:</strong> troca de modelo sem refatorar, controle de custo por tenant e fallback entre provedores.</li>
+<li><strong>Stripe + Asaas:</strong> Stripe para cartão/assinatura internacional; Asaas para PIX/boleto e NF-e brasileira. Paddle é atalho que custa o mercado brasileiro.</li>
+<li><strong>Focus NFe:</strong> emissão de NF-e da assinatura é obrigação, não diferencial; comprar.</li>
+</ul>
+<h2 id="4-mapa-open-source-por-capacidade">4. Mapa open source por capacidade</h2>
+<p>Verificado em <strong>23/11/2026</strong> (licença no arquivo <code>LICENSE</code>, último push e estrelas via API do GitHub). Licença é a do dia — muda.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Capacidade</th>
+<th>Candidato</th>
+<th>Licença</th>
+<th>Estrelas</th>
+<th>Último push</th>
+<th>O que falta construir</th>
+<th>Risco</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Atendimento/chat</td>
+<td><strong>Chatwoot</strong></td>
+<td>MIT (core) + enterprise</td>
+<td>40.4k</td>
+<td>23/11/2026</td>
+<td>inbox por tenant, SLA</td>
+<td>baixo</td>
+</tr>
+<tr>
+<td>NPS/pesquisas</td>
+<td><strong>Formbricks</strong></td>
+<td>AGPL-3.0 (core) + EE</td>
+<td>13.3k</td>
+<td>23/11/2026</td>
+<td>integração com pedido</td>
+<td>médio (AGPL)</td>
+</tr>
+<tr>
+<td>E-mail em massa</td>
+<td><strong>Listmonk</strong></td>
+<td>AGPL-3.0</td>
+<td>24.4k</td>
+<td>23/11/2026</td>
+<td>DKIM por tenant</td>
+<td>médio (AGPL)</td>
+</tr>
+<tr>
+<td>Automação de marketing</td>
+<td><strong>Mautic</strong></td>
+<td>GPL-3.0</td>
+<td>11.1k</td>
+<td>23/11/2026</td>
+<td>—</td>
+<td>médio (GPL)</td>
+</tr>
+<tr>
+<td>Gateway de IA</td>
+<td><strong>LiteLLM</strong></td>
+<td>MIT (fora de <code>enterprise/</code>)</td>
+<td>63.8k</td>
+<td>23/11/2026</td>
+<td>roteamento por custo</td>
+<td>baixo</td>
+</tr>
+<tr>
+<td>Orquestração de IA</td>
+<td><strong>LangGraph</strong></td>
+<td>MIT</td>
+<td>45.3k</td>
+<td>23/11/2026</td>
+<td>—</td>
+<td>baixo</td>
+</tr>
+<tr>
+<td>Vetorial</td>
+<td><strong>pgvector</strong></td>
+<td>PostgreSQL</td>
+<td>23.8k</td>
+<td>23/11/2026</td>
+<td>—</td>
+<td>baixo</td>
+</tr>
+<tr>
+<td>Vetorial dedicado</td>
+<td><strong>Qdrant</strong></td>
+<td>Apache-2.0</td>
+<td>35.7k</td>
+<td>23/11/2026</td>
+<td>—</td>
+<td>baixo</td>
+</tr>
+<tr>
+<td>Auth</td>
+<td><strong>Better Auth</strong></td>
+<td>MIT</td>
+<td>30.8k</td>
+<td>23/11/2026</td>
+<td>organizações/RBAC</td>
+<td>baixo</td>
+</tr>
+<tr>
+<td>Backend/BaaS</td>
+<td><strong>Supabase</strong></td>
+<td>Apache-2.0</td>
+<td>115.3k</td>
+<td>23/11/2026</td>
+<td>RLS própria</td>
+<td>baixo</td>
+</tr>
+<tr>
+<td>Painel admin</td>
+<td><strong>Refine</strong></td>
+<td>MIT</td>
+<td>36.1k</td>
+<td>10/09/2026</td>
+<td>telas de moderação</td>
+<td>baixo</td>
+</tr>
+<tr>
+<td>Analytics</td>
+<td><strong>PostHog</strong></td>
+<td>MIT (core) + EE</td>
+<td>41.0k</td>
+<td>23/11/2026</td>
+<td>funil por loja</td>
+<td>baixo</td>
+</tr>
+<tr>
+<td>Feature flags</td>
+<td><strong>GrowthBook</strong></td>
+<td>MIT (core) + EE</td>
+<td>8.7k</td>
+<td>23/11/2026</td>
+<td>—</td>
+<td>baixo</td>
+</tr>
+<tr>
+<td>Feature flags</td>
+<td><strong>Unleash</strong></td>
+<td>AGPL-3.0</td>
+<td>14.3k</td>
+<td>23/11/2026</td>
+<td>—</td>
+<td>médio (AGPL)</td>
+</tr>
+<tr>
+<td>Filas</td>
+<td><strong>BullMQ</strong></td>
+<td>MIT</td>
+<td>9.6k</td>
+<td>23/11/2026</td>
+<td>—</td>
+<td>baixo</td>
+</tr>
+<tr>
+<td>Workflows</td>
+<td><strong>Temporal</strong></td>
+<td>MIT</td>
+<td>24.6k</td>
+<td>23/11/2026</td>
+<td>—</td>
+<td>baixo</td>
+</tr>
+<tr>
+<td>Busca</td>
+<td><strong>Meilisearch</strong></td>
+<td>MIT + <strong>BUSL-1.1</strong> em partes EE</td>
+<td>60.0k</td>
+<td>23/11/2026</td>
+<td>—</td>
+<td>médio (open core)</td>
+</tr>
+<tr>
+<td>WhatsApp não oficial</td>
+<td><strong>Evolution API</strong></td>
+<td>Apache-2.0 + condições</td>
+<td>10.2k</td>
+<td>23/11/2026</td>
+<td>—</td>
+<td><strong>alto (ban)</strong></td>
+</tr>
+<tr>
+<td>E-commerce base</td>
+<td><strong>Medusa</strong></td>
+<td>MIT (core) + EE</td>
+<td>37.4k</td>
+<td>23/11/2026</td>
+<td>—</td>
+<td>baixo</td>
+</tr>
+<tr>
+<td>E-commerce base</td>
+<td><strong>Saleor</strong></td>
+<td>BSD-3-Clause</td>
+<td>23.6k</td>
+<td>23/11/2026</td>
+<td>—</td>
+<td>baixo</td>
+</tr>
+<tr>
+<td>E-commerce base</td>
+<td><strong>Spree</strong></td>
+<td>BSD-3-Clause</td>
+<td>15.8k</td>
+<td>23/11/2026</td>
+<td>—</td>
+<td>baixo</td>
+</tr>
+<tr>
+<td>E-commerce base</td>
+<td><strong>Shopware</strong></td>
+<td>MIT</td>
+<td>3.5k</td>
+<td>23/11/2026</td>
+<td>—</td>
+<td>baixo</td>
+</tr>
+</tbody></table></div>
+<p><strong>Evitar — verificado no arquivo de licença:</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Projeto</th>
+<th>Licença real</th>
+<th>Por que evitar</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Dify</strong></td>
+<td>Apache 2.0 modificado</td>
+<td>proíbe <strong>multi-tenant</strong> sem licença comercial — mata SaaS</td>
+</tr>
+<tr>
+<td><strong>n8n</strong></td>
+<td>Sustainable Use</td>
+<td>não é open source; restringe uso comercial</td>
+</tr>
+<tr>
+<td><strong>Typebot</strong></td>
+<td>FSL 1.1</td>
+<td>não é open source; restringe concorrência</td>
+</tr>
+<tr>
+<td><strong>Directus</strong></td>
+<td>Monospace Sustainable Core 1.0</td>
+<td>não é open source</td>
+</tr>
+<tr>
+<td><strong>MinIO</strong></td>
+<td>AGPL-3.0 + repositório <strong>arquivado</strong> (abr/2026)</td>
+<td>projeto parado; risco de segurança</td>
+</tr>
+<tr>
+<td><strong>Soketi</strong></td>
+<td>AGPL-3.0, último push mar/2025</td>
+<td>abandonado</td>
+</tr>
+<tr>
+<td><strong>QZ Tray</strong></td>
+<td>LGPL-2.1 no código, assinatura comercial</td>
+<td>não é necessário para reviews; evitar dependência</td>
+</tr>
+</tbody></table></div>
+<p><strong>Regra de uso do OSS neste projeto:</strong> o widget e o motor de reviews são <strong>construídos</strong> (são o diferencial). Tudo que é commodity — auth, e-mail, fila, flags, analytics — usa OSS ou serviço. Nada com AGPL no caminho crítico sem isolamento em serviço separado, para não contaminar o código proprietário.</p>
+<h2 id="5-build-vs-buy">5. Build vs buy</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Bloco</th>
+<th>Decisão</th>
+<th>Por quê</th>
+<th>Custo mensal estimado</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Motor de reviews + widget</td>
+<td><strong>Construir</strong></td>
+<td>é o produto; performance e SEO são diferencial</td>
+<td>R$ 0 (engenharia)</td>
+</tr>
+<tr>
+<td>Coleta WhatsApp</td>
+<td><strong>Comprar</strong> Meta Cloud API + construir orquestração</td>
+<td>regulado, commodity</td>
+<td>R$ 0,037/mensagem</td>
+</tr>
+<tr>
+<td>E-mail transacional</td>
+<td><strong>Comprar</strong> SES</td>
+<td>entregabilidade é especialidade</td>
+<td>R$ 0,0008/e-mail</td>
+</tr>
+<tr>
+<td>Pagamento</td>
+<td><strong>Comprar</strong> Stripe + Asaas</td>
+<td>PCI, PIX, boleto</td>
+<td>3–5%</td>
+</tr>
+<tr>
+<td>NF-e da assinatura</td>
+<td><strong>Comprar</strong> Focus NFe</td>
+<td>regulado</td>
+<td>R$ 0,10–0,30/nota</td>
+</tr>
+<tr>
+<td>IA</td>
+<td><strong>Comprar</strong> modelo + construir RAG</td>
+<td>modelo é commodity; contexto é produto</td>
+<td>R$ 0,01–0,05/loja</td>
+</tr>
+<tr>
+<td>Auth</td>
+<td><strong>Construir sobre</strong> Better Auth</td>
+<td>evita lock-in e preço por MAU</td>
+<td>R$ 0</td>
+</tr>
+<tr>
+<td>Moderação</td>
+<td><strong>Construir</strong> regras + LLM + fila humana</td>
+<td>é o que protege a marca</td>
+<td>R$ 0,02/avaliação</td>
+</tr>
+<tr>
+<td>Busca</td>
+<td><strong>Adiar</strong>; Postgres FTS</td>
+<td>10k tenants não precisam de Meilisearch</td>
+<td>R$ 0</td>
+</tr>
+<tr>
+<td>Analytics</td>
+<td><strong>Comprar</strong> PostHog Cloud</td>
+<td>tempo de time</td>
+<td>R$ 0–200</td>
+</tr>
+<tr>
+<td>Suporte</td>
+<td><strong>Comprar</strong> Crisp ou self-host Chatwoot</td>
+<td>não é core</td>
+<td>R$ 0–300</td>
+</tr>
+<tr>
+<td>Admin</td>
+<td><strong>Construir</strong> sobre Refine</td>
+<td>telas de moderação são específicas</td>
+<td>R$ 0</td>
+</tr>
+</tbody></table></div>
+<h2 id="6-custo-de-infra">6. Custo de infra</h2>
+<p>Premissas: AWS <code>sa-east-1</code>, 1 tenant = 1 loja, retenção de 24 meses, 60% dos pedidos com solicitação por WhatsApp, 1 resumo de IA por produto/mês. Câmbio R$ 5,40/US$ <span class="ev ev-D" title="Nível de evidência D">estimativa</span>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>100 lojas</th>
+<th>1.000 lojas</th>
+<th>10.000 lojas</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Postgres (RDS/Aurora)</td>
+<td>R$ 350</td>
+<td>R$ 1.800</td>
+<td>R$ 8.000</td>
+</tr>
+<tr>
+<td>App (ECS Fargate)</td>
+<td>R$ 160</td>
+<td>R$ 700</td>
+<td>R$ 3.000</td>
+</tr>
+<tr>
+<td>Redis</td>
+<td>R$ 65</td>
+<td>R$ 250</td>
+<td>R$ 1.200</td>
+</tr>
+<tr>
+<td>S3 + CloudFront</td>
+<td>R$ 50</td>
+<td>R$ 300</td>
+<td>R$ 2.000</td>
+</tr>
+<tr>
+<td>SES</td>
+<td>R$ 10</td>
+<td>R$ 80</td>
+<td>R$ 700</td>
+</tr>
+<tr>
+<td>IA (resumos + respostas)</td>
+<td>R$ 30</td>
+<td>R$ 300</td>
+<td>R$ 2.500</td>
+</tr>
+<tr>
+<td>Observabilidade (Sentry + Grafana)</td>
+<td>R$ 100</td>
+<td>R$ 400</td>
+<td>R$ 1.500</td>
+</tr>
+<tr>
+<td>Suporte/ferramentas</td>
+<td>R$ 50</td>
+<td>R$ 150</td>
+<td>R$ 500</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>R$ 815</strong></td>
+<td><strong>R$ 3.980</strong></td>
+<td><strong>R$ 19.400</strong></td>
+</tr>
+<tr>
+<td><strong>Por loja</strong></td>
+<td><strong>R$ 8,15</strong></td>
+<td><strong>R$ 3,98</strong></td>
+<td><strong>R$ 1,94</strong></td>
+</tr>
+</tbody></table></div>
+<p><strong>Custo marginal do recurso central:</strong></p>
+<ul>
+<li>Mensagem de WhatsApp utility: <strong>R$ 0,037</strong> (marketing: R$ 0,34).</li>
+<li>E-mail: <strong>R$ 0,0008</strong>.</li>
+<li>Resumo por IA de 200 reviews: <strong>R$ 0,02–0,05</strong>.</li>
+<li>Storage de mídia: R$ 0,0001/MB/mês.</li>
+</ul>
+<p>Com ARPU de R$ 150 e custo de infra de R$ 8 na faixa de 100 lojas, a margem bruta de infra é &gt; 90%; o que come margem é <strong>suporte humano</strong> e <strong>CAC</strong>, não servidor.</p>
+<h2 id="7-riscos-tecnicos">7. Riscos técnicos</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Risco</th>
+<th>Efeito</th>
+<th>Mitigação</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Meta reclassificar template</strong></td>
+<td>custo por mensagem 9× maior</td>
+<td>template 100% transacional, sem cupom; monitorar categoria; fallback SMS</td>
+</tr>
+<tr>
+<td><strong>Política do Google Product Ratings</strong></td>
+<td>perde estrelas no Shopping</td>
+<td>feed certificado, ≥50 reviews, incentivo sinalizado; não prometer o que não controla</td>
+</tr>
+<tr>
+<td><strong>PII em URL/arquivo público</strong></td>
+<td>incidente LGPD</td>
+<td>nunca e-mail em query string; token opaco de uso único; endpoints públicos sem PII</td>
+</tr>
+<tr>
+<td><strong>Licença AGPL/BUSL</strong></td>
+<td>obrigação de abrir código</td>
+<td>isolar em serviço separado; evitar Dify/n8n/Typebot/Directus</td>
+</tr>
+<tr>
+<td><strong>Widget pesado</strong></td>
+<td>queda de conversão do lojista</td>
+<td>budget de 15 KB, carregamento async, teste em 3G</td>
+</tr>
+<tr>
+<td><strong>Entregabilidade de e-mail</strong></td>
+<td>coleta baixa</td>
+<td>DKIM/SPF/DMARC por tenant, aquecimento de IP, fallback</td>
+</tr>
+<tr>
+<td><strong>Fraude em review</strong></td>
+<td>perda de elegibilidade no Google</td>
+<td>limite por pedido, device/IP, análise semântica, revisão humana</td>
+</tr>
+<tr>
+<td><strong>Lock-in de pagamento</strong></td>
+<td>sem PIX/NF-e</td>
+<td>Stripe + Asaas desde o dia 1</td>
+</tr>
+</tbody></table></div>
+<h2 id="8-sequencia-de-construcao">8. Sequência de construção</h2>
+<p><strong>Semanas 1–2 — esqueleto vendável</strong></p>
+<ul>
+<li>Auth + organizações + RBAC (Better Auth), Postgres com RLS, billing (Stripe + Asaas), NF-e.</li>
+<li>Integração Nuvemshop e Shopify (OAuth + webhook de pedido), widget v0 com dados estruturados.</li>
+<li>Deploy em <code>sa-east-1</code>, observabilidade e feature flags.</li>
+</ul>
+<p><strong>Semanas 3–6 — core</strong></p>
+<ul>
+<li>Coleta por e-mail (SES, domínio do lojista) e WhatsApp (Cloud API, template utility, opt-in).</li>
+<li>Página pública de avaliação com token opaco (sem e-mail na URL).</li>
+<li>Moderação (regras + LLM), resposta do lojista, importação CSV, feed Google.</li>
+<li>Painel do lojista: reviews, média, distribuição, exportação.</li>
+</ul>
+<p><strong>Semanas 7–12 — diferenciais</strong></p>
+<ul>
+<li>Atribuição: teste A/B na PDP com holdout, receita incremental por avaliação.</li>
+<li>IA: resumo, respostas sugeridas, Q&amp;A com RAG da loja.</li>
+<li>Recuperação de detrator: fluxo 1–2 estrelas → contato → troca/cupom → reavaliação.</li>
+<li>Onboarding self-serve com migração assistida (concorrente faz o cliente migrar sozinho).</li>
+<li>LGPD: DPA, registro de consentimento, exclusão em 48h, lista de subprocessadores.</li>
+</ul>
+<p><strong>Pode ficar manual no começo:</strong> moderação de casos sensíveis, migração de base, onboarding de contas grandes, suporte WhatsApp.</p>
+15:["$","div",null,{"className":"reader-grid","children":[["$","article",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$23"}}],"$L24"]}]
+16:["$","nav",null,{"className":"doc-pager","aria-label":"Navegação entre documentos","children":[["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/03-avala/","children":[["$","span",null,{"className":"eyebrow","children":"anterior"}],["$","strong",null,{"children":["← ","AVALA Reviews"]}]]}],["$","$L4",null,{"className":"next","href":"/analise/reviews-ecommerce-brasil/05-prompt-reconstrucao/","children":[["$","span",null,{"className":"eyebrow","children":"próximo"}],["$","strong",null,{"children":["Prompt"," →"]}]]}]]}]
+17:["$","script","script-0",{"src":"/_next/static/chunks/1ed1wf-xv72in.js","async":true}]
+18:["$","$L25",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
+8:300
+24:["$","aside",null,{"className":"toc","aria-label":"Nesta página","children":[["$","span",null,{"className":"eyebrow","children":"Nesta página"}],["$","ol",null,{"children":[["$","li","1-stack-verificada",{"children":["$","a",null,{"href":"#1-stack-verificada","children":"1. Stack verificada"}]}],["$","li","2-decisoes-de-arquitetura",{"children":["$","a",null,{"href":"#2-decisoes-de-arquitetura","children":"2. Decisões de arquitetura"}]}],["$","li","3-arquitetura-de-reconstrucao",{"children":["$","a",null,{"href":"#3-arquitetura-de-reconstrucao","children":"3. Arquitetura de reconstrução"}]}],["$","li","4-mapa-open-source-por-capacidade",{"children":["$","a",null,{"href":"#4-mapa-open-source-por-capacidade","children":"4. Mapa open source por capacidade"}]}],["$","li","5-build-vs-buy",{"children":["$","a",null,{"href":"#5-build-vs-buy","children":"5. Build vs buy"}]}],["$","li","6-custo-de-infra",{"children":["$","a",null,{"href":"#6-custo-de-infra","children":"6. Custo de infra"}]}],["$","li","7-riscos-tecnicos",{"children":["$","a",null,{"href":"#7-riscos-tecnicos","children":"7. Riscos técnicos"}]}],["$","li","8-sequencia-de-construcao",{"children":["$","a",null,{"href":"#8-sequencia-de-construcao","children":"8. Sequência de construção"}]}]]}],["$","a",null,{"className":"toc-top","href":"#topo","children":"↑ voltar ao topo"}]]}]
+26:null
+21:true
+8:C
+20:0
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1f:"$undefined"
+19:"$undefined"

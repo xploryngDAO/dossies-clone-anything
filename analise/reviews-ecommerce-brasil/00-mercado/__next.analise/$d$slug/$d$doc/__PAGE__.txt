@@ -1,0 +1,458 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/08mika-44sn50.js"
+3:"/_next/static/chunks/1ed1wf-xv72in.js"
+4:I[22016,["$2","$3"],""]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+1a:"ViewportBoundary"
+1b:I[97367,["$2"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[97367,["$2"],"$1c"]
+1e:"$Sreact.suspense"
+:HL["/_next/static/chunks/0-6bxzc7jnu34.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"shell doc-layout","children":[["$","aside",null,{"className":"doc-sidebar","aria-label":"Documentos do dossiê","children":[["$","$L4",null,{"className":"back-link","href":"/analise/reviews-ecommerce-brasil/","children":["← ","Reviews e reputação de e-commerce no Brasil (2026)"]}],["$","span",null,{"className":"eyebrow","children":"Documentos"}],["$","ol",null,{"children":[["$","li","00-mercado",{"className":"current","children":["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/00-mercado/","children":[["$","span",null,{"children":"01"}],"Mercado"]}]}],["$","li","01-konfidency",{"children":["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/01-konfidency/","children":[["$","span",null,{"children":"02"}],"Konfidency"]}]}],["$","li","02-ra-reviews",{"children":["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/02-ra-reviews/","children":[["$","span",null,{"children":"03"}],"RA Reviews (ex-Trustvox)"]}]}],["$","li","03-avala",{"children":["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/03-avala/","children":[["$","span",null,{"children":"04"}],"AVALA Reviews"]}]}],["$","li","04-tecnologia",{"children":["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/04-tecnologia/","children":[["$","span",null,{"children":"05"}],"Tecnologia"]}]}],["$","li","05-prompt-reconstrucao",{"children":["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/05-prompt-reconstrucao/","children":[["$","span",null,{"children":"06"}],"Prompt"]}]}]]}]]}],["$","div",null,{"className":"doc-main","children":[["$","nav",null,{"className":"breadcrumb","aria-label":"Trilha","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","span",null,{"aria-hidden":true,"children":"/"}],["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/","children":"Reviews e reputação de e-commerce no Brasil (2026)"}],"$L11","$L12"]}],"$L13",["$L14","$L15"],"$L16"]}]]}],["$L17"],"$L18"]}],"p":"$@19","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"doc","t":"d","k":"00-mercado","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"reviews-ecommerce-brasil","s":[]},"h":196704,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"analise","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0-6bxzc7jnu34.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/08mika-44sn50.js","async":true}]],["$","html",null,{"lang":"pt-BR","children":["$","body",null,{"id":"topo","children":[["$","a",null,{"className":"skip-link","href":"#conteudo","children":"Pular para o conteúdo"}],["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"shell header-inner","children":[["$","$L4",null,{"href":"/","className":"brand","aria-label":"Clone Anything — início","children":[["$","span",null,{"className":"brand-mark","children":"CA"}],["$","span",null,{"className":"brand-text","children":[["$","strong",null,{"children":"Clone Anything"}],["$","small",null,{"children":"dossiês de engenharia reversa"}]]}]]}],["$","nav",null,{"className":"nav","aria-label":"Navegação principal","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","$L4",null,{"href":"/metodo/","children":"Método"}],["$","$L4",null,{"href":"/busca/","children":"Busca"}],["$","$L4",null,{"href":"/arquivo/","children":"Arquivo"}]]}]]}]}],["$","main",null,{"id":"conteudo","children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","div",null,{"className":"shell page-head","children":[["$","span",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":["Esse documento ",["$","em",null,{"children":"não existe"}],"."]}],["$","p",null,{"className":"lede","children":"Pode ter sido renomeado, ou o dossiê ainda não foi publicado. O índice abaixo tem tudo o que está no ar."}],["$","div",null,{"className":"hero-actions","children":[["$","$L4",null,{"className":"button primary","href":"/","children":"Ver dossiês"}],["$","$L4",null,{"className":"button ghost","href":"/busca/","children":"Buscar"}]]}]]}],[]]}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"shell footer-inner","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"Clone Anything"}],["$","p",null,{"className":"footer-line","children":"Engenharia reversa de negócios digitais. Toda afirmação carrega nível de evidência."}]]}],["$","div",null,{"className":"footer-meta","children":[["$","span",null,{"children":[3," dossiê(s)"]}],["$","span",null,{"children":[20," documentos"]}],["$","$L4",null,{"href":"/metodo/","children":"como eu analiso →"}]]}]]}]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Mercado — Reviews e reputação de e-commerce no Brasil (2026) · Clone Anything"}],["$","meta","1",{"name":"description","content":"O que conta como concorrente: software que coleta avaliação pós-compra, modera e exibe prova social na loja (widget, estrelas, fotos/vídeos), com ou sem envio ao Google. O trabalho é o mesmo: transformar comprador em review exibível."}],["$","meta","2",{"name":"robots","content":"index, follow"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$8"}},"a":"$@20","u":"$@21","b":"Z-o_G_tMXwjTBhX6Hbwyi"}
+22:I[81954,["$2","$3"],"Mermaid"]
+25:I[97367,["$2"],"OutletBoundary"]
+11:["$","span",null,{"aria-hidden":true,"children":"/"}]
+12:["$","span",null,{"children":"Mercado"}]
+13:["$","header",null,{"className":"doc-head","children":[["$","span",null,{"className":"eyebrow","children":["Mercado"," · documento ","01"," de"," ","06"]}],["$","h1",null,{"children":"Mercado — Reviews e reputação de e-commerce no Brasil (2026)"}],["$","div",null,{"className":"meta-row","children":[["$","span",null,{"children":["2.708"," palavras"]}],["$","span",null,{"children":["~",13," min"]}],["$","span",null,{"children":["coleta em ","23/11/2026"]}]]}]]}]
+14:["$","$L22",null,{}]
+23:T521d,<p><strong>Coleta:</strong> 23/11/2026</p>
+<p>Reviews de produto viraram infraestrutura de conversão: 198 mil lojas ativas no Brasil, um mercado de R$ 110–130 milhões/ano e três modelos distintos disputando o mesmo lojista — rede de confiança (RA Reviews), autoatendimento barato (AVALA) e WhatsApp high-touch (Konfidency). Ninguém prova o dinheiro que a avaliação gera, e é aí que está a brecha.</p>
+<h2 id="1-categoria-e-fronteira">1. Categoria e fronteira</h2>
+<p><strong>O que conta como concorrente:</strong> software que coleta avaliação pós-compra, modera e exibe prova social na loja (widget, estrelas, fotos/vídeos), com ou sem envio ao Google. O trabalho é o mesmo: transformar comprador em review exibível.</p>
+<p><strong>O que é adjacente, não concorrente:</strong></p>
+<ul>
+<li><strong>Plataforma de e-commerce</strong> (Nuvemshop, VTEX, Shopify): oferece reviews nativos ou de app parceiro; é canal, não rival.</li>
+<li><strong>Marketplace</strong> (Mercado Livre, Shopee, Amazon): reviews ficam presos no marketplace e não são exportáveis — são o problema, não a solução.</li>
+<li><strong>Reclame Aqui</strong>: é o destino de quem já deu errado; virou dono da RA Reviews, mas a reclamação não é review de produto.</li>
+<li><strong>Suíte conversacional</strong> (Hi Platform, ex-Yourviews): faz review como módulo de atendimento; é concorrente por orçamento, não por categoria.</li>
+</ul>
+<p><strong>Substitutos que definem o preço:</strong> planilha + e-mail manual, disparo de WhatsApp pelo celular do dono, review nativo da plataforma, e o &quot;não fazer nada&quot; — que é o concorrente real de 70% da base.</p>
+<p><strong>Onde o mercado começa e termina:</strong> começa quando a loja passa de ~100 pedidos/mês (há volume para prova social) e termina quando a loja tem operação própria de CX/BX e compra Voice of Customer (Qualtrics, Medallia) — outro comprador, outro orçamento.</p>
+<h2 id="2-segmentacao">2. Segmentação</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Critério</th>
+<th>Segmento</th>
+<th>Quem joga</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Porte</td>
+<td>100–500 pedidos/mês</td>
+<td>Konfidency (entrada), Lily nível 1, AVALA Inicial, Opina</td>
+</tr>
+<tr>
+<td>Porte</td>
+<td>500–3.000 pedidos/mês</td>
+<td>Lily níveis 2–3, AVALA Padrão, Konfidency (teto de 500)</td>
+</tr>
+<tr>
+<td>Porte</td>
+<td>3.000–12.000 pedidos/mês</td>
+<td>AVALA Premium/Empresarial, Lily nível 4, RA Reviews Premium</td>
+</tr>
+<tr>
+<td>Porte</td>
+<td>&gt;12.000 pedidos/mês</td>
+<td>RA Reviews enterprise, negociação manual; AVALA vende pedidos extras</td>
+</tr>
+<tr>
+<td>Canal</td>
+<td>App store da plataforma</td>
+<td>Lily, AVALA, Revie, Konfidency (Nuvemshop)</td>
+</tr>
+<tr>
+<td>Canal</td>
+<td>Venda consultiva/WhatsApp</td>
+<td>Konfidency, RA Reviews, Lily</td>
+</tr>
+<tr>
+<td>Canal</td>
+<td>Rede de confiança</td>
+<td>RA Reviews (Reclame Aqui)</td>
+</tr>
+<tr>
+<td>Vertical</td>
+<td>Moda, joias, cosméticos, casa</td>
+<td>Todas; moda e joias são as que mais usam foto/vídeo</td>
+</tr>
+</tbody></table></div>
+<p><strong>Onde cada uma joga:</strong> Konfidency joga no lojista Nuvemshop/VTEX de 100–500 pedidos que quer WhatsApp e aceita comprar por demonstração. RA Reviews joga no lojista médio/grande que já tem CNPJ e quer selo + Google + exposição no Reclame Aqui. AVALA joga no lojista que instala sozinho, compara preço na hora e quer pagar pouco — inclusive fora do Brasil.</p>
+<h2 id="3-tamanho">3. Tamanho</h2>
+<p>Premissas explícitas, porque número de mercado sem premissa é invenção.</p>
+<p><strong>Base de lojas:</strong> 198 mil lojas ativas no Brasil em outubro/2026 [estimativa de terceiro — EcommerceBase]. A própria Nuvemshop declara 95,7 mil lojas ativas no Brasil no mesmo mês [verificado — Radar Nuvemshop]; a EcommerceBase conta 52.236 na Nuvemshop, 17.255 na Loja Integrada e 14.148 na Shopify. A divergência é de metodologia (loja criada vs. loja com venda), não de ordem de grandeza.</p>
+<p><strong>Método A — bottom-up por loja (SAM):</strong></p>
+<ul>
+<li>198.000 lojas ativas × 30% com ≥150 pedidos/mês = <strong>59.400 lojas</strong> <span class="ev ev-D" title="Nível de evidência D">estimativa</span></li>
+<li>ARPU blended de R$ 150/mês = R$ 1.800/ano [estimativa: Konfidency R$ 99–250; Lily R$ 59–549; AVALA R$ 48–600; RA sob cotação]</li>
+<li><strong>SAM = R$ 107 milhões/ano</strong></li>
+</ul>
+<p><strong>Método B — top-down por GMV (TAM):</strong></p>
+<ul>
+<li>GMV do e-commerce brasileiro em 2026: R$ 258,4 bilhões e 457,38 milhões de pedidos [verificado — ABComm]</li>
+<li>Premissa: reputação/reviews consome 0,05% do GMV (loja de R$ 30 mil/mês pagando R$ 150 = 0,5%; loja de R$ 500 mil pagando R$ 300 = 0,06%; blended ~0,05%)</li>
+<li><strong>TAM = R$ 129 milhões/ano</strong></li>
+</ul>
+<p><strong>TAM de longo prazo (toda a base pagando):</strong> 198.000 × R$ 1.800 = <strong>R$ 356 milhões/ano</strong> <span class="ev ev-D" title="Nível de evidência D">estimativa</span>.</p>
+<p>Os dois métodos convergem para <strong>R$ 110–130 milhões/ano</strong> de mercado endereçável hoje. Não é um mercado de bilhões — é um mercado de nicho denso, onde receita cresce por <strong>(a)</strong> aumento de attach rate na base de lojas e <strong>(b)</strong> subir o ARPU com dados e IA, não por inflação de preço.</p>
+<p><strong>SOM realista em 3 anos:</strong> 1.200 lojas ativas (2% do SAM) × R$ 1.800 = <strong>R$ 2,2 milhões de ARR</strong>; com add-ons de mensagem e IA, R$ 2,6–3,0 milhões.</p>
+<h2 id="4-estrutura">4. Estrutura</h2>
+<p><strong>Fragmentado na ponta, concentrado no topo.</strong> Na Nuvemshop convivem pelo menos 8 apps de review; nenhum tem mais de 412 avaliações. Fora da plataforma, RA Reviews herdou a base da Trustvox e o tráfego do Reclame Aqui.</p>
+<p><strong>Consolidação por aquisição — o padrão do setor:</strong></p>
+<ul>
+<li><strong>Trustvox → Reclame Aqui (2019):</strong> aquisição não divulgada, acima dos R$ 3 milhões investidos na Mooba; virou RA Trustvox e hoje RA Reviews [verificado — blog do Reclame Aqui]. O maior site de reclamações do país comprou a maior plataforma de reviews.</li>
+<li><strong>Yourviews → Hi Platform:</strong> <code>yourviews.com.br</code> hoje responde 301 para <code>hiplatform.com/yourviews/</code> e depois para a home; a marca foi absorvida por uma suíte conversacional [verificado — cadeia de redirect, 23/11/2026]. A Konfidency ainda mantém um artigo ensinando a migrar <strong>da</strong> Yourviews — ou seja, aponta para uma marca que não existe mais.</li>
+<li><strong>Squid:</strong> deixou de ser plataforma de reviews/UGC e virou empresa de marketing de influência (&quot;creator economy&quot;, 300 mil creators) [verificado — site atual]. Não é concorrente.</li>
+</ul>
+<p><strong>Quem morreu e por quê:</strong> os pure-plays de review não morreram por falta de demanda — morreram por falta de <strong>distribuição</strong>. Review é feature fácil de copiar, com custo marginal baixo e churn alto; quem tem tráfego (Reclame Aqui) ou suíte (Hi Platform, Empreender) absorve. É o risco estrutural de qualquer clone.</p>
+<p><strong>Players relevantes (Nuvemshop, avaliações no app em 23/11/2026) <span class="ev ev-A" title="Nível de evidência A">verificado</span>:</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>App</th>
+<th>Avaliações</th>
+<th>Nota</th>
+<th>Desenvolvedor</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Lily Reviews</td>
+<td>412</td>
+<td>5,0</td>
+<td>Empreender (suíte)</td>
+</tr>
+<tr>
+<td>AVALA Reviews</td>
+<td>205</td>
+<td>5,0</td>
+<td>AVALA</td>
+</tr>
+<tr>
+<td>Revie</td>
+<td>122</td>
+<td>4,8</td>
+<td>Revie</td>
+</tr>
+<tr>
+<td>Trusty</td>
+<td>88</td>
+<td>4,8</td>
+<td>Trusty</td>
+</tr>
+<tr>
+<td>RA Reviews</td>
+<td>40</td>
+<td>4,3</td>
+<td>ReclameAQUI</td>
+</tr>
+<tr>
+<td>Opina</td>
+<td>35</td>
+<td>4,6</td>
+<td>Opina</td>
+</tr>
+<tr>
+<td>TrustedSite</td>
+<td>30</td>
+<td>4,0</td>
+<td>TrustedSite</td>
+</tr>
+<tr>
+<td>Konfidency Reviews</td>
+<td>1</td>
+<td>5,0</td>
+<td>Konfidency</td>
+</tr>
+</tbody></table></div>
+<p>O número de avaliações é proxy imperfeito de base instalada, mas a ordem de grandeza é inequívoca: <strong>a Konfidency é a cauda longa da Nuvemshop</strong>, não a líder.</p>
+<h2 id="5-arquitetura-de-preco-do-mercado">5. Arquitetura de preço do mercado</h2>
+<p><strong>Unidade de cobrança dominante:</strong> pedidos por mês — nunca avaliações. Todas as três liberam reviews ilimitadas e cobram pelo direito de pedir.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Empresa</th>
+<th>Entrada</th>
+<th>Faixas</th>
+<th>Teto</th>
+<th>Add-on</th>
+<th>Trial</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Konfidency</strong></td>
+<td>R$ 99 (≤100)</td>
+<td>3 faixas até 500</td>
+<td><strong>R$ 250</strong> (site) / R$ 269 (Nuvemshop)</td>
+<td>WhatsApp R$ 0,20/solicitação</td>
+<td>60 dias (só na Nuvemshop)</td>
+</tr>
+<tr>
+<td><strong>RA Reviews</strong></td>
+<td>sob cotação</td>
+<td>3 faixas: 500 / 2.000 / &gt;2.000</td>
+<td>sob cotação</td>
+<td>WhatsApp/SMS por conta do lojista</td>
+<td>não informado</td>
+</tr>
+<tr>
+<td><strong>AVALA</strong></td>
+<td>R$ 47,94 (150)</td>
+<td>5 faixas até 12.000</td>
+<td><strong>R$ 599,95</strong></td>
+<td>pedidos extras de 100 em 100</td>
+<td>7 dias</td>
+</tr>
+<tr>
+<td><strong>Lily</strong></td>
+<td>R$ 59 (500)</td>
+<td>4 faixas até 9.000</td>
+<td><strong>R$ 549</strong></td>
+<td>excedente R$ 0,12→0,06/pedido</td>
+<td>3 dias</td>
+</tr>
+</tbody></table></div>
+<p><strong>Por que o teto é ~R$ 600, e não R$ 300 como no cardápio digital:</strong> a referência do lojista não é o concorrente, é a <strong>mensalidade da plataforma</strong> (Nuvemshop R$ 69–449) <span class="ev ev-A" title="Nível de evidência A">verificado</span>. Review é feature, não sistema de registro; acima de ~R$ 600 o lojista compara com contratar um estagiário de CX ou com o review nativo grátis. A Konfidency não chegou ao teto — parou em R$ 250 e em 500 pedidos.</p>
+<p><strong>Preço escondido que muda a margem:</strong> WhatsApp. A Meta cobra <strong>US$ 0,0625 por mensagem de marketing</strong> e <strong>US$ 0,0068 por utilidade</strong> no Brasil em 2026 [verificado — tabela oficial]. Com câmbio de R$ 5,40 <span class="ev ev-D" title="Nível de evidência D">estimativa</span>, isso é <strong>R$ 0,34</strong> vs <strong>R$ 0,037</strong>. A Konfidency cobra R$ 0,20 por solicitação: se o template for classificado como marketing, <strong>cada mensagem dá prejuízo de ~R$ 0,14</strong>; se for utilidade, a margem é de ~81%. Toda a economia do produto depende de uma classificação que a Meta pode rever.</p>
+<p><strong>Desconto:</strong> nenhuma das três publica desconto anual. É receita deixada na mesa — e uma alavanca barata de retenção para o clone.</p>
+<h2 id="6-matriz-comparativa">6. Matriz comparativa</h2>
+<p>Maturidade: <code>0</code> não existe · <code>1</code> anunciado · <code>2</code> existe e é raso · <code>3</code> completo · <code>4</code> completo e é o diferencial.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Capacidade</th>
+<th>Konfidency</th>
+<th>RA Reviews</th>
+<th>AVALA</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Coleta por e-mail</td>
+<td>3</td>
+<td>4</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Coleta por WhatsApp conversacional</td>
+<td><strong>4</strong></td>
+<td>3</td>
+<td>1</td>
+</tr>
+<tr>
+<td>SMS</td>
+<td>3</td>
+<td>3</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Push notification</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Link/QR de avaliação</td>
+<td>3</td>
+<td>2</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Fotos e vídeos</td>
+<td>3</td>
+<td>3</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Widgets de exibição</td>
+<td>3</td>
+<td>4</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Dados estruturados/SEO</td>
+<td>3</td>
+<td>4</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Google Shopping/Product Ratings</td>
+<td>3</td>
+<td><strong>4</strong></td>
+<td>3</td>
+</tr>
+<tr>
+<td>Resumo por IA</td>
+<td>3</td>
+<td>2</td>
+<td>4</td>
+</tr>
+<tr>
+<td>IA para perguntas e respostas</td>
+<td>3</td>
+<td>3</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Cupons por avaliação</td>
+<td>3</td>
+<td>1</td>
+<td>4</td>
+</tr>
+<tr>
+<td>NPS/pesquisas</td>
+<td>2</td>
+<td>3</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Syndication entre lojas</td>
+<td>3</td>
+<td><strong>4</strong> (rede Reclame Aqui)</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Kiosk/PDV</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Moderação e resposta</td>
+<td>3</td>
+<td>4</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Multi-idioma/multi-país</td>
+<td>3</td>
+<td>2</td>
+<td><strong>4</strong></td>
+</tr>
+<tr>
+<td>API/webhooks públicos</td>
+<td>2</td>
+<td>3</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Autoatendimento (self-serve)</td>
+<td>1</td>
+<td>3</td>
+<td><strong>4</strong></td>
+</tr>
+<tr>
+<td>Atribuição de receita</td>
+<td>1</td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr>
+<td><strong>Preço/métrica</strong></td>
+<td>R$ 99–250 / pedidos</td>
+<td>cotação / pedidos</td>
+<td>R$ 47,94–599,95 / pedidos</td>
+</tr>
+</tbody></table></div>
+<p>Nenhuma das três passa de <strong>2</strong> em atribuição de receita. É a única linha vazia em todas.</p>
+<h2 id="7-demanda">7. Demanda</h2>
+<p><strong>Crescendo, mas não explodindo.</strong> O e-commerce brasileiro projeta R$ 258,4 bi em 2026 [verificado — ABComm], e a base de lojas ativas é estável em ~198 mil. O mercado de reviews cresce por <strong>attach rate</strong>, não por novas lojas: cada loja que profissionaliza passa a pagar.</p>
+<p><strong>Sinais de adoção:</strong> a Nuvemshop tem 95,7 mil lojas ativas no Brasil <span class="ev ev-A" title="Nível de evidência A">verificado</span>, e os apps de review somam ~900 avaliações — o que sugere penetração de dois dígitos baixos entre quem já está na plataforma. Há espaço, mas o funil é lento: review é compra de segunda ordem, depois de frete, checkout e ERP.</p>
+<p><strong>Sazonalidade:</strong> pico em Black Friday e Natal (coleta), vale em janeiro (churn). O lojista decide trocar de ferramenta entre fevereiro e abril, quando revisa custos — é a janela comercial do clone.</p>
+<p><strong>Sinal qualitativo:</strong> as notas dos apps são altas (4,3–5,0), mas a distribuição da RA Reviews mostra <strong>5 avaliações de 1 estrela em 40 (12,5%)</strong> e a Lily tem 4 notas ≤3 em 412. A insatisfação não é com a categoria, é com <strong>execução</strong> (bug, integração, cobrança).</p>
+<h2 id="8-regulacao-e-barreiras">8. Regulação e barreiras</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Frente</th>
+<th>O que pesa</th>
+<th>Efeito no produto</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>LGPD</strong></td>
+<td>review tem nome, foto, e-mail e histórico de compra</td>
+<td>base legal, retenção, exclusão, DPA com o lojista, subprocessadores</td>
+</tr>
+<tr>
+<td><strong>CDC art. 37</strong></td>
+<td>publicidade enganosa</td>
+<td>não filtrar só cliente feliz; não editar nota</td>
+</tr>
+<tr>
+<td><strong>CONAR</strong></td>
+<td>prova social e incentivo</td>
+<td>cupom não pode condicionar a nota positiva</td>
+</tr>
+<tr>
+<td><strong>Google Product Ratings</strong></td>
+<td>exige ≥50 avaliações de produto, feed elegível, incentivo sinalizado</td>
+<td>a promessa &quot;estrelas no Google&quot; só se paga acima de ~50 reviews por produto</td>
+</tr>
+<tr>
+<td><strong>Meta/WhatsApp</strong></td>
+<td>classificação utility vs marketing; opt-in</td>
+<td>R$ 0,037 vs R$ 0,34 por mensagem — decide a margem</td>
+</tr>
+<tr>
+<td><strong>ANPD</strong></td>
+<td>transferência internacional, incidente</td>
+<td>AVALA (Azure/Paddle) e Konfidency (AWS/Google) precisam de cláusulas</td>
+</tr>
+</tbody></table></div>
+<p><strong>Barreira real de entrada:</strong> integração com plataformas (Shopify, VTEX, Nuvemshop, Magazord, Magento, VNDA), não a tecnologia de review. Cada plataforma tem um modelo de pedido diferente e um jeito de instalar script. Quem integra 6 plataformas em 6 meses tem vantagem; quem integra uma, não tem.</p>
+<p><strong>Barreira de saída:</strong> reviews são ativo do lojista, mas ficam no fornecedor. Exportar é o que trava a troca — e é justamente o que AVALA e Lily oferecem como argumento (&quot;suas avaliações são suas&quot;).</p>
+<h2 id="9-espaco-em-branco">9. Espaço em branco</h2>
+<p><strong>Escolha: atribuição de receita incremental por avaliação — provar em reais quanto o review gerou, com teste A/B nativo na página de produto, e cobrar por resultado.</strong></p>
+<p>Por que esse e não outro:</p>
+<ul>
+<li>É a única capacidade em que as três pontuam ≤2. Todas vendem <strong>volume</strong> (&quot;10x mais avaliações&quot;); nenhuma vende <strong>dinheiro</strong>.</li>
+<li>O dado já existe do lado do clone: script na PDP, sessão, receita, holdout de 5–10% do tráfego. Não depende de integração nova.</li>
+<li>Resolve o teto de preço: em vez de competir em R$ 47–599/mês, o clone cobra R$ 199 + % do incremental (ou garantia de payback). O teto deixa de ser a mensalidade da plataforma e passa a ser o ROI.</li>
+<li>Resolve churn: o painel mostra receita recuperada, não estrelas. Quem cancela perde um número, não um gráfico.</li>
+<li>Ataque direto à RA Reviews: ela vende &quot;confiança&quot; e &quot;+18% em vendas&quot; por depoimento <span class="ev ev-B" title="Nível de evidência B">claim</span>; o clone entrega o número auditável.</li>
+</ul>
+<p><strong>Segundo espaço (não escolhido, mas registrado):</strong> conformidade LGPD pronta para o lojista brasileiro (DPA, registro de consentimento, subprocessadores, exclusão em 48h) — AVALA tem termos em espanhol e a Konfidency tem Termos de Uso de template. Vender compliance como feature é defensável, mas é argumento de risco, não de receita; entra como P1.</p>
+<h2 id="10-por-que-agora">10. Por que agora</h2>
+<ol>
+<li><strong>Custo de IA caiu:</strong> resumo de reviews, resposta sugerida e Q&amp;A custam centavos por loja/mês; em 2022 era inviável no preço de R$ 99.</li>
+<li><strong>Google exige ≥50 reviews:</strong> automação deixou de ser conveniência e virou pré-requisito para ter estrela no Shopping.</li>
+<li><strong>WhatsApp utility a R$ 0,037:</strong> pela primeira vez dá margem cobrar R$ 0,19–0,20 por solicitação <strong>sem</strong> conexão não-oficial.</li>
+<li><strong>Incumbentes absorvidos:</strong> Trustvox virou RA Reviews (foco enterprise), Yourviews virou Hi Platform (foco conversacional), Squid saiu do setor. O lojista de 300–2.000 pedidos ficou sem fornecedor que fale a língua dele.</li>
+<li><strong>Consolidação de plataformas:</strong> Nuvemshop com 95,7 mil lojas ativas cria um canal de distribuição único, com app store e efeito de rede.</li>
+<li><strong>LGPD madura:</strong> em 2026 o lojista médio já recebe questionário de privacidade de marketplace e banco; quem entrega DPA pronta ganha a venda por eliminação.</li>
+</ol>
+<h2 id="11-quem-ganha-onde">11. Quem ganha onde</h2>
+<ul>
+<li><strong>RA Reviews ganha no enterprise e na confiança.</strong> Tem a maior base (37 milhões de reviews), o selo, o tráfego do Reclame Aqui e a narrativa de &quot;única parceira oficial do Google&quot; <span class="ev ev-B" title="Nível de evidência B">claim</span>. Perde em preço transparente, autoatendimento e velocidade de produto.</li>
+<li><strong>AVALA ganha no autoatendimento e no preço.</strong> Entrada de R$ 47,94, escada até 12 mil pedidos, IA em todos os planos pagos, cinco países. Perde no Brasil: termos em espanhol, sem WhatsApp conversacional, sem rede de confiança.</li>
+<li><strong>Konfidency ganha no WhatsApp e no atendimento consultivo.</strong> Bot conversacional com gatilhos, cadência e limite; syndication; kiosk. Perde em credibilidade (site template, 1 review), em teto de 500 pedidos e em prova de resultado.</li>
+<li><strong>Quem ganha o mercado nos próximos 3 anos:</strong> quem combinar <strong>distribuição de plataforma</strong> (app store), <strong>preço transparente</strong> e <strong>prova de receita</strong>. Nenhuma das três tem as três.</li>
+</ul>
+<h2 id="12-fontes-e-data-de-coleta">12. Fontes e data de coleta</h2>
+<p>Coleta em 23/11/2026. Fontes primárias: sites das três empresas, centrais de ajuda (Crisp), listagens da Nuvemshop, políticas legais, bundles JS, headers/DNS, API pública. Fontes setoriais: ABComm (previsão 2026), EcommerceBase (base de lojas, out/2026), Radar Nuvemshop, tabela de preços da Meta/WhatsApp 2026, Google Merchant Center (Product Ratings).</p>
+<p>Marcadores: <span class="ev ev-A" title="Nível de evidência A">verificado</span> = lido na fonte primária nesta data; <span class="ev ev-B" title="Nível de evidência B">claim</span> = afirmado pela empresa, não comprovado; <span class="ev ev-D" title="Nível de evidência D">estimativa</span> = cálculo próprio com premissa declarada. Preço de SaaS expira em semanas; esta fotografia é de 23/11/2026.</p>
+15:["$","div",null,{"className":"reader-grid","children":[["$","article",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$23"}}],"$L24"]}]
+16:["$","nav",null,{"className":"doc-pager","aria-label":"Navegação entre documentos","children":[["$","span",null,{}],["$","$L4",null,{"className":"next","href":"/analise/reviews-ecommerce-brasil/01-konfidency/","children":[["$","span",null,{"className":"eyebrow","children":"próximo"}],["$","strong",null,{"children":["Konfidency"," →"]}]]}]]}]
+17:["$","script","script-0",{"src":"/_next/static/chunks/1ed1wf-xv72in.js","async":true}]
+18:["$","$L25",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
+8:300
+24:["$","aside",null,{"className":"toc","aria-label":"Nesta página","children":[["$","span",null,{"className":"eyebrow","children":"Nesta página"}],["$","ol",null,{"children":[["$","li","1-categoria-e-fronteira",{"children":["$","a",null,{"href":"#1-categoria-e-fronteira","children":"1. Categoria e fronteira"}]}],["$","li","2-segmentacao",{"children":["$","a",null,{"href":"#2-segmentacao","children":"2. Segmentação"}]}],["$","li","3-tamanho",{"children":["$","a",null,{"href":"#3-tamanho","children":"3. Tamanho"}]}],["$","li","4-estrutura",{"children":["$","a",null,{"href":"#4-estrutura","children":"4. Estrutura"}]}],["$","li","5-arquitetura-de-preco-do-mercado",{"children":["$","a",null,{"href":"#5-arquitetura-de-preco-do-mercado","children":"5. Arquitetura de preço do mercado"}]}],["$","li","6-matriz-comparativa",{"children":["$","a",null,{"href":"#6-matriz-comparativa","children":"6. Matriz comparativa"}]}],["$","li","7-demanda",{"children":["$","a",null,{"href":"#7-demanda","children":"7. Demanda"}]}],["$","li","8-regulacao-e-barreiras",{"children":["$","a",null,{"href":"#8-regulacao-e-barreiras","children":"8. Regulação e barreiras"}]}],["$","li","9-espaco-em-branco",{"children":["$","a",null,{"href":"#9-espaco-em-branco","children":"9. Espaço em branco"}]}],["$","li","10-por-que-agora",{"children":["$","a",null,{"href":"#10-por-que-agora","children":"10. Por que agora"}]}],["$","li","11-quem-ganha-onde",{"children":["$","a",null,{"href":"#11-quem-ganha-onde","children":"11. Quem ganha onde"}]}],["$","li","12-fontes-e-data-de-coleta",{"children":["$","a",null,{"href":"#12-fontes-e-data-de-coleta","children":"12. Fontes e data de coleta"}]}]]}],["$","a",null,{"className":"toc-top","href":"#topo","children":"↑ voltar ao topo"}]]}]
+26:null
+21:true
+8:C
+20:0
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1f:"$undefined"
+19:"$undefined"

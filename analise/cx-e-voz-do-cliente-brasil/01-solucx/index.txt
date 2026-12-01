@@ -1,0 +1,528 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/08mika-44sn50.js"
+3:"/_next/static/chunks/1ed1wf-xv72in.js"
+4:I[22016,["$2","$3"],""]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+d:I[97367,["$2"],"OutletBoundary"]
+e:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$2"],"$10"]
+13:"MetadataBoundary"
+14:I[97367,["$2"],"$13"]
+16:I[68027,["$2"],"default",1]
+:HL["/_next/static/chunks/0-6bxzc7jnu34.css","style"]
+8:X
+b:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Lc",[["$","script","script-0",{"src":"/_next/static/chunks/1ed1wf-xv72in.js","async":true,"nonce":"$undefined"}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":false,"v":null}}]]
+a:[["children",{"s":{"n":"doc","t":"d","k":"01-solucx","s":[]},"h":66048,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Qb"}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"cx-e-voz-do-cliente-brasil","s":[]},"h":197120,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Qa"}]]
+7:[["children",{"s":"analise","h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Q9"}]]
+0:{"P":null,"c":["","analise","cx-e-voz-do-cliente-brasil","01-solucx",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0-6bxzc7jnu34.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/08mika-44sn50.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"pt-BR","children":["$","body",null,{"id":"topo","children":[["$","a",null,{"className":"skip-link","href":"#conteudo","children":"Pular para o conteúdo"}],["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"shell header-inner","children":[["$","$L4",null,{"href":"/","className":"brand","aria-label":"Clone Anything — início","children":[["$","span",null,{"className":"brand-mark","children":"CA"}],["$","span",null,{"className":"brand-text","children":[["$","strong",null,{"children":"Clone Anything"}],["$","small",null,{"children":"dossiês de engenharia reversa"}]]}]]}],["$","nav",null,{"className":"nav","aria-label":"Navegação principal","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","$L4",null,{"href":"/metodo/","children":"Método"}],["$","$L4",null,{"href":"/busca/","children":"Busca"}],["$","$L4",null,{"href":"/arquivo/","children":"Arquivo"}]]}]]}]}],["$","main",null,{"id":"conteudo","children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"shell page-head","children":[["$","span",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":["Esse documento ",["$","em",null,{"children":"não existe"}],"."]}],["$","p",null,{"className":"lede","children":"Pode ter sido renomeado, ou o dossiê ainda não foi publicado. O índice abaixo tem tudo o que está no ar."}],["$","div",null,{"className":"hero-actions","children":[["$","$L4",null,{"className":"button primary","href":"/","children":"Ver dossiês"}],["$","$L4",null,{"className":"button ghost","href":"/busca/","children":"Buscar"}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"shell footer-inner","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"Clone Anything"}],["$","p",null,{"className":"footer-line","children":"Engenharia reversa de negócios digitais. Toda afirmação carrega nível de evidência."}]]}],["$","div",null,{"className":"footer-meta","children":[["$","span",null,{"children":[3," dossiê(s)"]}],["$","span",null,{"children":[20," documentos"]}],["$","$L4",null,{"href":"/metodo/","children":"como eu analiso →"}]]}]]}]}]]}]}]]}],"p":false,"v":null},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L11",null,{"children":"$L12"}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0-6bxzc7jnu34.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"Z-o_G_tMXwjTBhX6Hbwyi"}
+17:I[81954,["$2","$3"],"Mermaid"]
+8:C
+18:T52bb,<p><strong>Coleta:</strong> 23/11/2026</p>
+<p>Plataforma brasileira de gestão de experiência com 400 marcas, painel próprio de 1 milhão de consumidores e foco em saúde e varejo. É a mais completa do mercado em metodologia e a mais frágil em transparência: preço sob cotação, dados da operação declarados como dela e política de privacidade que não menciona a IA que o site anuncia.</p>
+<h2 id="1-o-que-e-em-uma-frase-e-a-origem">1. O que é, em uma frase — e a origem</h2>
+<p><strong>SoluCX é uma plataforma de CX que coleta NPS, CSAT, CES, HCAHPS e pesquisas próprias em todos os canais, analisa com IA, distribui por hierarquia e fecha o loop com o cliente — e vende, junto, um painel de 1 milhão de consumidores para benchmark de mercado.</strong></p>
+<p><strong>Origem:</strong> nasceu em São José dos Campos como <strong>Quero.la</strong>, produto de Tiago Serrano, e evoluiu para plataforma B2B de pesquisa de satisfação. Cresceu sem rodada relevante divulgada, passou por acelerações (Y Combinator e Oxigênio, segundo relato do fundador) e chegou a R$ 3 milhões de faturamento em dois anos no início [claim — relato do fundador e reportagem da FAPESP]. CNPJ <strong>13.537.122/0001-63</strong>, sede em São José dos Campos (SP); sócios registrados Tiago Serrano, Luís Rodolfo Cabrera Machado Freitas e Yuzo Thiago Tamaru [verificado em consulta cadastral de terceiro; a consulta à Receita falhou em 23/11/2026].</p>
+<p><strong>O que a origem explica:</strong> um produto nascido para o consumidor final (Quero.la) virou uma plataforma obcecada por <strong>taxa de resposta e formulário curto</strong> — daí o Smart Survey de 15 segundos, o Likes&amp;Dislikes e o WhatsApp Flows. A empresa pensa como quem precisa fazer o consumidor responder, não como quem vende dashboard para diretoria. É a força e a fraqueza dela.</p>
+<h2 id="2-o-produto-real">2. O produto real</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Módulo</th>
+<th>O que entrega</th>
+<th>Fonte</th>
+<th>Confiança</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Platform</strong></td>
+<td>coleta multicanal, jornadas, hierarquia, relatórios</td>
+<td>site + docs</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>Smart Survey</strong></td>
+<td>formulário de 15s com nota, motivadores e comentário</td>
+<td>página própria</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>NPS / CSAT / CES</strong></td>
+<td>métricas transacionais e relacionais</td>
+<td>páginas próprias</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>Likes &amp; Dislikes</strong></td>
+<td>motivadores e sub-motivadores da nota</td>
+<td>página própria</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>Dashboards / Relatórios</strong></td>
+<td>dashboards, 60+ relatórios, extratos</td>
+<td>páginas próprias</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>Tag Sense</strong></td>
+<td>categorização e sentimento com OpenAI/ChatGPT</td>
+<td>página própria</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>Desk</strong></td>
+<td>tratativas, tickets, respostas com IA, status</td>
+<td>página própria</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>Employee</strong></td>
+<td>clima, eNPS, pulso, seleção, onboarding, NR-1</td>
+<td>página própria</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>Insights</strong></td>
+<td>painel de 1 mi de consumidores, NPS competitivo, share of wallet</td>
+<td>página própria</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>Platform Ads</strong></td>
+<td>mídia/divulgação no ecossistema</td>
+<td>página própria</td>
+<td>baixa (conteúdo genérico)</td>
+</tr>
+<tr>
+<td><strong>Experience Awards</strong></td>
+<td>selo &quot;O Cliente Recomenda&quot;</td>
+<td>menu/site</td>
+<td>média</td>
+</tr>
+<tr>
+<td><strong>Experts</strong></td>
+<td>consultoria de CX</td>
+<td>menu/site</td>
+<td>média</td>
+</tr>
+</tbody></table></div>
+<p>É uma suíte de <strong>onze módulos</strong> — a mais ampla das três. O risco dessa amplitude é o cliente comprar três e usar um.</p>
+<h2 id="3-recursos-entregues-ao-cliente-final">3. Recursos entregues ao cliente final</h2>
+<p>Maturidade: <code>0</code> não existe · <code>1</code> anunciado · <code>2</code> existe e é raso · <code>3</code> completo · <code>4</code> diferencial.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Área de trabalho</th>
+<th>Recurso</th>
+<th>Mat.</th>
+<th>O que o cliente deixa de fazer</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Disparar</strong></td>
+<td>E-mail sem custo por disparo</td>
+<td>4</td>
+<td>pagar plataforma de e-mail</td>
+</tr>
+<tr>
+<td></td>
+<td>SMS por webhook/link</td>
+<td>3</td>
+<td>contratar gateway</td>
+</tr>
+<tr>
+<td></td>
+<td>WhatsApp Flows (resposta sem sair do app)</td>
+<td>4</td>
+<td>mandar link e perder resposta</td>
+</tr>
+<tr>
+<td></td>
+<td>Widgets em páginas digitais</td>
+<td>3</td>
+<td>pedir ao dev</td>
+</tr>
+<tr>
+<td></td>
+<td>Totens, QR Codes e NFC</td>
+<td>4</td>
+<td>pesquisar no papel</td>
+</tr>
+<tr>
+<td></td>
+<td>SDK in-app (Flutter)</td>
+<td>3</td>
+<td>integrar na mão</td>
+</tr>
+<tr>
+<td></td>
+<td>Régua multicanal com prioridade e lembrete</td>
+<td>4</td>
+<td>decidir canal no manual</td>
+</tr>
+<tr>
+<td></td>
+<td>Quarentena, antifraude e listas de bloqueio</td>
+<td>3</td>
+<td>limpar base depois</td>
+</tr>
+<tr>
+<td></td>
+<td>Calculadora de budget por respostas</td>
+<td>3</td>
+<td>estourar o custo de coleta</td>
+</tr>
+<tr>
+<td><strong>Coletar</strong></td>
+<td>Fontes não solicitadas: Reclame Aqui, Google Business, SAC, helpdesk, apps</td>
+<td>4</td>
+<td>ler review em planilha</td>
+</tr>
+<tr>
+<td></td>
+<td>NPS, CSAT, CES, Magnet, HCAHPS</td>
+<td>4</td>
+<td>calcular no Excel</td>
+</tr>
+<tr>
+<td></td>
+<td>Formulário inteligente (&lt;15s)</td>
+<td>4</td>
+<td>form longo com 8% de resposta</td>
+</tr>
+<tr>
+<td></td>
+<td>Formulário flexível com lógica condicional</td>
+<td>3</td>
+<td>contratar pesquisa sob medida</td>
+</tr>
+<tr>
+<td></td>
+<td>Likes&amp;Dislikes dinâmicos</td>
+<td>4</td>
+<td>inferir motivo no comentário</td>
+</tr>
+<tr>
+<td></td>
+<td>Clusterização, agrupamentos e hierarquia (rede/região/loja/colaborador)</td>
+<td>4</td>
+<td>ratear NPS na mão</td>
+</tr>
+<tr>
+<td></td>
+<td>Jornadas por segmento</td>
+<td>3</td>
+<td>olhar média geral</td>
+</tr>
+<tr>
+<td><strong>Analisar</strong></td>
+<td>Dashboards em tempo real</td>
+<td>4</td>
+<td>esperar relatório mensal</td>
+</tr>
+<tr>
+<td></td>
+<td>Relatórios consolidados por área/canal/período</td>
+<td>4</td>
+<td>montar PPT</td>
+</tr>
+<tr>
+<td></td>
+<td>Extrato de avaliações com filtros</td>
+<td>4</td>
+<td>abrir cada resposta</td>
+</tr>
+<tr>
+<td></td>
+<td>Tag Sense: sentimento e categorização com ChatGPT</td>
+<td>3</td>
+<td>ler 10 mil comentários</td>
+</tr>
+<tr>
+<td></td>
+<td>CX Assistant: perguntar em linguagem natural</td>
+<td>3</td>
+<td>pedir para o analista</td>
+</tr>
+<tr>
+<td><strong>Agir</strong></td>
+<td>Inner loop: tratativa individual e em massa</td>
+<td>4</td>
+<td>ligar caso a caso</td>
+</tr>
+<tr>
+<td></td>
+<td>Desk: ticket, responsável, status, template e resposta com IA</td>
+<td>4</td>
+<td>usar e-mail e planilha</td>
+</tr>
+<tr>
+<td></td>
+<td>Outer loop: plano de ação por padrão recorrente</td>
+<td>3</td>
+<td>reunião sem dono</td>
+</tr>
+<tr>
+<td></td>
+<td>Compartilhamento de dashboards com liderança</td>
+<td>3</td>
+<td>exportar PDF</td>
+</tr>
+<tr>
+<td><strong>RH</strong></td>
+<td>Clima, eNPS, pulso, seleção, onboarding, desempenho, NR-1</td>
+<td>4</td>
+<td>contratar pesquisa de clima</td>
+</tr>
+<tr>
+<td><strong>Mercado</strong></td>
+<td>Painel de 1 mi de consumidores, double-blinded</td>
+<td>4</td>
+<td>contratar instituto</td>
+</tr>
+<tr>
+<td></td>
+<td>NPS competitivo, share of experience/wallet/market</td>
+<td>4</td>
+<td>comprar estudo trimestral</td>
+</tr>
+<tr>
+<td></td>
+<td>Personas por classe, gênero, etnia, escolaridade</td>
+<td>3</td>
+<td>segmentar no escuro</td>
+</tr>
+<tr>
+<td><strong>Medir dinheiro</strong></td>
+<td>Atribuição de receita incremental / churn por feedback</td>
+<td>1</td>
+<td>— (não existe)</td>
+</tr>
+</tbody></table></div>
+<p><strong>O que o cliente compra:</strong> um programa de CX completo, com metodologia, painel e gente para ajudar a interpretar. É o oposto do self-serve: a SoluCX entrega o <strong>como</strong>, não só a ferramenta.</p>
+<p><strong>O que ele descobre depois:</strong> os dados ficam com a SoluCX. O contrato diz que a empresa é proprietária dos dados provenientes da operação (cláusula 6.2), que a retenção máxima é de <strong>36 meses</strong> (7.8) e que, após a rescisão, há <strong>30 dias</strong> para recuperar os dados (9.4) [verificado — Termos Gerais, versão de 30/09/2026]. Para um comprador enterprise, isso é o oposto de &quot;seus dados são seus&quot;.</p>
+<h2 id="4-como-foi-construido">4. Como foi construído</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Camada</th>
+<th>Escolha</th>
+<th>Como verifiquei</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Site</td>
+<td><strong>WordPress + Elementor Pro</strong>, GTranslate, GDPR Cookie Compliance, UTM Grabber</td>
+<td>HTML, <code>generator</code>, plugins</td>
+</tr>
+<tr>
+<td>App</td>
+<td><strong>Vite SPA</strong> (<code>entry-index.js</code>, ~9 MB) + <strong>Highcharts</strong></td>
+<td>bundle do app</td>
+</tr>
+<tr>
+<td>Borda</td>
+<td>Cloudflare + Google Turnstile</td>
+<td>headers e script</td>
+</tr>
+<tr>
+<td>API</td>
+<td>REST em <code>api.solucx.com.br/public</code>; V2 em <code>public-api.gke-prd.solucx.com.br</code></td>
+<td>docs oficiais</td>
+</tr>
+<tr>
+<td>Infra</td>
+<td>containers em <strong>GKE</strong> e <strong>Google Cloud SQL</strong> (AES-256)</td>
+<td>docs + página de segurança</td>
+</tr>
+<tr>
+<td>Widget</td>
+<td><code>survey.solucx.com.br/widget.js</code></td>
+<td>app + docs</td>
+</tr>
+<tr>
+<td>SDKs</td>
+<td>Flutter, React Native, chatbot webhook, iframe, survey link</td>
+<td>docs</td>
+</tr>
+<tr>
+<td>Auth</td>
+<td>SSO/SAML, usuário/senha, API key + user token</td>
+<td>FAQ de segurança</td>
+</tr>
+<tr>
+<td>Analytics</td>
+<td>GTM</td>
+<td>HTML</td>
+</tr>
+</tbody></table></div>
+<p><strong>A decisão de arquitetura mais importante:</strong> <strong>API pública como produto</strong>, não como detalhe. A SoluCX expõe transação, cliente, unidade, colaborador, jornada, formulário e opt-out; o cliente integra o ERP/CRM e a pesquisa dispara sozinha. Isso é o que permite vender para varejo com 7 mil postos (Ipiranga) e hospital com prontuário (Tasy/MV). O custo: a implantação depende do time de TI do cliente — e explica por que não há self-serve.</p>
+<p><strong>Dívida visível:</strong> bundle de 9 MB no dashboard, site em WordPress com dezenas de plugins e uma página de &quot;Platform Ads&quot; com texto reciclado da home. A empresa investe em produto, não em front-end.</p>
+<h2 id="5-modelo-de-negocio">5. Modelo de negócio</h2>
+<p><strong>Camadas de receita:</strong></p>
+<ol>
+<li><strong>Assinatura da plataforma</strong> por escopo (módulos, volume, unidades) — sob cotação.</li>
+<li><strong>Painel Insights</strong> — pesquisa de mercado com 1 milhão de respondentes, provavelmente por projeto/assinatura.</li>
+<li><strong>Serviços</strong> — consultoria (Experts), implantação, treinamento.</li>
+<li><strong>Prêmio/selo</strong> — Experience Awards, com valor de marca e provável taxa de participação.</li>
+<li><strong>Módulos</strong> — Employee, Desk, Tag Sense, Platform Ads.</li>
+</ol>
+<p><strong>Preço publicado:</strong> nenhum. O site só tem &quot;Solicite uma cotação&quot; e &quot;Agende uma demonstração&quot; <span class="ev ev-A" title="Nível de evidência A">verificado</span>. Não há tabela, simulador nem trial.</p>
+<p><strong>Estimativa de contrato</strong> [estimativa, premissas na linha]:</p>
+<ul>
+<li>Cliente enterprise de 500–2.000 funcionários, 3 jornadas, 20 mil respostas/mês: <strong>R$ 8–20 mil/mês</strong> (R$ 96–240 mil/ano).</li>
+<li>Cliente grande (rede nacional, saúde, 100 mil+ respostas): <strong>R$ 25–60 mil/mês</strong>.</li>
+<li>Módulo Insights (painel): <strong>R$ 5–15 mil/projeto</strong> ou assinatura.</li>
+<li>ACV blended: <strong>R$ 120–180 mil/ano</strong>.</li>
+</ul>
+<p><strong>Unit economics estimado:</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Conta de R$ 12 mil/mês</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Receita</td>
+<td>R$ 12.000</td>
+</tr>
+<tr>
+<td>Infra (GKE + Cloud SQL + storage + CDN)</td>
+<td>R$ 600</td>
+</tr>
+<tr>
+<td>IA (OpenAI, categorização + assistente)</td>
+<td>R$ 300</td>
+</tr>
+<tr>
+<td>CS/implantação (rateio)</td>
+<td>R$ 1.800</td>
+</tr>
+<tr>
+<td>Painel/respondentes (quando aplicável)</td>
+<td>R$ 1.500</td>
+</tr>
+<tr>
+<td><strong>Margem bruta</strong></td>
+<td><strong>~65%</strong></td>
+</tr>
+</tbody></table></div>
+<p>Margem menor que SaaS puro porque há <strong>gente</strong> no meio (CS, implantação, consultoria). O churn baixo (contrato anual, dado histórico) compensa.</p>
+<h2 id="6-estrategia-de-aquisicao">6. Estratégia de aquisição</h2>
+<p><strong>Canal principal: conteúdo + prova + evento.</strong> 209 posts no blog, webinars, relatórios, cases nominais (Magalu, GPA, C&amp;A, Petz, Ipiranga, Suzano, Prevent Senior, Afya), premiações (Conarec 2022/2024, 100 Open Startups, Consumidor Moderno, GPA Labs) e um prêmio próprio (Experience Awards). É marketing de autoridade, não performance.</p>
+<p><strong>Prova social:</strong> a lista de clientes é o ativo comercial. Um diretor de CX de hospital vê &quot;Prevent Senior, Athena, Felício Rocho, Unimed Seguros&quot; e compra a categoria. É o mesmo mecanismo da RA Reviews no mercado de reviews: <strong>a marca dos clientes vende o fornecedor</strong>.</p>
+<p><strong>Canal secundário:</strong> SEO (rankings de &quot;NPS&quot;, &quot;CSAT&quot;, &quot;CX&quot;), LinkedIn e indicação. Não há app store, não há trial, não há checkout.</p>
+<p><strong>O que copiar amanhã:</strong> case nominal por vertical com número (NPS +25, +30 pontos), relatório anual de benchmark e prêmio próprio — três ativos que geram mídia espontânea e atendem ao comprador que precisa justificar a compra internamente.</p>
+<p><strong>O que não copiar:</strong> depender de conteúdo e demo para começar. Sem trial, o ciclo é de 60–120 dias e o CAC é alto.</p>
+<h2 id="7-riscos-estruturais">7. Riscos estruturais</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Risco</th>
+<th>Gravidade</th>
+<th>Probabilidade</th>
+<th>Por quê</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>LGPD/IA não documentada</strong></td>
+<td>alta</td>
+<td>alta</td>
+<td>site diz OpenAI/ChatGPT; política não menciona IA nem OpenAI</td>
+</tr>
+<tr>
+<td><strong>Dados sensíveis em saúde</strong></td>
+<td>alta</td>
+<td>alta</td>
+<td>FAQ diz que não trata dados sensíveis, mas vende HCAHPS e PX</td>
+</tr>
+<tr>
+<td><strong>Cláusula de propriedade dos dados</strong></td>
+<td>alta</td>
+<td>certa</td>
+<td>6.2 declara a SoluCX proprietária dos dados da operação</td>
+</tr>
+<tr>
+<td><strong>Retenção de 36 meses</strong></td>
+<td>média</td>
+<td>certa</td>
+<td>comprador enterprise quer 5 anos ou retenção configurável</td>
+</tr>
+<tr>
+<td><strong>Concorrência da INDECX pós-fusão</strong></td>
+<td>alta</td>
+<td>média</td>
+<td>1.000 clientes + BPO + Track.co, com valuation de R$ 300 mi</td>
+</tr>
+<tr>
+<td><strong>Concentração em saúde/varejo</strong></td>
+<td>média</td>
+<td>média</td>
+<td>crise setorial derruba renovação</td>
+</tr>
+<tr>
+<td><strong>Dependência de OpenAI</strong></td>
+<td>média</td>
+<td>média</td>
+<td>custo, latência, mudança de política</td>
+</tr>
+<tr>
+<td><strong>Dívida de front-end</strong></td>
+<td>baixa</td>
+<td>alta</td>
+<td>bundle de 9 MB, site WordPress pesado</td>
+</tr>
+</tbody></table></div>
+<h2 id="8-fraquezas-exploraveis">8. Fraquezas exploráveis</h2>
+<ol>
+<li><strong>A IA não existe na política de privacidade.</strong> O site afirma usar &quot;IA Generativa da OpenAI e ChatGPT&quot; em três páginas; a Política de Privacidade tem <strong>zero menção</strong> a OpenAI, ChatGPT ou inteligência artificial e nenhum subprocessador listado <span class="ev ev-A" title="Nível de evidência A">verificado</span>. A política prevê transferência para EUA/UE de forma genérica, mas não nomeia o operador. Para um cliente com DPO, isso reprova na due diligence.</li>
+<li><strong>&quot;Não trata dados sensíveis&quot; — mas vende para hospitais.</strong> O FAQ de segurança afirma que a SoluCX &quot;não trata dados pessoais sensíveis&quot; <span class="ev ev-A" title="Nível de evidência A">verificado</span>, enquanto o site vende HCAHPS, experiência do paciente e cases de Prevent Senior, Athena, Felício Rocho e Unimed <span class="ev ev-A" title="Nível de evidência A">verificado</span>. Ou o dado de saúde não entra na plataforma (e o produto é menor do que parece), ou entra e a declaração está errada.</li>
+<li><strong>Dados da operação são da SoluCX.</strong> Cláusula 6.2: &quot;somos proprietários de todos os dados provenientes da operação da Aplicação&quot; <span class="ev ev-A" title="Nível de evidência A">verificado</span>. Para o comprador, é o oposto do que se espera de um fornecedor de dados.</li>
+<li><strong>Retenção de 36 meses e 30 dias após rescisão.</strong> Cláusulas 7.8 e 9.4 <span class="ev ev-A" title="Nível de evidência A">verificado</span>. Quem tem programa de CX de 5 anos perde histórico — e o clone pode vender &quot;retenção enquanto você quiser&quot;.</li>
+<li><strong>Preço 100% opaco.</strong> Nenhum valor público, nenhum simulador, nenhum trial. A Opinion Box publica R$ 1.625/mês e rouba a comparação.</li>
+<li><strong>Painel de 1 milhão é claim sem metodologia pública.</strong> &quot;1 milhão de consumidores ativos&quot; e &quot;5,5 milhões de opiniões em 3 anos&quot; <span class="ev ev-B" title="Nível de evidência B">claim</span>; o Panel Book não está linkado na página (a Opinion Box publica o dela). Sem metodologia, o benchmark é difícil de defender.</li>
+<li><strong>Amplitude sem foco.</strong> Onze módulos, de NR-1 a Platform Ads. O comprador não sabe o que compra; o vendedor precisa de demo para explicar.</li>
+</ol>
+<h2 id="9-o-que-copiar-o-que-nao-copiar">9. O que copiar / o que não copiar</h2>
+<p><strong>Copiar:</strong></p>
+<ul>
+<li>Smart Survey de 15 segundos com nota + motivadores + comentário — é o melhor formulário da categoria.</li>
+<li>WhatsApp Flows: resposta dentro do WhatsApp, sem link.</li>
+<li>API pública com transação/jornada/cliente/unidade/colaborador — é o que permite vender enterprise.</li>
+<li>Painel próprio + NPS competitivo + share of wallet.</li>
+<li>Case nominal por vertical, com número.</li>
+<li>Prêmio próprio como máquina de mídia.</li>
+</ul>
+<p><strong>Não copiar:</strong></p>
+<ul>
+<li>Preço sob cotação em todos os planos.</li>
+<li>Cláusula de propriedade dos dados e retenção de 36 meses.</li>
+<li>IA sem subprocessador e sem menção na política.</li>
+<li>Declarar &quot;não trata dados sensíveis&quot; e vender saúde.</li>
+<li>Dezenas de módulos antes de dominar um.</li>
+</ul>
+<h2 id="10-veredito">10. Veredito</h2>
+<p><strong>Ganha onde:</strong> na metodologia e na vertical de saúde. Tem o formulário mais rápido, o painel próprio, HCAHPS, cases de peso e uma API que integra com prontuário e ERP. Para o hospital ou varejista grande que quer um programa completo, é a escolha mais segura do mercado brasileiro.</p>
+<p><strong>Perde onde:</strong> em transparência e em autoatendimento. Preço opaco, dados da operação declarados como dela, retenção curta, IA não documentada e ciclo de venda de meses.</p>
+<p><strong>Lição para o clone:</strong> copie o <strong>formulário</strong> e a <strong>API</strong>; não copie o <strong>contrato</strong>. O comprador mid-market quer a metodologia da SoluCX com o preço e a liberdade da Opinion Box — e quer os dados de volta.</p>
+<h2 id="11-o-que-nao-deu-para-verificar">11. O que não deu para verificar</h2>
+<ul>
+<li><strong>Preço real e ACV:</strong> sob cotação; nenhum valor público.</li>
+<li><strong>Receita, churn e número exato de clientes:</strong> &quot;+400 marcas&quot; é claim; não há telemetria.</li>
+<li><strong>Contrato de IA e DPA com a OpenAI:</strong> não publicados; a política não lista subprocessadores.</li>
+<li><strong>Metodologia do painel:</strong> &quot;1 milhão de ativos&quot; e &quot;5,5 milhões de opiniões&quot; são claims sem Panel Book linkado.</li>
+<li><strong>Se dados de paciente realmente entram na plataforma:</strong> a declaração de &quot;não sensível&quot; e os cases de saúde se contradizem.</li>
+<li><strong>Platform Ads:</strong> a página repete o texto da home; não ficou claro o que o módulo faz.</li>
+<li><strong>CNPJ na Receita:</strong> a consulta via BrasilAPI estava indisponível em 23/11/2026; dados societários vêm de consulta de terceiro.</li>
+</ul>
+<p><strong>Como verificaria:</strong> pedir cotação como hospital de 1.000 leitos e como varejista de 200 lojas; solicitar o DPA e a lista de subprocessadores; pedir o Panel Book; testar o fluxo de exclusão de dados e o export de 5 anos.</p>
+c:["$","div",null,{"className":"shell doc-layout","children":[["$","aside",null,{"className":"doc-sidebar","aria-label":"Documentos do dossiê","children":[["$","$L4",null,{"className":"back-link","href":"/analise/cx-e-voz-do-cliente-brasil/","children":["← ","CX e voz do cliente no Brasil (2026)"]}],["$","span",null,{"className":"eyebrow","children":"Documentos"}],["$","ol",null,{"children":[["$","li","00-mercado",{"className":"$undefined","children":["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/00-mercado/","children":[["$","span",null,{"children":"01"}],"Mercado"]}]}],["$","li","01-solucx",{"className":"current","children":["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/01-solucx/","children":[["$","span",null,{"children":"02"}],"SoluCX"]}]}],["$","li","02-indecx",{"className":"$undefined","children":["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/02-indecx/","children":[["$","span",null,{"children":"03"}],"INDECX (ex-Track.co)"]}]}],["$","li","03-opinion-box",{"className":"$undefined","children":["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/03-opinion-box/","children":[["$","span",null,{"children":"04"}],"Opinion Box"]}]}],["$","li","04-tecnologia",{"className":"$undefined","children":["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/04-tecnologia/","children":[["$","span",null,{"children":"05"}],"Tecnologia"]}]}],["$","li","05-prompt-reconstrucao",{"className":"$undefined","children":["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/05-prompt-reconstrucao/","children":[["$","span",null,{"children":"06"}],"Prompt"]}]}]]}]]}],["$","div",null,{"className":"doc-main","children":[["$","nav",null,{"className":"breadcrumb","aria-label":"Trilha","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","span",null,{"aria-hidden":true,"children":"/"}],["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/","children":"CX e voz do cliente no Brasil (2026)"}],["$","span",null,{"aria-hidden":true,"children":"/"}],["$","span",null,{"children":"SoluCX"}]]}],["$","header",null,{"className":"doc-head","children":[["$","span",null,{"className":"eyebrow","children":["SoluCX"," · documento ","02"," de"," ","06"]}],["$","h1",null,{"children":"SoluCX — a plataforma de CX que nasceu de um produto de consumidor"}],["$","div",null,{"className":"meta-row","children":[["$","span",null,{"children":["2.628"," palavras"]}],["$","span",null,{"children":["~",12," min"]}],["$","span",null,{"children":["coleta em ","23/11/2026"]}]]}]]}],[["$","$L17",null,{}],["$","div",null,{"className":"reader-grid","children":[["$","article",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$18"}}],"$L19"]}]],"$L1a"]}]]}]
+19:["$","aside",null,{"className":"toc","aria-label":"Nesta página","children":[["$","span",null,{"className":"eyebrow","children":"Nesta página"}],["$","ol",null,{"children":[["$","li","1-o-que-e-em-uma-frase-e-a-origem",{"children":["$","a",null,{"href":"#1-o-que-e-em-uma-frase-e-a-origem","children":"1. O que é, em uma frase — e a origem"}]}],["$","li","2-o-produto-real",{"children":["$","a",null,{"href":"#2-o-produto-real","children":"2. O produto real"}]}],["$","li","3-recursos-entregues-ao-cliente-final",{"children":["$","a",null,{"href":"#3-recursos-entregues-ao-cliente-final","children":"3. Recursos entregues ao cliente final"}]}],["$","li","4-como-foi-construido",{"children":["$","a",null,{"href":"#4-como-foi-construido","children":"4. Como foi construído"}]}],["$","li","5-modelo-de-negocio",{"children":["$","a",null,{"href":"#5-modelo-de-negocio","children":"5. Modelo de negócio"}]}],["$","li","6-estrategia-de-aquisicao",{"children":["$","a",null,{"href":"#6-estrategia-de-aquisicao","children":"6. Estratégia de aquisição"}]}],["$","li","7-riscos-estruturais",{"children":["$","a",null,{"href":"#7-riscos-estruturais","children":"7. Riscos estruturais"}]}],["$","li","8-fraquezas-exploraveis",{"children":["$","a",null,{"href":"#8-fraquezas-exploraveis","children":"8. Fraquezas exploráveis"}]}],["$","li","9-o-que-copiar-o-que-nao-copiar",{"children":["$","a",null,{"href":"#9-o-que-copiar-o-que-nao-copiar","children":"9. O que copiar / o que não copiar"}]}],["$","li","10-veredito",{"children":["$","a",null,{"href":"#10-veredito","children":"10. Veredito"}]}],["$","li","11-o-que-nao-deu-para-verificar",{"children":["$","a",null,{"href":"#11-o-que-nao-deu-para-verificar","children":"11. O que não deu para verificar"}]}]]}],["$","a",null,{"className":"toc-top","href":"#topo","children":"↑ voltar ao topo"}]]}]
+1a:["$","nav",null,{"className":"doc-pager","aria-label":"Navegação entre documentos","children":[["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/00-mercado/","children":[["$","span",null,{"className":"eyebrow","children":"anterior"}],["$","strong",null,{"children":["← ","Mercado"]}]]}],["$","$L4",null,{"className":"next","href":"/analise/cx-e-voz-do-cliente-brasil/02-indecx/","children":[["$","span",null,{"className":"eyebrow","children":"próximo"}],["$","strong",null,{"children":["INDECX (ex-Track.co)"," →"]}]]}]]}]
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+f:null
+15:[["$","title","0",{"children":"SoluCX — CX e voz do cliente no Brasil (2026) · Clone Anything"}],["$","meta","1",{"name":"description","content":"O que conta como concorrente: plataforma que coleta feedback em pontos de contato, calcula NPS/CSAT/CES, analisa comentários, distribui indicadores por hierarquia e fecha o loop com o cliente (tratativa). Inclui pesquisa transacional e r…"}],["$","meta","2",{"name":"robots","content":"index, follow"}]]

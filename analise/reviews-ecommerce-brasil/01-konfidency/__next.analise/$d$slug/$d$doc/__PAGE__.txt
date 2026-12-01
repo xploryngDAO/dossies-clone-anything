@@ -1,0 +1,507 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/08mika-44sn50.js"
+3:"/_next/static/chunks/1ed1wf-xv72in.js"
+4:I[22016,["$2","$3"],""]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+1a:"ViewportBoundary"
+1b:I[97367,["$2"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[97367,["$2"],"$1c"]
+1e:"$Sreact.suspense"
+:HL["/_next/static/chunks/0-6bxzc7jnu34.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"shell doc-layout","children":[["$","aside",null,{"className":"doc-sidebar","aria-label":"Documentos do dossiê","children":[["$","$L4",null,{"className":"back-link","href":"/analise/reviews-ecommerce-brasil/","children":["← ","Reviews e reputação de e-commerce no Brasil (2026)"]}],["$","span",null,{"className":"eyebrow","children":"Documentos"}],["$","ol",null,{"children":[["$","li","00-mercado",{"children":["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/00-mercado/","children":[["$","span",null,{"children":"01"}],"Mercado"]}]}],["$","li","01-konfidency",{"className":"current","children":["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/01-konfidency/","children":[["$","span",null,{"children":"02"}],"Konfidency"]}]}],["$","li","02-ra-reviews",{"children":["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/02-ra-reviews/","children":[["$","span",null,{"children":"03"}],"RA Reviews (ex-Trustvox)"]}]}],["$","li","03-avala",{"children":["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/03-avala/","children":[["$","span",null,{"children":"04"}],"AVALA Reviews"]}]}],["$","li","04-tecnologia",{"children":["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/04-tecnologia/","children":[["$","span",null,{"children":"05"}],"Tecnologia"]}]}],["$","li","05-prompt-reconstrucao",{"children":["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/05-prompt-reconstrucao/","children":[["$","span",null,{"children":"06"}],"Prompt"]}]}]]}]]}],["$","div",null,{"className":"doc-main","children":[["$","nav",null,{"className":"breadcrumb","aria-label":"Trilha","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","span",null,{"aria-hidden":true,"children":"/"}],["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/","children":"Reviews e reputação de e-commerce no Brasil (2026)"}],"$L11","$L12"]}],"$L13",["$L14","$L15"],"$L16"]}]]}],["$L17"],"$L18"]}],"p":"$@19","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"doc","t":"d","k":"01-konfidency","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"reviews-ecommerce-brasil","s":[]},"h":196704,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"analise","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0-6bxzc7jnu34.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/08mika-44sn50.js","async":true}]],["$","html",null,{"lang":"pt-BR","children":["$","body",null,{"id":"topo","children":[["$","a",null,{"className":"skip-link","href":"#conteudo","children":"Pular para o conteúdo"}],["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"shell header-inner","children":[["$","$L4",null,{"href":"/","className":"brand","aria-label":"Clone Anything — início","children":[["$","span",null,{"className":"brand-mark","children":"CA"}],["$","span",null,{"className":"brand-text","children":[["$","strong",null,{"children":"Clone Anything"}],["$","small",null,{"children":"dossiês de engenharia reversa"}]]}]]}],["$","nav",null,{"className":"nav","aria-label":"Navegação principal","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","$L4",null,{"href":"/metodo/","children":"Método"}],["$","$L4",null,{"href":"/busca/","children":"Busca"}],["$","$L4",null,{"href":"/arquivo/","children":"Arquivo"}]]}]]}]}],["$","main",null,{"id":"conteudo","children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","div",null,{"className":"shell page-head","children":[["$","span",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":["Esse documento ",["$","em",null,{"children":"não existe"}],"."]}],["$","p",null,{"className":"lede","children":"Pode ter sido renomeado, ou o dossiê ainda não foi publicado. O índice abaixo tem tudo o que está no ar."}],["$","div",null,{"className":"hero-actions","children":[["$","$L4",null,{"className":"button primary","href":"/","children":"Ver dossiês"}],["$","$L4",null,{"className":"button ghost","href":"/busca/","children":"Buscar"}]]}]]}],[]]}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"shell footer-inner","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"Clone Anything"}],["$","p",null,{"className":"footer-line","children":"Engenharia reversa de negócios digitais. Toda afirmação carrega nível de evidência."}]]}],["$","div",null,{"className":"footer-meta","children":[["$","span",null,{"children":[3," dossiê(s)"]}],["$","span",null,{"children":[20," documentos"]}],["$","$L4",null,{"href":"/metodo/","children":"como eu analiso →"}]]}]]}]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Konfidency — Reviews e reputação de e-commerce no Brasil (2026) · Clone Anything"}],["$","meta","1",{"name":"description","content":"O que conta como concorrente: software que coleta avaliação pós-compra, modera e exibe prova social na loja (widget, estrelas, fotos/vídeos), com ou sem envio ao Google. O trabalho é o mesmo: transformar comprador em review exibível."}],["$","meta","2",{"name":"robots","content":"index, follow"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$8"}},"a":"$@20","u":"$@21","b":"Z-o_G_tMXwjTBhX6Hbwyi"}
+22:I[81954,["$2","$3"],"Mermaid"]
+25:I[97367,["$2"],"OutletBoundary"]
+11:["$","span",null,{"aria-hidden":true,"children":"/"}]
+12:["$","span",null,{"children":"Konfidency"}]
+13:["$","header",null,{"className":"doc-head","children":[["$","span",null,{"className":"eyebrow","children":["Konfidency"," · documento ","02"," de"," ","06"]}],["$","h1",null,{"children":"Konfidency — reviews por WhatsApp para lojas Nuvemshop e VTEX"}],["$","div",null,{"className":"meta-row","children":[["$","span",null,{"children":["2.695"," palavras"]}],["$","span",null,{"children":["~",13," min"]}],["$","span",null,{"children":["coleta em ","23/11/2026"]}]]}]]}]
+14:["$","$L22",null,{}]
+23:T5637,<p><strong>Coleta:</strong> 23/11/2026</p>
+<p>Plataforma brasileira de avaliações que trocou a guerra de preço por atendimento consultivo e bot de WhatsApp. Tem o melhor bot da categoria e a pior credibilidade: site em template, Termos de Uso de outra empresa e 1 avaliação na Nuvemshop.</p>
+<h2 id="1-o-que-e-em-uma-frase-e-a-origem">1. O que é, em uma frase — e a origem</h2>
+<p><strong>Konfidency Reviews coleta avaliações de compra por WhatsApp, e-mail, SMS e push, modera e exibe na loja com fotos, vídeos e resumo por IA.</strong> A empresa se apresenta como &quot;a plataforma de avaliações mais inovadora do mercado&quot; e vende três produtos: Reviews, Smart SEO e Konfidency Quest (NPS).</p>
+<p><strong>Origem:</strong> Konfidency Tecnologia Ltda, CNPJ 43.038.715/0001-46, aberta em <strong>09/08/2021</strong> em São Paulo, microempresa com capital social de R$ 100 mil, CNAE de tratamento de dados e hospedagem [verificado — Receita Federal via BrasilAPI]. Sócios administradores: <strong>Victor Henrique Godinho Almaraz</strong> (entrada em 09/11/2023) e <strong>Daniel Vidotti Prando</strong> (entrada em 31/07/2025) <span class="ev ev-A" title="Nível de evidência A">verificado</span>. Não há rodada de investimento divulgada publicamente [verificado — busca em fontes públicas; pode existir aporte não anunciado].</p>
+<p>A empresa nasceu como produto de reviews para e-commerce, no rastro da profissionalização da Nuvemshop. Não veio de agência nem de marketplace: veio de software, com ambição de virar suíte (Reviews + SEO + NPS). Hoje, só o Reviews existe de fato — ver bloco 3.</p>
+<h2 id="2-o-produto-real">2. O produto real</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Módulo</th>
+<th>O que entrega</th>
+<th>Fonte</th>
+<th>Confiança</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Konfidency Reviews</strong></td>
+<td>coleta, moderação, exibição, Q&amp;A, syndication</td>
+<td>página própria + 12 artigos de ajuda</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>Smart SEO</strong></td>
+<td>&quot;SEO programático com avaliações&quot;</td>
+<td>1 bloco na home; link &quot;conheça&quot; volta para <code>#produtos</code>; sem página</td>
+<td>alta (de que não existe)</td>
+</tr>
+<tr>
+<td><strong>Konfidency Quest</strong></td>
+<td>pesquisas NPS e de saída de página</td>
+<td>1 bloco na home; sem página; mas o app tem rotas <code>/nps/*</code></td>
+<td>média</td>
+</tr>
+<tr>
+<td><strong>Kiosk / QR na loja física</strong></td>
+<td>avaliação no balcão e por QR</td>
+<td>rotas <code>/kiosk/:customer</code> e <code>/scan/:customer</code> no bundle</td>
+<td>alta (código), baixa (adoção)</td>
+</tr>
+<tr>
+<td><strong>Seller reviews</strong></td>
+<td>avaliação do vendedor/marketplace</td>
+<td>rota <code>/seller-reviews</code> no bundle</td>
+<td>média</td>
+</tr>
+<tr>
+<td><strong>Reavaliação</strong></td>
+<td>pedir nova avaliação ao mesmo cliente</td>
+<td>rota <code>/reevaluation</code></td>
+<td>média</td>
+</tr>
+</tbody></table></div>
+<p><strong>O achado:</strong> dos três produtos anunciados, <strong>apenas um tem página, documentação e preço</strong>. Os links &quot;conheça o Smart SEO&quot; e &quot;conheça o Konfidency Quest&quot; apontam para o mesmo <code>./#produtos</code> — ou seja, voltam para o bloco onde estão [verificado — HTML da home]. É uma suíte de um produto com um roadmap no marketing.</p>
+<h2 id="3-recursos-entregues-ao-cliente-final">3. Recursos entregues ao cliente final</h2>
+<p>Maturidade: <code>0</code> não existe · <code>1</code> anunciado · <code>2</code> existe e é raso · <code>3</code> completo · <code>4</code> diferencial.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Área de trabalho</th>
+<th>Recurso</th>
+<th>Mat.</th>
+<th>O que o cliente deixa de fazer</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Coletar</strong></td>
+<td>Bot de WhatsApp com avaliação 1–5 no chat e link para detalhar</td>
+<td>4</td>
+<td>parar de pedir review no celular do dono</td>
+</tr>
+<tr>
+<td></td>
+<td>Gatilhos: após entrega, data prevista, despacho, pagamento aprovado, criação do pedido</td>
+<td>3</td>
+<td>escolher manualmente quem já recebeu</td>
+</tr>
+<tr>
+<td></td>
+<td>Cadência configurável (ex.: 3 dias após entrega) e limite diário/mensal</td>
+<td>3</td>
+<td>controlar gasto de mensagem na planilha</td>
+</tr>
+<tr>
+<td></td>
+<td>E-mail com remetente do domínio da loja (DKIM/SPF)</td>
+<td>3</td>
+<td>usar domínio compartilhado que o cliente não reconhece</td>
+</tr>
+<tr>
+<td></td>
+<td>SMS, push notification (2 caminhos: interface ou API nativa)</td>
+<td>3</td>
+<td>depender de um canal só</td>
+</tr>
+<tr>
+<td></td>
+<td>Link/QR <code>kfy.app/rate/...</code> para qualquer canal</td>
+<td>3</td>
+<td>montar link na mão</td>
+</tr>
+<tr>
+<td></td>
+<td>Kiosk e scan para loja física</td>
+<td>2</td>
+<td>pesquisar no balcão com tablet e formulário</td>
+</tr>
+<tr>
+<td><strong>Organizar</strong></td>
+<td>Agrupamento de produtos (cores/tamanhos somam reviews)</td>
+<td>3</td>
+<td>ver 23 reviews em vez de 203 no mesmo item</td>
+</tr>
+<tr>
+<td></td>
+<td>Tópicos e atributos por categoria</td>
+<td>3</td>
+<td>review genérica que não responde &quot;serve grande?&quot;</td>
+</tr>
+<tr>
+<td></td>
+<td>Ordenação configurável + &quot;mais úteis&quot; com voto</td>
+<td>3</td>
+<td>ordenar por data e esconder a melhor prova</td>
+</tr>
+<tr>
+<td><strong>Exibir</strong></td>
+<td>Widgets, estrelas, carrossel, galeria de foto/vídeo</td>
+<td>3</td>
+<td>pedir ao dev para injetar HTML</td>
+</tr>
+<tr>
+<td></td>
+<td>Dados estruturados automáticos (SEO)</td>
+<td>3</td>
+<td>marcar schema Product/Review na mão</td>
+</tr>
+<tr>
+<td></td>
+<td>Resumo por IA das avaliações</td>
+<td>3</td>
+<td>ler 200 comentários para achar o padrão</td>
+</tr>
+<tr>
+<td><strong>Responder</strong></td>
+<td>Moderação, resposta pública, denúncia em até 3 dias úteis</td>
+<td>3</td>
+<td>responder no escuro</td>
+</tr>
+<tr>
+<td></td>
+<td>IA para Q&amp;A com base de conhecimento da loja, aprovação em massa e revisão humana</td>
+<td>3</td>
+<td>responder pergunta repetida uma a uma</td>
+</tr>
+<tr>
+<td><strong>Reter</strong></td>
+<td>Cupom por avaliação (neutro quanto à nota)</td>
+<td>3</td>
+<td>dar desconto manual no direct</td>
+</tr>
+<tr>
+<td></td>
+<td>Syndication entre lojas/marcas/países do mesmo grupo</td>
+<td>3</td>
+<td>começar do zero em cada loja nova</td>
+</tr>
+<tr>
+<td><strong>Medir</strong></td>
+<td>Relatórios, GA4, origem da avaliação (e-mail/WhatsApp/SMS)</td>
+<td>2</td>
+<td>olhar planilha</td>
+</tr>
+<tr>
+<td></td>
+<td>Atribuição de receita incremental</td>
+<td>1</td>
+<td>— (não existe)</td>
+</tr>
+<tr>
+<td><strong>Administrar</strong></td>
+<td>Usuários com convite e revogação</td>
+<td>2</td>
+<td>compartilhar a senha do painel</td>
+</tr>
+<tr>
+<td></td>
+<td>API de avaliação e chaves por loja</td>
+<td>2</td>
+<td>—</td>
+</tr>
+</tbody></table></div>
+<p><strong>O que o cliente realmente compra:</strong> parar de mendigar avaliação. O bot de WhatsApp é o único recurso nível 4 e é o motivo pelo qual a Konfidency cobra 2–5× o preço da Lily na mesma faixa de pedidos.</p>
+<p><strong>O que ele descobre depois:</strong> o WhatsApp é <strong>add-on pago a R$ 0,20 por solicitação</strong> [verificado — artigo &quot;Envio de notificações via WhatsApp&quot;, atualizado em 26/02/2026]. Em 500 pedidos, com 60% de adesão ao canal, são R$ 60/mês além da mensalidade — 24% de aumento sobre o plano de R$ 250.</p>
+<h2 id="4-como-foi-construido">4. Como foi construído</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Camada</th>
+<th>Escolha</th>
+<th>Como verifiquei</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Site</td>
+<td><strong>Framer</strong> (publicado em 04/09/2026), pt-BR + es-419</td>
+<td>header <code>Server: Framer</code>, <code>framer-site-id</code>, comentário &quot;Made in Framer&quot;</td>
+</tr>
+<tr>
+<td>Domínio</td>
+<td><code>.cx</code> com <code>www2.</code> como canônico; apex e <code>.com.br</code> redirecionam para ele</td>
+<td><code>curl -I</code> das três variantes</td>
+</tr>
+<tr>
+<td>App</td>
+<td><strong>React</strong> (Create React App, <code>main.[hash].js</code>) em <code>www.kfy.app</code></td>
+<td>bundle, rotas, <code>manifest.json</code></td>
+</tr>
+<tr>
+<td>Hospedagem do app</td>
+<td><strong>AWS S3 + CodeBuild</strong> (<code>KonfidencyReviews-Web</code>, us-east-1, conta 498189326066) atrás de Cloudflare</td>
+<td>headers <code>x-amz-meta-codebuild-*</code></td>
+</tr>
+<tr>
+<td>API</td>
+<td><code>reviews-api.konfidency.com.br</code> — Node, <strong>MongoDB + Redis</strong></td>
+<td><code>/health</code> retorna <code>{&quot;status&quot;:&quot;ok&quot;,&quot;mongo&quot;:&quot;ok&quot;,&quot;redis&quot;:&quot;ok&quot;}</code></td>
+</tr>
+<tr>
+<td>Mídia</td>
+<td>S3 com <strong>presigned upload</strong> para fotos e vídeos</td>
+<td>rotas <code>/pictures/presign</code>, <code>/video/presign</code></td>
+</tr>
+<tr>
+<td>Analytics</td>
+<td><strong>GTM + GA4</strong> (<code>G-DM2LT90NPR</code>)</td>
+<td>script no HTML</td>
+</tr>
+<tr>
+<td>Suporte</td>
+<td><strong>Crisp</strong> (central de ajuda) + <strong>Intercom</strong> (anexos legados)</td>
+<td><code>help.konfidency.cx</code>, links <code>konfidency.intercom-attachments-1</code></td>
+</tr>
+<tr>
+<td>E-mail</td>
+<td>domínio compartilhado <code>avaliesuacompra.com</code> (BR) e <code>calificatupedido.com</code> (LatAm)</td>
+<td>artigo de remetente customizado</td>
+</tr>
+<tr>
+<td>IA</td>
+<td>resumo, Q&amp;A e respostas — modelo não exposto</td>
+<td>artigos de ajuda; nenhum nome de LLM no bundle</td>
+</tr>
+</tbody></table></div>
+<p><strong>A decisão de arquitetura mais importante:</strong> <strong>manter a coleta fora do e-commerce</strong>, num app próprio (<code>kfy.app</code>) que recebe pedido por API e devolve avaliação. Isso permitiu integrar 6 plataformas com um único fluxo e lançar kiosk/QR sem tocar no tema da loja. O custo: o lojista precisa instalar dois scripts (coleta e widget), o que explica a dependência de onboarding assistido e a ausência de autoatendimento real.</p>
+<h2 id="5-modelo-de-negocio">5. Modelo de negócio</h2>
+<p><strong>Camadas de receita:</strong></p>
+<ol>
+<li><strong>Assinatura por faixa de pedidos</strong> — única receita publicada.</li>
+<li><strong>Add-on de WhatsApp</strong> — R$ 0,20 por solicitação enviada.</li>
+<li><strong>Serviço operado</strong> — onboarding personalizado, suporte por WhatsApp; incluso, mas é o que sustenta o preço.</li>
+<li><strong>Syndication/kiosk</strong> — sem preço público; provavelmente negociação.</li>
+<li><strong>Smart SEO / Quest</strong> — anunciados, sem preço; se existirem, são upsell futuro.</li>
+</ol>
+<p><strong>Preço publicado (23/11/2026) <span class="ev ev-A" title="Nível de evidência A">verificado</span>:</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Faixa</th>
+<th>No site</th>
+<th>Na Nuvemshop</th>
+<th>Add-on</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>até 100 pedidos</td>
+<td>R$ 99/mês</td>
+<td>R$ 99/mês</td>
+<td>WhatsApp R$ 0,20/solicitação</td>
+</tr>
+<tr>
+<td>até 200 pedidos</td>
+<td>R$ 140/mês</td>
+<td><strong>R$ 149/mês</strong></td>
+<td>idem</td>
+</tr>
+<tr>
+<td>até 500 pedidos</td>
+<td>R$ 250/mês</td>
+<td><strong>R$ 269/mês</strong></td>
+<td>idem</td>
+</tr>
+<tr>
+<td>acima de 500</td>
+<td><strong>não existe</strong></td>
+<td><strong>não existe</strong></td>
+<td>—</td>
+</tr>
+<tr>
+<td>trial</td>
+<td>não informado</td>
+<td><strong>60 dias</strong></td>
+<td>—</td>
+</tr>
+</tbody></table></div>
+<p>Duas inconsistências factuais: o preço da Nuvemshop é <strong>6–8% maior</strong> que o do site, e o trial de 60 dias só existe na listagem do app <span class="ev ev-A" title="Nível de evidência A">verificado</span>. Nenhuma das duas é explicada.</p>
+<p><strong>Unit economics estimado</strong> [estimativa, premissas na linha]:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Loja de 100 pedidos</th>
+<th>Loja de 500 pedidos</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Assinatura</td>
+<td>R$ 99</td>
+<td>R$ 250</td>
+</tr>
+<tr>
+<td>WhatsApp (60% dos pedidos × R$ 0,20)</td>
+<td>R$ 12</td>
+<td>R$ 60</td>
+</tr>
+<tr>
+<td><strong>Receita/mês</strong></td>
+<td><strong>R$ 111</strong></td>
+<td><strong>R$ 310</strong></td>
+</tr>
+<tr>
+<td>Custo WhatsApp (utility US$ 0,0068 ≈ R$ 0,037)</td>
+<td>R$ 2,20</td>
+<td>R$ 11,10</td>
+</tr>
+<tr>
+<td>Infra (Mongo + Redis + S3 + e-mail + IA)</td>
+<td>R$ 12</td>
+<td>R$ 18</td>
+</tr>
+<tr>
+<td>Suporte humano (WhatsApp, 20 min/mês)</td>
+<td>R$ 15</td>
+<td>R$ 25</td>
+</tr>
+<tr>
+<td>Meio de pagamento (3%)</td>
+<td>R$ 3,30</td>
+<td>R$ 9,30</td>
+</tr>
+<tr>
+<td><strong>Margem bruta</strong></td>
+<td><strong>R$ 78 (70%)</strong></td>
+<td><strong>R$ 247 (80%)</strong></td>
+</tr>
+</tbody></table></div>
+<p>Se a Meta reclassificar o template de review como <strong>marketing</strong> (US$ 0,0625 ≈ R$ 0,34), o custo do add-on sobe para R$ 20,40 (100 pedidos) e R$ 102 (500) — a margem da loja pequena cai para ~62% e o add-on passa a dar prejuízo. <strong>A rentabilidade inteira depende da classificação do template.</strong></p>
+<p>Com churn de 3%/mês e margem de 75%, LTV ≈ R$ 4.000; CAC estimado de R$ 400–800 (venda por demo, sem self-serve) dá payback de 4–7 meses <span class="ev ev-D" title="Nível de evidência D">estimativa</span>.</p>
+<h2 id="6-estrategia-de-aquisicao">6. Estratégia de aquisição</h2>
+<p><strong>Canal principal: app store da Nuvemshop + venda consultiva por WhatsApp.</strong> O botão é &quot;Agendar demo&quot;, não &quot;criar conta&quot;. Não há trial no site, não há checkout, não há documentação de API pública. A aquisição acontece na listagem da Nuvemshop, no boca a boca de agências (TEC4U, SouRei) e em depoimentos de influenciadores de e-commerce (Thiago Sarraf, Dr. Ecommerce).</p>
+<p><strong>Prova social:</strong> Tok&amp;Stok, Ela Decora, ArtCoco, TEC4U, Agência SouRei — marcas reais, com depoimentos nominais [verificado, mas não auditável]. É a prova mais forte que a empresa tem, e a mais frágil: nenhum número é verificável.</p>
+<p><strong>O que copiar amanhã:</strong> depoimento nominal de cliente grande no topo da página, com cargo e marca; parceria com agências que atendem Nuvemshop (elas indicam e configuram); e o botão de WhatsApp como canal de vendas, não só de suporte.</p>
+<p><strong>O que não copiar:</strong> depender de uma única app store para descobrir o produto. A Konfidency não tem listagem no Shopify App Store [verificado — busca em 23/11/2026], apesar de integrar Shopify por token de API. Metade do mercado endereçável fica fora do canal.</p>
+<h2 id="7-riscos-estruturais">7. Riscos estruturais</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Risco</th>
+<th>Gravidade</th>
+<th>Probabilidade</th>
+<th>Por quê</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Preço do WhatsApp virar marketing</strong></td>
+<td>alta</td>
+<td>média</td>
+<td>add-on de R$ 0,20 vira prejuízo; margem some</td>
+</tr>
+<tr>
+<td><strong>Ban/restrição do número pelo WhatsApp</strong></td>
+<td>alta</td>
+<td>baixa-média</td>
+<td>usa API oficial? não confirmado; se for não oficial, é risco existencial</td>
+</tr>
+<tr>
+<td><strong>Template/credencial quebrada</strong></td>
+<td>média</td>
+<td>alta</td>
+<td>Termos de Uso é o sample do CoreAI, com <code>[insert jurisdiction]</code></td>
+</tr>
+<tr>
+<td><strong>Teto de 500 pedidos</strong></td>
+<td>alta</td>
+<td>certa</td>
+<td>não atende o lojista que mais paga; deixa AVALA/Lily crescerem com ele</td>
+</tr>
+<tr>
+<td><strong>Dependência da Nuvemshop</strong></td>
+<td>média</td>
+<td>alta</td>
+<td>1 avaliação no app; se a plataforma lançar review nativo bom, o canal seca</td>
+</tr>
+<tr>
+<td><strong>Churn de SMB</strong></td>
+<td>média</td>
+<td>alta</td>
+<td>R$ 99 é compra de impulso, cancela no primeiro mês fraco</td>
+</tr>
+<tr>
+<td><strong>LGPD</strong></td>
+<td>alta</td>
+<td>média</td>
+<td>e-mail do comprador na URL do link de avaliação; sem DPA/subprocessadores publicados</td>
+</tr>
+<tr>
+<td><strong>Consolidação</strong></td>
+<td>média</td>
+<td>média</td>
+<td>RA Reviews e Hi Platform absorveram os pure-plays; a Konfidency é o próximo alvo natural</td>
+</tr>
+</tbody></table></div>
+<h2 id="8-fraquezas-exploraveis">8. Fraquezas exploráveis</h2>
+<ol>
+<li><strong>Credibilidade de template.</strong> Blog com posts sobre &quot;CoreAI&quot;, &quot;carreira em web design&quot; e &quot;Figma&quot;; changelog com &quot;Chromebook&quot; e suporte <code>info@core.ai</code>; Termos de Uso em inglês dizendo &quot;This is a sample Terms of Use agreement&quot; e &quot;governed by the laws of <strong>[insert jurisdiction]</strong>&quot; <span class="ev ev-A" title="Nível de evidência A">verificado</span>. Um lojista que lê os termos antes de assinar desiste.</li>
+<li><strong>Número de clientes contraditório.</strong> Home: &quot;mais de <strong>600 marcas</strong> confiam&quot;; página de preços e rodapé: &quot;mais de <strong>300 lojas</strong> já utilizam&quot; <span class="ev ev-A" title="Nível de evidência A">verificado</span>. A Nuvemshop tem <strong>1 avaliação</strong> do app <span class="ev ev-A" title="Nível de evidência A">verificado</span>. Não é mentira necessariamente — pode ser base total vs. base Nuvemshop — mas a inconsistência está no mesmo site.</li>
+<li><strong>Preço sem coerência.</strong> R$ 140/250 no site, R$ 149/269 na Nuvemshop, trial de 60 dias só lá <span class="ev ev-A" title="Nível de evidência A">verificado</span>. Quem compara, desconfia.</li>
+<li><strong>Teto de 500 pedidos.</strong> Acima disso, o lojista precisa falar com vendas; Lily vai a 9.000 e AVALA a 12.000 com preço publicado <span class="ev ev-A" title="Nível de evidência A">verificado</span>. A Konfidency <strong>não tem produto para o cliente que cresceu</strong>.</li>
+<li><strong>E-mail do comprador na URL.</strong> O link documentado é <code>kfy.app/rate/{loja}/order?orderId=...&amp;email={EMAIL}&amp;source=...</code> [verificado — artigo &quot;Link para avaliar&quot;]. E-mail em query string vaza para logs, analytics, histórico do navegador e referrer. É o tipo de detalhe que um DPO de cliente grande reprova na due diligence.</li>
+<li><strong>Dois produtos fantasma.</strong> Smart SEO e Quest não têm página nem documentação; os links voltam para o mesmo bloco <span class="ev ev-A" title="Nível de evidência A">verificado</span>. Vender suíte de três e entregar um é o clássico &quot;roadmap marketing&quot;.</li>
+<li><strong>Suporte em duas ferramentas.</strong> Crisp (ajuda) + Intercom (anexos) <span class="ev ev-A" title="Nível de evidência A">verificado</span>. Custo duplicado e experiência fragmentada.</li>
+</ol>
+<h2 id="9-o-que-copiar-o-que-nao-copiar">9. O que copiar / o que não copiar</h2>
+<p><strong>Copiar:</strong></p>
+<ul>
+<li>Bot de WhatsApp com avaliação 1–5 <strong>dentro do chat</strong> e link para detalhar — é o melhor da categoria.</li>
+<li>Gatilhos por evento logístico (entregue, despachado, pagamento aprovado) e cadência configurável.</li>
+<li>Agrupamento de produtos para somar reviews de variações — resolve dor real de moda.</li>
+<li>Política de avaliações explícita: incentivo neutro, não exclusão por nota, denúncia em 3 dias úteis, conformidade com Product Ratings do Google.</li>
+<li>Depoimento nominal de cliente grande, com marca e cargo.</li>
+</ul>
+<p><strong>Não copiar:</strong></p>
+<ul>
+<li>Site em template com blog/changelog/termos de outra empresa.</li>
+<li>Preço diferente por canal e trial escondido.</li>
+<li>Teto de 500 pedidos.</li>
+<li>E-mail em query string.</li>
+<li>Vender produto que não existe.</li>
+<li>Depender de demo para começar (sem trial self-serve).</li>
+</ul>
+<h2 id="10-veredito">10. Veredito</h2>
+<p><strong>Ganha onde:</strong> no bot de WhatsApp e no atendimento consultivo. Para o lojista de 100–500 pedidos que quer &quot;alguém que faça por mim&quot;, a Konfidency é a opção mais completa do mercado brasileiro — e a única com kiosk, QR, NPS e syndication no mesmo lugar.</p>
+<p><strong>Perde onde:</strong> em credibilidade e em escala. O site diz uma coisa e a Nuvemshop diz outra; os termos são de outra empresa; não há plano acima de 500 pedidos; e a operação é caríssima para um ARPU de R$ 111.</p>
+<p><strong>Lição para o clone:</strong> o diferencial não é o widget — é o <strong>bot + o serviço</strong>. Copie o bot, terceirize o widget, e troque o serviço humano caro por autoatendimento com onboarding assistido. Depois, venda o que ela não vende: <strong>prova de receita</strong> e <strong>plano para quem passou de 500 pedidos</strong>.</p>
+<h2 id="11-o-que-nao-deu-para-verificar">11. O que não deu para verificar</h2>
+<ul>
+<li><strong>Base real de clientes:</strong> 600 marcas / 300 lojas são claims; a Nuvemshop mostra 1 avaliação. Não há telemetria pública.</li>
+<li><strong>Churn, CAC, ARPU e ticket médio:</strong> não divulgados.</li>
+<li><strong>Modelo de IA e subprocessadores:</strong> nenhum nome de LLM no bundle; a política de privacidade não lista operadores.</li>
+<li><strong>Conexão de WhatsApp:</strong> oficial (Cloud API) ou não oficial? Não há evidência no bundle; o artigo fala em &quot;serviço de WhatsApp da Konfidency&quot;, sem dizer o provedor.</li>
+<li><strong>Preço do Smart SEO/Quest e se existem fora do roadmap.</strong></li>
+<li><strong>Contrato real (ToU é template):</strong> não há documento jurídico válido publicado.</li>
+<li><strong>Origem do capital e sócios anteriores:</strong> o CNPJ é de 2021, mas Victor Almaraz só entra em 2023 e Daniel Prando em 2025 — houve mudança de controle ou de quadro societário não explicada.</li>
+</ul>
+<p><strong>Como verificaria:</strong> pedir uma demo como lojista (CNPJ próprio), ler o contrato enviado, testar o link de avaliação e inspecionar o payload do widget; pedir ao suporte o nome do BSP/Cloud API e o DPA.</p>
+15:["$","div",null,{"className":"reader-grid","children":[["$","article",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$23"}}],"$L24"]}]
+16:["$","nav",null,{"className":"doc-pager","aria-label":"Navegação entre documentos","children":[["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/00-mercado/","children":[["$","span",null,{"className":"eyebrow","children":"anterior"}],["$","strong",null,{"children":["← ","Mercado"]}]]}],["$","$L4",null,{"className":"next","href":"/analise/reviews-ecommerce-brasil/02-ra-reviews/","children":[["$","span",null,{"className":"eyebrow","children":"próximo"}],["$","strong",null,{"children":["RA Reviews (ex-Trustvox)"," →"]}]]}]]}]
+17:["$","script","script-0",{"src":"/_next/static/chunks/1ed1wf-xv72in.js","async":true}]
+18:["$","$L25",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
+8:300
+24:["$","aside",null,{"className":"toc","aria-label":"Nesta página","children":[["$","span",null,{"className":"eyebrow","children":"Nesta página"}],["$","ol",null,{"children":[["$","li","1-o-que-e-em-uma-frase-e-a-origem",{"children":["$","a",null,{"href":"#1-o-que-e-em-uma-frase-e-a-origem","children":"1. O que é, em uma frase — e a origem"}]}],["$","li","2-o-produto-real",{"children":["$","a",null,{"href":"#2-o-produto-real","children":"2. O produto real"}]}],["$","li","3-recursos-entregues-ao-cliente-final",{"children":["$","a",null,{"href":"#3-recursos-entregues-ao-cliente-final","children":"3. Recursos entregues ao cliente final"}]}],["$","li","4-como-foi-construido",{"children":["$","a",null,{"href":"#4-como-foi-construido","children":"4. Como foi construído"}]}],["$","li","5-modelo-de-negocio",{"children":["$","a",null,{"href":"#5-modelo-de-negocio","children":"5. Modelo de negócio"}]}],["$","li","6-estrategia-de-aquisicao",{"children":["$","a",null,{"href":"#6-estrategia-de-aquisicao","children":"6. Estratégia de aquisição"}]}],["$","li","7-riscos-estruturais",{"children":["$","a",null,{"href":"#7-riscos-estruturais","children":"7. Riscos estruturais"}]}],["$","li","8-fraquezas-exploraveis",{"children":["$","a",null,{"href":"#8-fraquezas-exploraveis","children":"8. Fraquezas exploráveis"}]}],["$","li","9-o-que-copiar-o-que-nao-copiar",{"children":["$","a",null,{"href":"#9-o-que-copiar-o-que-nao-copiar","children":"9. O que copiar / o que não copiar"}]}],["$","li","10-veredito",{"children":["$","a",null,{"href":"#10-veredito","children":"10. Veredito"}]}],["$","li","11-o-que-nao-deu-para-verificar",{"children":["$","a",null,{"href":"#11-o-que-nao-deu-para-verificar","children":"11. O que não deu para verificar"}]}]]}],["$","a",null,{"className":"toc-top","href":"#topo","children":"↑ voltar ao topo"}]]}]
+26:null
+21:true
+8:C
+20:0
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1f:"$undefined"
+19:"$undefined"

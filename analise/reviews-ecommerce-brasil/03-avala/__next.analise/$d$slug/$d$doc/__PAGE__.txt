@@ -1,0 +1,492 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/08mika-44sn50.js"
+3:"/_next/static/chunks/1ed1wf-xv72in.js"
+4:I[22016,["$2","$3"],""]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+1a:"ViewportBoundary"
+1b:I[97367,["$2"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[97367,["$2"],"$1c"]
+1e:"$Sreact.suspense"
+:HL["/_next/static/chunks/0-6bxzc7jnu34.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"shell doc-layout","children":[["$","aside",null,{"className":"doc-sidebar","aria-label":"Documentos do dossiê","children":[["$","$L4",null,{"className":"back-link","href":"/analise/reviews-ecommerce-brasil/","children":["← ","Reviews e reputação de e-commerce no Brasil (2026)"]}],["$","span",null,{"className":"eyebrow","children":"Documentos"}],["$","ol",null,{"children":[["$","li","00-mercado",{"children":["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/00-mercado/","children":[["$","span",null,{"children":"01"}],"Mercado"]}]}],["$","li","01-konfidency",{"children":["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/01-konfidency/","children":[["$","span",null,{"children":"02"}],"Konfidency"]}]}],["$","li","02-ra-reviews",{"children":["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/02-ra-reviews/","children":[["$","span",null,{"children":"03"}],"RA Reviews (ex-Trustvox)"]}]}],["$","li","03-avala",{"className":"current","children":["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/03-avala/","children":[["$","span",null,{"children":"04"}],"AVALA Reviews"]}]}],["$","li","04-tecnologia",{"children":["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/04-tecnologia/","children":[["$","span",null,{"children":"05"}],"Tecnologia"]}]}],["$","li","05-prompt-reconstrucao",{"children":["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/05-prompt-reconstrucao/","children":[["$","span",null,{"children":"06"}],"Prompt"]}]}]]}]]}],["$","div",null,{"className":"doc-main","children":[["$","nav",null,{"className":"breadcrumb","aria-label":"Trilha","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","span",null,{"aria-hidden":true,"children":"/"}],["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/","children":"Reviews e reputação de e-commerce no Brasil (2026)"}],"$L11","$L12"]}],"$L13",["$L14","$L15"],"$L16"]}]]}],["$L17"],"$L18"]}],"p":"$@19","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"doc","t":"d","k":"03-avala","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"reviews-ecommerce-brasil","s":[]},"h":196704,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"analise","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0-6bxzc7jnu34.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/08mika-44sn50.js","async":true}]],["$","html",null,{"lang":"pt-BR","children":["$","body",null,{"id":"topo","children":[["$","a",null,{"className":"skip-link","href":"#conteudo","children":"Pular para o conteúdo"}],["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"shell header-inner","children":[["$","$L4",null,{"href":"/","className":"brand","aria-label":"Clone Anything — início","children":[["$","span",null,{"className":"brand-mark","children":"CA"}],["$","span",null,{"className":"brand-text","children":[["$","strong",null,{"children":"Clone Anything"}],["$","small",null,{"children":"dossiês de engenharia reversa"}]]}]]}],["$","nav",null,{"className":"nav","aria-label":"Navegação principal","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","$L4",null,{"href":"/metodo/","children":"Método"}],["$","$L4",null,{"href":"/busca/","children":"Busca"}],["$","$L4",null,{"href":"/arquivo/","children":"Arquivo"}]]}]]}]}],["$","main",null,{"id":"conteudo","children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","div",null,{"className":"shell page-head","children":[["$","span",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":["Esse documento ",["$","em",null,{"children":"não existe"}],"."]}],["$","p",null,{"className":"lede","children":"Pode ter sido renomeado, ou o dossiê ainda não foi publicado. O índice abaixo tem tudo o que está no ar."}],["$","div",null,{"className":"hero-actions","children":[["$","$L4",null,{"className":"button primary","href":"/","children":"Ver dossiês"}],["$","$L4",null,{"className":"button ghost","href":"/busca/","children":"Buscar"}]]}]]}],[]]}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"shell footer-inner","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"Clone Anything"}],["$","p",null,{"className":"footer-line","children":"Engenharia reversa de negócios digitais. Toda afirmação carrega nível de evidência."}]]}],["$","div",null,{"className":"footer-meta","children":[["$","span",null,{"children":[3," dossiê(s)"]}],["$","span",null,{"children":[20," documentos"]}],["$","$L4",null,{"href":"/metodo/","children":"como eu analiso →"}]]}]]}]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"AVALA Reviews — Reviews e reputação de e-commerce no Brasil (2026) · Clone Anything"}],["$","meta","1",{"name":"description","content":"O que conta como concorrente: software que coleta avaliação pós-compra, modera e exibe prova social na loja (widget, estrelas, fotos/vídeos), com ou sem envio ao Google. O trabalho é o mesmo: transformar comprador em review exibível."}],["$","meta","2",{"name":"robots","content":"index, follow"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$8"}},"a":"$@20","u":"$@21","b":"Z-o_G_tMXwjTBhX6Hbwyi"}
+22:I[81954,["$2","$3"],"Mermaid"]
+25:I[97367,["$2"],"OutletBoundary"]
+11:["$","span",null,{"aria-hidden":true,"children":"/"}]
+12:["$","span",null,{"children":"AVALA Reviews"}]
+13:["$","header",null,{"className":"doc-head","children":[["$","span",null,{"className":"eyebrow","children":["AVALA Reviews"," · documento ","04"," de"," ","06"]}],["$","h1",null,{"children":"AVALA Reviews — o app self-serve que quebrou a escada de preço"}],["$","div",null,{"className":"meta-row","children":[["$","span",null,{"children":["2.300"," palavras"]}],["$","span",null,{"children":["~",11," min"]}],["$","span",null,{"children":["coleta em ","23/11/2026"]}]]}]]}]
+14:["$","$L22",null,{}]
+23:T4851,<p><strong>Coleta:</strong> 23/11/2026</p>
+<p>App latino-americano que entrou no Brasil por R$ 47,94 e vai até 12 mil pedidos, com IA em todos os planos pagos. É o concorrente mais rápido e o mais frágil juridicamente: termos em espanhol, e a própria política admite e-mail de cliente em arquivo público.</p>
+<h2 id="1-o-que-e-em-uma-frase-e-a-origem">1. O que é, em uma frase — e a origem</h2>
+<p><strong>AVALA Reviews coleta avaliações por e-mail, importa reviews de marketplaces, exibe com widgets e leva estrelas ao Google — tudo instalado pelo lojista, sem falar com vendas.</strong> É um app de Nuvemshop/Tiendanube/Tienda Negocio, com preço publicado e trial de 7 dias.</p>
+<p><strong>Origem:</strong> AVALA é um produto novo, com domínio registrado em <strong>13/07/2025</strong> (GoDaddy, privacidade de titular) [verificado — RDAP]. A landing nasceu como &quot;AVALA Tiendanube&quot; e hoje opera como &quot;AVALA Reviews&quot; [verificado — comentário no HTML]. Não há CNPJ brasileiro, razão social ou endereço publicados; os documentos legais são em espanhol e falam de &quot;América Latina&quot; e GDPR <span class="ev ev-A" title="Nível de evidência A">verificado</span>. A operação é multi-país: Brasil, Argentina, Colômbia, Chile, México e Estados Unidos na mesma tabela de preços <span class="ev ev-A" title="Nível de evidência A">verificado</span>.</p>
+<p><strong>O que a origem explica:</strong> é um produto <strong>product-led</strong>, feito para instalar e pagar sem humano. O time é pequeno e a velocidade é alta — a política de privacidade foi atualizada em novembro/2026, o mesmo mês da coleta. O preço não é redondo (R$ 47,94; R$ 89,94) porque é convertido e tributado pelo <strong>Paddle</strong>, o processador de pagamentos [verificado — FAQ da página de preços].</p>
+<h2 id="2-o-produto-real">2. O produto real</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Módulo</th>
+<th>O que entrega</th>
+<th>Fonte</th>
+<th>Confiança</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>AVALA Reviews</strong></td>
+<td>coleta por e-mail, widgets, fotos/vídeos, Q&amp;A</td>
+<td>página do produto + listagem Nuvemshop</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>AVALA AI</strong></td>
+<td>destaques, respostas sugeridas, perguntas e resumo por IA</td>
+<td>página de preços (a partir do Básico)</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>Review Reels</strong></td>
+<td>transforma reviews em vídeo para Instagram/TikTok</td>
+<td>página de preços</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>Indique e Ganhe</strong></td>
+<td>cliente indica, amigo compra com desconto, ele ganha recompensa</td>
+<td>página do produto</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>AVALA CrossUp</strong></td>
+<td>upsell/cross-sell com estrelas dentro da oferta</td>
+<td>site (<code>/crossup</code>)</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>Importação de marketplaces</strong></td>
+<td>AliExpress, Shopee, Shein, Amazon, Etsy, Google Maps, CSV</td>
+<td>página do produto</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>Caimento</strong></td>
+<td>guia de tamanhos alimentado pelas reviews</td>
+<td>página de preços</td>
+<td>média</td>
+</tr>
+<tr>
+<td><strong>Link e QR de avaliação</strong></td>
+<td>avaliação por WhatsApp ou QR da embalagem</td>
+<td>página do produto</td>
+<td>alta</td>
+</tr>
+</tbody></table></div>
+<p>Note o que <strong>não</strong> existe: bot conversacional de WhatsApp, SMS, push, NPS, kiosk, selo de verificação e publicação em rede de confiança. AVALA é focado em e-mail e em conteúdo — não em conversa.</p>
+<h2 id="3-recursos-entregues-ao-cliente-final">3. Recursos entregues ao cliente final</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Área de trabalho</th>
+<th>Recurso</th>
+<th>Mat.</th>
+<th>O que o cliente deixa de fazer</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Coletar</strong></td>
+<td>E-mail automático pós-envio (7 dias por padrão) + até 2 lembretes</td>
+<td>4</td>
+<td>pedir review um a um</td>
+</tr>
+<tr>
+<td></td>
+<td>Remetente do domínio da loja (a partir do Básico)</td>
+<td>4</td>
+<td>usar domínio genérico</td>
+</tr>
+<tr>
+<td></td>
+<td>Link e QR para WhatsApp e embalagem</td>
+<td>4</td>
+<td>criar link na mão</td>
+</tr>
+<tr>
+<td></td>
+<td>Cupom por avaliação (opcional)</td>
+<td>4</td>
+<td>dar desconto no direct</td>
+</tr>
+<tr>
+<td></td>
+<td>Pedidos extras de 100 em 100</td>
+<td>3</td>
+<td>trocar de plano no meio do mês</td>
+</tr>
+<tr>
+<td><strong>Importar</strong></td>
+<td>Reviews de AliExpress, Shopee, Shein, Amazon, Etsy, Google Maps e CSV</td>
+<td>4</td>
+<td>começar do zero</td>
+</tr>
+<tr>
+<td><strong>Exibir</strong></td>
+<td>Widgets com cores/logo, carrossel, galeria de vídeo, pop-up, página de reviews</td>
+<td>4</td>
+<td>pedir ao dev</td>
+</tr>
+<tr>
+<td></td>
+<td>Estrelas no catálogo e no Google (resultados elegíveis)</td>
+<td>3</td>
+<td>subir feed sozinho</td>
+</tr>
+<tr>
+<td></td>
+<td>Agrupamento de produtos (2 a 20 grupos conforme plano)</td>
+<td>3</td>
+<td>duplicar review</td>
+</tr>
+<tr>
+<td><strong>Conteúdo</strong></td>
+<td><strong>Review Reels</strong>: vídeos com logo e cupom para IG/TikTok</td>
+<td>4</td>
+<td>editar no celular</td>
+</tr>
+<tr>
+<td></td>
+<td>Compartilhar review nas redes</td>
+<td>3</td>
+<td>print manual</td>
+</tr>
+<tr>
+<td><strong>IA</strong></td>
+<td>Destaques, respostas sugeridas, perguntas na loja e resumo</td>
+<td>4</td>
+<td>ler e responder tudo</td>
+</tr>
+<tr>
+<td></td>
+<td>Resumo com logo da loja (Padrão+)</td>
+<td>4</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>Vender</strong></td>
+<td>Indique e Ganhe com painel de indicadores</td>
+<td>4</td>
+<td>programa de indicação manual</td>
+</tr>
+<tr>
+<td></td>
+<td>Ofertas por tempo limitado (1 a ilimitadas)</td>
+<td>3</td>
+<td>criar urgência na mão</td>
+</tr>
+<tr>
+<td></td>
+<td>CrossUp: combos/complementos com estrelas</td>
+<td>3</td>
+<td>upsell sem prova social</td>
+</tr>
+<tr>
+<td></td>
+<td>Caimento (guia de tamanhos por review)</td>
+<td>3</td>
+<td>responder &quot;serve grande?&quot;</td>
+</tr>
+<tr>
+<td><strong>Administrar</strong></td>
+<td>Instalação e troca de plano dentro do app, sem fidelidade</td>
+<td>4</td>
+<td>falar com vendas</td>
+</tr>
+<tr>
+<td></td>
+<td>Exportação das avaliações ao cancelar</td>
+<td>4</td>
+<td>perder histórico</td>
+</tr>
+<tr>
+<td></td>
+<td>Suporte 24/7 por chat e e-mail</td>
+<td>3</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>Medir</strong></td>
+<td>Painel de reviews, indicações e vendas</td>
+<td>2</td>
+<td>planilha</td>
+</tr>
+<tr>
+<td></td>
+<td>Atribuição de receita incremental</td>
+<td>2</td>
+<td>—</td>
+</tr>
+</tbody></table></div>
+<p><strong>O que o cliente compra:</strong> velocidade. Instala em minutos, vê review em uma semana, paga R$ 48 no primeiro mês. É o oposto da Konfidency — e é exatamente o que o lojista pequeno quer antes de confiar.</p>
+<p><strong>O que ele descobre depois:</strong> o produto é ótimo em e-mail e conteúdo, fraco em conversa. Quem quer WhatsApp de verdade (bot, gatilho, cadência) não encontra aqui — só um link para o cliente avaliar.</p>
+<h2 id="4-como-foi-construido">4. Como foi construído</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Camada</th>
+<th>Escolha</th>
+<th>Como verifiquei</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Landing</td>
+<td><strong>Vite</strong> (assets <code>index-[hash].js/css</code>), estática</td>
+<td>HTML + <code>/assets/</code></td>
+</tr>
+<tr>
+<td>Hospedagem</td>
+<td><strong>Azure Blob Storage static website</strong> + Cloudflare</td>
+<td>headers <code>x-ms-version</code>, <code>x-azure-ref</code></td>
+</tr>
+<tr>
+<td>App/dashboard</td>
+<td>SPA <strong>React + React Router</strong> em <code>app.avala.cloud</code> (noindex)</td>
+<td>scripts <code>type=&quot;module&quot;</code>, bundle</td>
+</tr>
+<tr>
+<td>API</td>
+<td><code>api.avala.cloud</code> — resposta com <code>request-context: appId=cid-v1:...</code> (Azure App Service/Functions)</td>
+<td><code>curl -I</code></td>
+</tr>
+<tr>
+<td>Pagamento</td>
+<td><strong>Paddle</strong> (merchant of record), preço em moeda local com imposto</td>
+<td>FAQ da página de preços + CSS do Paddle</td>
+</tr>
+<tr>
+<td>Multi-país</td>
+<td>6 mercados com preço e imposto próprios</td>
+<td>seletor de país na página de preços</td>
+</tr>
+<tr>
+<td>Documentos legais</td>
+<td>Espanhol; termos de set/2025, privacidade de nov/2026</td>
+<td><code>/terms</code>, <code>/privacy</code></td>
+</tr>
+</tbody></table></div>
+<p><strong>A decisão de arquitetura mais importante:</strong> <strong>Paddle como merchant of record.</strong> Isso resolveu o problema mais caro de vender em seis países — imposto, câmbio, chargeback e compliance de pagamento — sem abrir empresa em cada mercado. O custo: o lojista brasileiro recebe uma cobrança internacional, sem NF-e brasileira e sem PIX/boleto. Para o contador da loja, é atrito todo mês.</p>
+<h2 id="5-modelo-de-negocio">5. Modelo de negócio</h2>
+<p><strong>Camadas de receita:</strong></p>
+<ol>
+<li><strong>Assinatura por pedidos/mês</strong> — 5 faixas, preço público.</li>
+<li><strong>Pedidos extras</strong> — comprados de 100 em 100 dentro do app.</li>
+<li><strong>Upsell de app</strong> — AVALA CrossUp (cross-sell) vendido à mesma base.</li>
+<li><strong>Expansão geográfica</strong> — mesmo produto, seis mercados.</li>
+</ol>
+<p><strong>Preço publicado (23/11/2026, BRL, impostos incluídos) <span class="ev ev-A" title="Nível de evidência A">verificado</span>:</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Plano</th>
+<th>Pedidos/mês</th>
+<th>Preço/mês</th>
+<th>Equivalente por pedido</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Inicial</td>
+<td>150</td>
+<td><strong>R$ 47,94</strong></td>
+<td>R$ 0,32</td>
+</tr>
+<tr>
+<td>Básico</td>
+<td>600</td>
+<td><strong>R$ 89,94</strong></td>
+<td>R$ 0,15</td>
+</tr>
+<tr>
+<td>Padrão</td>
+<td>2.000</td>
+<td><strong>R$ 179,94</strong></td>
+<td>R$ 0,09</td>
+</tr>
+<tr>
+<td>Premium</td>
+<td>4.000</td>
+<td><strong>R$ 299,94</strong></td>
+<td>R$ 0,075</td>
+</tr>
+<tr>
+<td>Empresarial</td>
+<td>12.000</td>
+<td><strong>R$ 599,95</strong></td>
+<td>R$ 0,05</td>
+</tr>
+</tbody></table></div>
+<p>Trial de 7 dias, sem fidelidade, upgrade/downgrade no app, avaliações exportáveis ao cancelar <span class="ev ev-A" title="Nível de evidência A">verificado</span>. A entrada é <strong>52% mais barata</strong> que a Konfidency (R$ 47,94 vs R$ 99) e o teto é <strong>2,4× maior</strong> (R$ 599,95 vs R$ 250).</p>
+<p><strong>Unit economics estimado</strong> [estimativa, premissas na linha]:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Plano Básico (600)</th>
+<th>Plano Empresarial (12.000)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Receita/mês</td>
+<td>R$ 89,94</td>
+<td>R$ 599,95</td>
+</tr>
+<tr>
+<td>Infra Azure (storage + app + API)</td>
+<td>R$ 8</td>
+<td>R$ 30</td>
+</tr>
+<tr>
+<td>E-mail (600 ou 12.000 × R$ 0,0008)</td>
+<td>R$ 0,50</td>
+<td>R$ 10</td>
+</tr>
+<tr>
+<td>Suporte 24/7 (chat, rateio)</td>
+<td>R$ 10</td>
+<td>R$ 15</td>
+</tr>
+<tr>
+<td>Paddle (~5% + US$ 0,50)</td>
+<td>R$ 7</td>
+<td>R$ 35</td>
+</tr>
+<tr>
+<td><strong>Margem bruta</strong></td>
+<td><strong>~R$ 64 (71%)</strong></td>
+<td><strong>~R$ 510 (85%)</strong></td>
+</tr>
+</tbody></table></div>
+<p>A margem menor no plano de entrada é intencional: é o custo de aquisição. O lucro vem no Padrão/Empresarial, onde o custo marginal por pedido cai.</p>
+<h2 id="6-estrategia-de-aquisicao">6. Estratégia de aquisição</h2>
+<p><strong>Canal principal: app store da Nuvemshop e da Tiendanube.</strong> O produto é feito para o botão &quot;Instalar&quot;: trial de 7 dias, plano escolhido dentro do app, sem contrato. A listagem tem <strong>205 avaliações e nota 5,0</strong> — a melhor prova social da categoria em volume <span class="ev ev-A" title="Nível de evidência A">verificado</span>.</p>
+<p><strong>Prova social:</strong> 198 notas 5, 6 notas 4 e 1 nota 2 [verificado — distribuição na Nuvemshop]. Depoimentos citam migração de outro app, importação de marketplace e suporte rápido. A base é majoritariamente hispânica (avaliações em espanhol), o que revela que o Brasil ainda é mercado secundário [verificado — teor das reviews].</p>
+<p><strong>Canal secundário:</strong> Instagram/TikTok (@avalareviews), YouTube, LinkedIn, programa de indicação dentro do produto e o CrossUp como segundo app na mesma conta.</p>
+<p><strong>O que copiar amanhã:</strong> trial curto com instalação em um clique, preço por faixa publicado, IA empacotada no plano (não como add-on), exportação como argumento de confiança e um segundo app para aumentar o ARPU da mesma base.</p>
+<p><strong>O que não copiar:</strong> entrar no Brasil com documento em espanhol e cobrança internacional. O lojista brasileiro precisa de NF-e, PIX e um contrato que ele entenda.</p>
+<h2 id="7-riscos-estruturais">7. Riscos estruturais</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Risco</th>
+<th>Gravidade</th>
+<th>Probabilidade</th>
+<th>Por quê</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>LGPD / exposição de e-mail</strong></td>
+<td>alta</td>
+<td>alta</td>
+<td>a própria política admite e-mail em arquivo técnico público</td>
+</tr>
+<tr>
+<td><strong>Documento legal em espanhol</strong></td>
+<td>alta</td>
+<td>certa</td>
+<td>contrato ininteligível para o lojista brasileiro; sem DPA LGPD</td>
+</tr>
+<tr>
+<td><strong>Paddle sem NF-e/PIX</strong></td>
+<td>média</td>
+<td>alta</td>
+<td>atrito contábil e de caixa para o lojista BR</td>
+</tr>
+<tr>
+<td><strong>Sem WhatsApp conversacional</strong></td>
+<td>alta</td>
+<td>certa</td>
+<td>perde o canal que mais converte no Brasil</td>
+</tr>
+<tr>
+<td><strong>Importação de marketplace</strong></td>
+<td>média</td>
+<td>média</td>
+<td>pode violar termos da origem e inflar review; Google exige autenticidade</td>
+</tr>
+<tr>
+<td><strong>Dependência de Azure + Paddle</strong></td>
+<td>média</td>
+<td>baixa</td>
+<td>dois fornecedores únicos para tudo</td>
+</tr>
+<tr>
+<td><strong>Marca jovem</strong></td>
+<td>média</td>
+<td>média</td>
+<td>domínio de jul/2025; sem CNPJ visível no Brasil</td>
+</tr>
+</tbody></table></div>
+<h2 id="8-fraquezas-exploraveis">8. Fraquezas exploráveis</h2>
+<ol>
+<li><strong>A política de privacidade entrega o próprio defeito.</strong> Trecho literal: os arquivos técnicos de acesso público &quot;podem incluir o e-mail associado à sua avaliação, ainda que não se mostre na tela&quot; [verificado — Política de Privacidade, nov/2026]. Isso é PII em endpoint público — e um cliente médio com DPO reprova na hora.</li>
+<li><strong>Contrato em espanhol.</strong> Termos e privacidade só em espanhol, sem versão pt-BR, sem CNPJ, sem foro brasileiro <span class="ev ev-A" title="Nível de evidência A">verificado</span>. Para o lojista BR, é contrato que ele assina sem entender.</li>
+<li><strong>Sem WhatsApp conversacional.</strong> Só link/QR. A Konfidency ganha a comparação no recurso que o lojista brasileiro mais valoriza.</li>
+<li><strong>Sem selo e sem rede.</strong> Não tem verificação pública nem publicação em destino de autoridade; a confiança é só o widget.</li>
+<li><strong>Cobrança internacional.</strong> Paddle resolve o global e cria atrito local: sem NF-e brasileira, sem PIX/boleto, com IOF na compra [estimativa — regra de cartão internacional].</li>
+<li><strong>Base brasileira fina.</strong> 205 avaliações, quase todas em espanhol; poucos cases brasileiros verificáveis.</li>
+<li><strong>Importação de review de marketplace</strong> é argumento de venda e risco jurídico: os termos de AliExpress/Shein/Shopee normalmente proíbem reuso de conteúdo de usuário fora da plataforma.</li>
+</ol>
+<h2 id="9-o-que-copiar-o-que-nao-copiar">9. O que copiar / o que não copiar</h2>
+<p><strong>Copiar:</strong></p>
+<ul>
+<li>Preço por faixa publicado, com cinco degraus e custo por pedido decrescente.</li>
+<li>Trial curto e instalação em um clique, com plano escolhido dentro do app.</li>
+<li>IA empacotada no plano pago (resumo, respostas, perguntas) — não como add-on.</li>
+<li>Exportação das avaliações como promessa (&quot;suas avaliações são suas&quot;).</li>
+<li>Review Reels: transformar review em vídeo é conteúdo pronto para o lojista.</li>
+<li>Segundo app (CrossUp) para subir ARPU sem novo CAC.</li>
+</ul>
+<p><strong>Não copiar:</strong></p>
+<ul>
+<li>Documento legal em espanhol para vender no Brasil.</li>
+<li>Expor e-mail em arquivo público.</li>
+<li>Depender de Paddle sem NF-e/PIX.</li>
+<li>Ignorar WhatsApp conversacional.</li>
+<li>Importar review de marketplace sem checar os termos da origem.</li>
+</ul>
+<h2 id="10-veredito">10. Veredito</h2>
+<p><strong>Ganha onde:</strong> no preço, na velocidade e no conteúdo. É o melhor produto self-serve da categoria, com a melhor nota em volume e a escada de preço mais completa. Para o lojista que quer instalar e ver resultado sem reunião, é a escolha óbvia.</p>
+<p><strong>Perde onde:</strong> no Brasil. Contrato em espanhol, cobrança internacional, sem WhatsApp conversacional, sem selo e sem rede de confiança. É um produto latino-americano que fala português na landing e espanhol no contrato.</p>
+<p><strong>Lição para o clone:</strong> copie a <strong>escada de preço</strong> e o <strong>self-serve</strong>, não a operação. Um concorrente brasileiro com o mesmo preço, contrato em pt-BR, NF-e, PIX e WhatsApp conversacional vence a AVALA no mercado que ela ainda não conquistou.</p>
+<h2 id="11-o-que-nao-deu-para-verificar">11. O que não deu para verificar</h2>
+<ul>
+<li><strong>Razão social, CNPJ e país de constituição:</strong> não publicados; domínio com privacidade.</li>
+<li><strong>Tamanho da equipe e receita:</strong> não divulgados.</li>
+<li><strong>Número real de lojas:</strong> &quot;+1.100 lojas já instalaram&quot; é claim da landing; a Nuvemshop mostra 205 avaliações.</li>
+<li><strong>Modelo de IA usado:</strong> não exposto no bundle.</li>
+<li><strong>Se a importação de reviews de marketplace tem aval jurídico:</strong> não há cláusula sobre isso nos termos.</li>
+<li><strong>Churn e LTV:</strong> não divulgados.</li>
+<li><strong>Se há operação no Brasil (CNPJ, suporte local):</strong> não encontrei evidência.</li>
+</ul>
+<p><strong>Como verificaria:</strong> instalar o app como lojista, ler o contrato enviado pelo Paddle, testar o fluxo de cancelamento e exportação, e pedir ao suporte o nome do responsável pelo tratamento de dados (DPO) no Brasil.</p>
+15:["$","div",null,{"className":"reader-grid","children":[["$","article",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$23"}}],"$L24"]}]
+16:["$","nav",null,{"className":"doc-pager","aria-label":"Navegação entre documentos","children":[["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/02-ra-reviews/","children":[["$","span",null,{"className":"eyebrow","children":"anterior"}],["$","strong",null,{"children":["← ","RA Reviews (ex-Trustvox)"]}]]}],["$","$L4",null,{"className":"next","href":"/analise/reviews-ecommerce-brasil/04-tecnologia/","children":[["$","span",null,{"className":"eyebrow","children":"próximo"}],["$","strong",null,{"children":["Tecnologia"," →"]}]]}]]}]
+17:["$","script","script-0",{"src":"/_next/static/chunks/1ed1wf-xv72in.js","async":true}]
+18:["$","$L25",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
+8:300
+24:["$","aside",null,{"className":"toc","aria-label":"Nesta página","children":[["$","span",null,{"className":"eyebrow","children":"Nesta página"}],["$","ol",null,{"children":[["$","li","1-o-que-e-em-uma-frase-e-a-origem",{"children":["$","a",null,{"href":"#1-o-que-e-em-uma-frase-e-a-origem","children":"1. O que é, em uma frase — e a origem"}]}],["$","li","2-o-produto-real",{"children":["$","a",null,{"href":"#2-o-produto-real","children":"2. O produto real"}]}],["$","li","3-recursos-entregues-ao-cliente-final",{"children":["$","a",null,{"href":"#3-recursos-entregues-ao-cliente-final","children":"3. Recursos entregues ao cliente final"}]}],["$","li","4-como-foi-construido",{"children":["$","a",null,{"href":"#4-como-foi-construido","children":"4. Como foi construído"}]}],["$","li","5-modelo-de-negocio",{"children":["$","a",null,{"href":"#5-modelo-de-negocio","children":"5. Modelo de negócio"}]}],["$","li","6-estrategia-de-aquisicao",{"children":["$","a",null,{"href":"#6-estrategia-de-aquisicao","children":"6. Estratégia de aquisição"}]}],["$","li","7-riscos-estruturais",{"children":["$","a",null,{"href":"#7-riscos-estruturais","children":"7. Riscos estruturais"}]}],["$","li","8-fraquezas-exploraveis",{"children":["$","a",null,{"href":"#8-fraquezas-exploraveis","children":"8. Fraquezas exploráveis"}]}],["$","li","9-o-que-copiar-o-que-nao-copiar",{"children":["$","a",null,{"href":"#9-o-que-copiar-o-que-nao-copiar","children":"9. O que copiar / o que não copiar"}]}],["$","li","10-veredito",{"children":["$","a",null,{"href":"#10-veredito","children":"10. Veredito"}]}],["$","li","11-o-que-nao-deu-para-verificar",{"children":["$","a",null,{"href":"#11-o-que-nao-deu-para-verificar","children":"11. O que não deu para verificar"}]}]]}],["$","a",null,{"className":"toc-top","href":"#topo","children":"↑ voltar ao topo"}]]}]
+26:null
+21:true
+8:C
+20:0
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1f:"$undefined"
+19:"$undefined"

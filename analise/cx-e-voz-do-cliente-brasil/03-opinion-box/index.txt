@@ -1,0 +1,448 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/08mika-44sn50.js"
+3:"/_next/static/chunks/1ed1wf-xv72in.js"
+4:I[22016,["$2","$3"],""]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+d:I[97367,["$2"],"OutletBoundary"]
+e:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$2"],"$10"]
+13:"MetadataBoundary"
+14:I[97367,["$2"],"$13"]
+16:I[68027,["$2"],"default",1]
+:HL["/_next/static/chunks/0-6bxzc7jnu34.css","style"]
+8:X
+b:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Lc",[["$","script","script-0",{"src":"/_next/static/chunks/1ed1wf-xv72in.js","async":true,"nonce":"$undefined"}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":false,"v":null}}]]
+a:[["children",{"s":{"n":"doc","t":"d","k":"03-opinion-box","s":[]},"h":66048,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Qb"}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"cx-e-voz-do-cliente-brasil","s":[]},"h":197120,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Qa"}]]
+7:[["children",{"s":"analise","h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Q9"}]]
+0:{"P":null,"c":["","analise","cx-e-voz-do-cliente-brasil","03-opinion-box",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0-6bxzc7jnu34.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/08mika-44sn50.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"pt-BR","children":["$","body",null,{"id":"topo","children":[["$","a",null,{"className":"skip-link","href":"#conteudo","children":"Pular para o conteúdo"}],["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"shell header-inner","children":[["$","$L4",null,{"href":"/","className":"brand","aria-label":"Clone Anything — início","children":[["$","span",null,{"className":"brand-mark","children":"CA"}],["$","span",null,{"className":"brand-text","children":[["$","strong",null,{"children":"Clone Anything"}],["$","small",null,{"children":"dossiês de engenharia reversa"}]]}]]}],["$","nav",null,{"className":"nav","aria-label":"Navegação principal","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","$L4",null,{"href":"/metodo/","children":"Método"}],["$","$L4",null,{"href":"/busca/","children":"Busca"}],["$","$L4",null,{"href":"/arquivo/","children":"Arquivo"}]]}]]}]}],["$","main",null,{"id":"conteudo","children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"shell page-head","children":[["$","span",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":["Esse documento ",["$","em",null,{"children":"não existe"}],"."]}],["$","p",null,{"className":"lede","children":"Pode ter sido renomeado, ou o dossiê ainda não foi publicado. O índice abaixo tem tudo o que está no ar."}],["$","div",null,{"className":"hero-actions","children":[["$","$L4",null,{"className":"button primary","href":"/","children":"Ver dossiês"}],["$","$L4",null,{"className":"button ghost","href":"/busca/","children":"Buscar"}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"shell footer-inner","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"Clone Anything"}],["$","p",null,{"className":"footer-line","children":"Engenharia reversa de negócios digitais. Toda afirmação carrega nível de evidência."}]]}],["$","div",null,{"className":"footer-meta","children":[["$","span",null,{"children":[3," dossiê(s)"]}],["$","span",null,{"children":[20," documentos"]}],["$","$L4",null,{"href":"/metodo/","children":"como eu analiso →"}]]}]]}]}]]}]}]]}],"p":false,"v":null},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L11",null,{"children":"$L12"}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0-6bxzc7jnu34.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"Z-o_G_tMXwjTBhX6Hbwyi"}
+17:I[81954,["$2","$3"],"Mermaid"]
+8:C
+18:T40e7,<p><strong>Coleta:</strong> 23/11/2026</p>
+<p>Plataforma mineira de pesquisa e CX com 1 milhão de respondentes, 1.000 empresas e o único preço público do mercado: R$ 1.625/mês. É o concorrente que ganha a comparação — e o que tem menos profundidade enterprise.</p>
+<h2 id="1-o-que-e-em-uma-frase-e-a-origem">1. O que é, em uma frase — e a origem</h2>
+<p><strong>Opinion Box é uma plataforma de pesquisa de mercado e customer experience que combina painel próprio de 1 milhão de consumidores, software self-serve e serviços de pesquisa sob medida.</strong></p>
+<p><strong>Origem:</strong> <strong>Opinion Box Pesquisas S/A</strong>, CNPJ <strong>18.093.212/0001-26</strong>, aberta em <strong>10/05/2013</strong> em Belo Horizonte (MG), capital social de R$ 1,46 milhão, sociedade entre <strong>Felipe Schepers Santos Melo</strong> e <strong>Roberto Luiz Ralo Liberato da Silva</strong> [verificado — Receita Federal via BrasilAPI]. A empresa tem mais de 10 anos e se apresenta como &quot;referência em soluções digitais de pesquisa de mercado e customer experience&quot; <span class="ev ev-B" title="Nível de evidência B">claim</span>. Não há rodada de investimento divulgada.</p>
+<p><strong>O que a origem explica:</strong> nasceu como <strong>painel de respondentes</strong> e só depois virou software. Isso define o produto: o ativo é a amostra, não o formulário. A plataforma de CX é uma extensão natural — quem já sabe recrutar consumidor sabe coletar feedback; o difícil é o painel, não o NPS.</p>
+<h2 id="2-o-produto-real">2. O produto real</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Módulo</th>
+<th>O que entrega</th>
+<th>Fonte</th>
+<th>Confiança</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Painel de Respondentes</strong></td>
+<td>1 mi+ B2C/B2B, 3.000 cidades, CPF auditado</td>
+<td>página do painel</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>Plataforma de Pesquisa</strong></td>
+<td>questionário self-service, IA de apoio, resultados</td>
+<td>página do produto</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>Opinion Box CX</strong></td>
+<td>NPS/eNPS/CSAT/CES, canais, IA, closed-loop</td>
+<td>página do produto</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>Pesquisas Customizadas</strong></td>
+<td>projeto sob medida com especialista</td>
+<td>página de serviços</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>Serviços Estatísticos</strong></td>
+<td>MaxDiff, PSM, modelagem, relatórios</td>
+<td>página de serviços</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>Prêmio Voz do Cliente</strong></td>
+<td>premiação Top 50 marcas</td>
+<td>menu</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>Painel B2B</strong></td>
+<td>profissionais por cargo, empresa, área</td>
+<td>página do painel</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>Pesquisas globais</strong></td>
+<td>respondentes fora do Brasil</td>
+<td>página do painel</td>
+<td>média</td>
+</tr>
+</tbody></table></div>
+<p>Não tem: BPO de CX, HCAHPS, prontuário, totem físico, pesquisa por telefone, consultoria de implantação. É uma empresa de <strong>pesquisa e software</strong>, não de operação.</p>
+<h2 id="3-recursos-entregues-ao-cliente-final">3. Recursos entregues ao cliente final</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Área de trabalho</th>
+<th>Recurso</th>
+<th>Mat.</th>
+<th>O que o cliente deixa de fazer</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Coletar</strong></td>
+<td>E-mail, WhatsApp, SMS, widget, link, QR, totem</td>
+<td>3</td>
+<td>contratar canal</td>
+</tr>
+<tr>
+<td></td>
+<td>Pesquisas multilíngues</td>
+<td>3</td>
+<td>traduzir no manual</td>
+</tr>
+<tr>
+<td></td>
+<td>Painel de 1 mi para pesquisa de mercado</td>
+<td>4</td>
+<td>contratar instituto</td>
+</tr>
+<tr>
+<td></td>
+<td>Segmentação demográfica, B2B e comportamental</td>
+<td>4</td>
+<td>comprar amostra</td>
+</tr>
+<tr>
+<td></td>
+<td>CPF auditado e antifraude</td>
+<td>3</td>
+<td>validar respondente</td>
+</tr>
+<tr>
+<td><strong>Analisar</strong></td>
+<td>NPS, eNPS, CSAT, CES, escala, atributo, like/dislike</td>
+<td>3</td>
+<td>calcular no Excel</td>
+</tr>
+<tr>
+<td></td>
+<td>Dashboards em tempo real</td>
+<td>3</td>
+<td>montar PPT</td>
+</tr>
+<tr>
+<td></td>
+<td>IA para categorizar respostas abertas</td>
+<td>3</td>
+<td>ler comentário</td>
+</tr>
+<tr>
+<td></td>
+<td>IA para criar questionário e analisar dados</td>
+<td>3</td>
+<td>escrever pergunta</td>
+</tr>
+<tr>
+<td></td>
+<td>Serviços estatísticos (MaxDiff, PSM)</td>
+<td>4</td>
+<td>contratar estatístico</td>
+</tr>
+<tr>
+<td><strong>Agir</strong></td>
+<td>Tratativas individuais e em massa</td>
+<td>3</td>
+<td>ligar caso a caso</td>
+</tr>
+<tr>
+<td></td>
+<td>Fechamento de loop com detrator/promotor</td>
+<td>3</td>
+<td>gerir no e-mail</td>
+</tr>
+<tr>
+<td><strong>Integrar</strong></td>
+<td>API com CRM; Zendesk e Salesforce</td>
+<td>3</td>
+<td>construir conector</td>
+</tr>
+<tr>
+<td><strong>Pesquisa</strong></td>
+<td>Projetos customizados, amostra, relatório</td>
+<td>4</td>
+<td>contratar consultoria</td>
+</tr>
+<tr>
+<td></td>
+<td>Prêmio Voz do Cliente / benchmark de marcas</td>
+<td>3</td>
+<td>comprar estudo</td>
+</tr>
+<tr>
+<td><strong>Medir dinheiro</strong></td>
+<td>Atribuição de receita incremental</td>
+<td>1</td>
+<td>— (não existe)</td>
+</tr>
+<tr>
+<td></td>
+<td>Churn prediction</td>
+<td>1</td>
+<td>— (não existe)</td>
+</tr>
+<tr>
+<td><strong>Enterprise</strong></td>
+<td>SSO/SAML, DPA, retenção configurável, HCAHPS</td>
+<td>0–1</td>
+<td>— (não confirmado)</td>
+</tr>
+</tbody></table></div>
+<p><strong>O que o cliente compra:</strong> velocidade e preço. 30 dias grátis, plano publicado, questionário no ar em horas, amostra de 1 milhão quando precisa de mercado. É o caminho mais curto entre a pergunta e o dado.</p>
+<p><strong>O que ele descobre depois:</strong> o plano tem <strong>limite de respostas</strong> (500 no Professional, 1.000 no Business) e contrato anual; WhatsApp e SMS exigem pacote adicional <span class="ev ev-A" title="Nível de evidência A">verificado</span>. Para uma operação de 20 mil respostas/mês, o self-serve deixa de ser barato — e aí o enterprise volta à mesa.</p>
+<h2 id="4-como-foi-construido">4. Como foi construído</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Camada</th>
+<th>Escolha</th>
+<th>Como verifiquei</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Site</td>
+<td><strong>WordPress</strong> + WP Rocket (lazy load) + PixelYourSite + cookie consent</td>
+<td>HTML/plugins</td>
+</tr>
+<tr>
+<td>App</td>
+<td><strong>Ember.js</strong> em Apache/Ubuntu (<code>plataforma.opinionbox.com</code>)</td>
+<td>HTML do login + headers</td>
+</tr>
+<tr>
+<td>Borda</td>
+<td>gocache/Apache no site; app em Apache</td>
+<td>headers</td>
+</tr>
+<tr>
+<td>Analytics</td>
+<td>GTM</td>
+<td>scripts</td>
+</tr>
+<tr>
+<td>API</td>
+<td>integração com CRM, Zendesk, Salesforce</td>
+<td>página do CX</td>
+</tr>
+<tr>
+<td>Painel</td>
+<td>base própria com CPF auditado</td>
+<td>página do painel</td>
+</tr>
+</tbody></table></div>
+<p><strong>A decisão de arquitetura mais importante:</strong> <strong>painel próprio como fosso</strong>. Recrutar 1 milhão de pessoas com CPF verificado, em 3.000 cidades, é caro e lento; nenhum concorrente de software copia isso em um trimestre. A plataforma de CX é a camada de software em cima desse ativo — e o motivo pelo qual a empresa consegue vender pesquisa a R$ 6/entrevista.</p>
+<p><strong>Dívida visível:</strong> dashboard em <strong>Ember.js</strong> (framework antigo, difícil de contratar) e site WordPress com plugins de performance. O produto funciona; a stack não é a de uma startup de 2026.</p>
+<h2 id="5-modelo-de-negocio">5. Modelo de negócio</h2>
+<p><strong>Camadas de receita:</strong></p>
+<ol>
+<li><strong>Assinatura Opinion Box CX</strong> — planos por respostas/disparos/usuários.</li>
+<li><strong>Pesquisa por projeto</strong> — painel cobrado por entrevista.</li>
+<li><strong>Pesquisas customizadas</strong> — serviço com especialista.</li>
+<li><strong>Serviços estatísticos</strong> — modelagem e relatórios.</li>
+<li><strong>Prêmio Voz do Cliente</strong> — marca e provável patrocínio.</li>
+</ol>
+<p><strong>Preço publicado (23/11/2026) <span class="ev ev-A" title="Nível de evidência A">verificado</span>:</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Plano</th>
+<th>Respostas/mês</th>
+<th>Disparos</th>
+<th>Usuários</th>
+<th>Preço</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Professional</strong></td>
+<td>500</td>
+<td>7.500</td>
+<td>30</td>
+<td><strong>R$ 1.625/mês</strong> (contrato anual)</td>
+</tr>
+<tr>
+<td><strong>Business</strong></td>
+<td>1.000</td>
+<td>15.000</td>
+<td>—</td>
+<td><strong>R$ 2.500/mês</strong></td>
+</tr>
+<tr>
+<td><strong>Enterprise</strong></td>
+<td>custom</td>
+<td>custom</td>
+<td>custom</td>
+<td>sob orçamento</td>
+</tr>
+<tr>
+<td>Pesquisa avulsa</td>
+<td>50–1.000 entrevistas</td>
+<td>—</td>
+<td>—</td>
+<td><strong>a partir de R$ 300</strong>; R$ 6/entrevista</td>
+</tr>
+</tbody></table></div>
+<p>Descontos: 25% no &quot;mês do cliente&quot;; 10% à vista no anual; 30 dias grátis <span class="ev ev-A" title="Nível de evidência A">verificado</span>. WhatsApp e SMS exigem pacote adicional <span class="ev ev-A" title="Nível de evidência A">verificado</span>.</p>
+<p><strong>Unit economics estimado</strong> [estimativa, premissas na linha]:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>CX Professional (R$ 1.625)</th>
+<th>Pesquisa de 729 entrevistas (R$ 4.375)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Receita</td>
+<td>R$ 1.625</td>
+<td>R$ 4.375</td>
+</tr>
+<tr>
+<td>Infra/software</td>
+<td>R$ 60</td>
+<td>R$ 40</td>
+</tr>
+<tr>
+<td>Painel/incentivo por respondente</td>
+<td>—</td>
+<td>R$ 1.800 (R$ 2,50/entrevista)</td>
+</tr>
+<tr>
+<td>Suporte/CS</td>
+<td>R$ 120</td>
+<td>R$ 300</td>
+</tr>
+<tr>
+<td>IA</td>
+<td>R$ 30</td>
+<td>R$ 20</td>
+</tr>
+<tr>
+<td><strong>Margem bruta</strong></td>
+<td><strong>~87%</strong></td>
+<td><strong>~51%</strong></td>
+</tr>
+</tbody></table></div>
+<p>O software tem margem de SaaS; a pesquisa tem margem de serviço. A empresa usa a pesquisa para adquirir e o CX para reter.</p>
+<h2 id="6-estrategia-de-aquisicao">6. Estratégia de aquisição</h2>
+<p><strong>Canal principal: SEO + conteúdo + painel.</strong> Blog, materiais gratuitos, calculadoras, rankings e o <strong>Prêmio Voz do Cliente</strong> — uma máquina de mídia e de relacionamento com CMOs. Cases com Serasa Experian, Tigre, Warner Bros., Caju, Duolingo e Senna Brands <span class="ev ev-A" title="Nível de evidência A">verificado</span>.</p>
+<p><strong>Prova social:</strong> &quot;mais de 1.000 empresas&quot; <span class="ev ev-B" title="Nível de evidência B">claim</span>, painel com 1 milhão de usuários, 10 anos de operação, nota 3,7 no Glassdoor (21 avaliações; carreira 2,7) [verificado — Glassdoor]. No Reclame Aqui, sem reputação definida <span class="ev ev-A" title="Nível de evidência A">verificado</span>.</p>
+<p><strong>Canal secundário:</strong> LinkedIn, indicação, parcerias com agências de pesquisa e o próprio painel (respondente vira lead de marca).</p>
+<p><strong>O que copiar amanhã:</strong> <strong>preço público + trial de 30 dias + calculadora de amostra</strong>. É o funil mais eficiente do mercado: o comprador se qualifica sozinho e chega sabendo quanto custa.</p>
+<h2 id="7-riscos-estruturais">7. Riscos estruturais</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Risco</th>
+<th>Gravidade</th>
+<th>Probabilidade</th>
+<th>Por quê</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Comoditização da pesquisa</strong></td>
+<td>alta</td>
+<td>alta</td>
+<td>IA + painel barato derrubam o preço por entrevista</td>
+</tr>
+<tr>
+<td><strong>Limite de respostas no plano</strong></td>
+<td>média</td>
+<td>certa</td>
+<td>cliente cresce e precisa de enterprise</td>
+</tr>
+<tr>
+<td><strong>Custo de WhatsApp/SMS</strong></td>
+<td>média</td>
+<td>alta</td>
+<td>pacote extra encarece a operação</td>
+</tr>
+<tr>
+<td><strong>Profundidade enterprise</strong></td>
+<td>alta</td>
+<td>alta</td>
+<td>sem HCAHPS, BPO, prontuário ou totem</td>
+</tr>
+<tr>
+<td><strong>Stack legada (Ember)</strong></td>
+<td>média</td>
+<td>média</td>
+<td>contratação e velocidade</td>
+</tr>
+<tr>
+<td><strong>Qualidade do painel</strong></td>
+<td>alta</td>
+<td>baixa-média</td>
+<td>fraude e viés de amostra</td>
+</tr>
+<tr>
+<td><strong>Concorrência de preço</strong></td>
+<td>alta</td>
+<td>alta</td>
+<td>QuestionPro/SurveyMonkey abaixo, SoluCX acima</td>
+</tr>
+</tbody></table></div>
+<h2 id="8-fraquezas-exploraveis">8. Fraquezas exploráveis</h2>
+<ol>
+<li><strong>O plano tem teto baixo.</strong> Professional cobre 500 respostas/mês; Business, 1.000 <span class="ev ev-A" title="Nível de evidência A">verificado</span>. Uma rede de varejo com 100 lojas gera isso em uma semana. O self-serve não escala para o cliente que mais paga.</li>
+<li><strong>WhatsApp e SMS são add-on.</strong> A página de planos diz que os dois dependem de pacote adicional <span class="ev ev-A" title="Nível de evidência A">verificado</span>. No mercado brasileiro, WhatsApp é o canal principal — cobrar à parte encarece a comparação.</li>
+<li><strong>Sem saúde.</strong> Não há HCAHPS, PX, prontuário ou integração Tasy/MV. O vertical que mais paga (saúde) está fora.</li>
+<li><strong>Sem operação.</strong> Não há BPO nem closed-loop operado; o cliente precisa de equipe para tratar o detrator. A INDECX vende exatamente isso.</li>
+<li><strong>Stack legada.</strong> Dashboard em Ember.js e site em WordPress com plugins <span class="ev ev-A" title="Nível de evidência A">verificado</span>. Não é argumento de venda, mas explica velocidade de release.</li>
+<li><strong>Painel é claim metodológico.</strong> &quot;1 milhão de usuários&quot; e &quot;perfil TIC Domicílios&quot; <span class="ev ev-B" title="Nível de evidência B">claim</span>; não há Panel Book público completo nem taxa de resposta divulgada. Pesquisa paga tem viés de seleção — e o comprador técnico pergunta.</li>
+<li><strong>Glassdoor 3,7 com carreira 2,7.</strong> Sinal de execução interna, não de produto — mas aparece em due diligence de candidato e de parceiro.</li>
+</ol>
+<h2 id="9-o-que-copiar-o-que-nao-copiar">9. O que copiar / o que não copiar</h2>
+<p><strong>Copiar:</strong></p>
+<ul>
+<li>Preço público com três planos e calculadora de amostra.</li>
+<li>Trial de 30 dias sem cartão.</li>
+<li>Painel próprio com CPF auditado e segmentação B2B.</li>
+<li>Pesquisa avulsa a partir de R$ 300, com prazo de 5 dias úteis.</li>
+<li>IA para criar questionário e categorizar resposta.</li>
+<li>Prêmio próprio como canal de relacionamento.</li>
+</ul>
+<p><strong>Não copiar:</strong></p>
+<ul>
+<li>Teto de 500/1.000 respostas no plano.</li>
+<li>WhatsApp/SMS como add-on.</li>
+<li>Stack Ember/WordPress para o produto.</li>
+<li>Ausência de vertical de saúde.</li>
+<li>Deixar o closed-loop só na mão do cliente.</li>
+</ul>
+<h2 id="10-veredito">10. Veredito</h2>
+<p><strong>Ganha onde:</strong> no preço e na velocidade. É a única do mercado com preço público, trial e painel de 1 milhão; para o mid-market que quer começar um programa de CX sem projeto de seis meses, é a escolha óbvia.</p>
+<p><strong>Perde onde:</strong> em profundidade. Sem saúde, sem BPO, sem operação e com teto de respostas, não atende o enterprise que a SoluCX e a INDECX disputam.</p>
+<p><strong>Lição para o clone:</strong> copie o <strong>preço público e o trial</strong>, não o teto de respostas. O espaço é exatamente entre a Opinion Box (barata e rasa) e a SoluCX/INDECX (profunda e opaca): enterprise-lite com preço de self-serve.</p>
+<h2 id="11-o-que-nao-deu-para-verificar">11. O que não deu para verificar</h2>
+<ul>
+<li><strong>Número de clientes de CX vs. pesquisa:</strong> &quot;1.000 empresas&quot; é claim agregado; não separa base de CX.</li>
+<li><strong>Churn, ARPU e receita:</strong> não divulgados.</li>
+<li><strong>Metodologia completa do painel:</strong> taxa de resposta, incentivo por respondente, controle de fraude.</li>
+<li><strong>SSO/SAML, DPA e retenção:</strong> não encontrei documentação pública específica para enterprise.</li>
+<li><strong>Roadmap de saúde/HCAHPS:</strong> não há página nem comunicado.</li>
+<li><strong>Motivo do Glassdoor 3,7 / carreira 2,7:</strong> são 21 avaliações; não é amostra representativa.</li>
+</ul>
+<p><strong>Como verificaria:</strong> contratar o trial de 30 dias, testar o limite de 500 respostas, pedir o Panel Book e o DPA, e simular uma operação de 20 mil respostas/mês para ver o preço real.</p>
+c:["$","div",null,{"className":"shell doc-layout","children":[["$","aside",null,{"className":"doc-sidebar","aria-label":"Documentos do dossiê","children":[["$","$L4",null,{"className":"back-link","href":"/analise/cx-e-voz-do-cliente-brasil/","children":["← ","CX e voz do cliente no Brasil (2026)"]}],["$","span",null,{"className":"eyebrow","children":"Documentos"}],["$","ol",null,{"children":[["$","li","00-mercado",{"className":"$undefined","children":["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/00-mercado/","children":[["$","span",null,{"children":"01"}],"Mercado"]}]}],["$","li","01-solucx",{"className":"$undefined","children":["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/01-solucx/","children":[["$","span",null,{"children":"02"}],"SoluCX"]}]}],["$","li","02-indecx",{"className":"$undefined","children":["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/02-indecx/","children":[["$","span",null,{"children":"03"}],"INDECX (ex-Track.co)"]}]}],["$","li","03-opinion-box",{"className":"current","children":["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/03-opinion-box/","children":[["$","span",null,{"children":"04"}],"Opinion Box"]}]}],["$","li","04-tecnologia",{"className":"$undefined","children":["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/04-tecnologia/","children":[["$","span",null,{"children":"05"}],"Tecnologia"]}]}],["$","li","05-prompt-reconstrucao",{"className":"$undefined","children":["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/05-prompt-reconstrucao/","children":[["$","span",null,{"children":"06"}],"Prompt"]}]}]]}]]}],["$","div",null,{"className":"doc-main","children":[["$","nav",null,{"className":"breadcrumb","aria-label":"Trilha","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","span",null,{"aria-hidden":true,"children":"/"}],["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/","children":"CX e voz do cliente no Brasil (2026)"}],["$","span",null,{"aria-hidden":true,"children":"/"}],["$","span",null,{"children":"Opinion Box"}]]}],["$","header",null,{"className":"doc-head","children":[["$","span",null,{"className":"eyebrow","children":["Opinion Box"," · documento ","04"," de"," ","06"]}],["$","h1",null,{"children":"Opinion Box — o self-serve que virou plataforma de CX e painel"}],["$","div",null,{"className":"meta-row","children":[["$","span",null,{"children":["1.954"," palavras"]}],["$","span",null,{"children":["~",9," min"]}],["$","span",null,{"children":["coleta em ","23/11/2026"]}]]}]]}],[["$","$L17",null,{}],["$","div",null,{"className":"reader-grid","children":[["$","article",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$18"}}],"$L19"]}]],"$L1a"]}]]}]
+19:["$","aside",null,{"className":"toc","aria-label":"Nesta página","children":[["$","span",null,{"className":"eyebrow","children":"Nesta página"}],["$","ol",null,{"children":[["$","li","1-o-que-e-em-uma-frase-e-a-origem",{"children":["$","a",null,{"href":"#1-o-que-e-em-uma-frase-e-a-origem","children":"1. O que é, em uma frase — e a origem"}]}],["$","li","2-o-produto-real",{"children":["$","a",null,{"href":"#2-o-produto-real","children":"2. O produto real"}]}],["$","li","3-recursos-entregues-ao-cliente-final",{"children":["$","a",null,{"href":"#3-recursos-entregues-ao-cliente-final","children":"3. Recursos entregues ao cliente final"}]}],["$","li","4-como-foi-construido",{"children":["$","a",null,{"href":"#4-como-foi-construido","children":"4. Como foi construído"}]}],["$","li","5-modelo-de-negocio",{"children":["$","a",null,{"href":"#5-modelo-de-negocio","children":"5. Modelo de negócio"}]}],["$","li","6-estrategia-de-aquisicao",{"children":["$","a",null,{"href":"#6-estrategia-de-aquisicao","children":"6. Estratégia de aquisição"}]}],["$","li","7-riscos-estruturais",{"children":["$","a",null,{"href":"#7-riscos-estruturais","children":"7. Riscos estruturais"}]}],["$","li","8-fraquezas-exploraveis",{"children":["$","a",null,{"href":"#8-fraquezas-exploraveis","children":"8. Fraquezas exploráveis"}]}],["$","li","9-o-que-copiar-o-que-nao-copiar",{"children":["$","a",null,{"href":"#9-o-que-copiar-o-que-nao-copiar","children":"9. O que copiar / o que não copiar"}]}],["$","li","10-veredito",{"children":["$","a",null,{"href":"#10-veredito","children":"10. Veredito"}]}],["$","li","11-o-que-nao-deu-para-verificar",{"children":["$","a",null,{"href":"#11-o-que-nao-deu-para-verificar","children":"11. O que não deu para verificar"}]}]]}],["$","a",null,{"className":"toc-top","href":"#topo","children":"↑ voltar ao topo"}]]}]
+1a:["$","nav",null,{"className":"doc-pager","aria-label":"Navegação entre documentos","children":[["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/02-indecx/","children":[["$","span",null,{"className":"eyebrow","children":"anterior"}],["$","strong",null,{"children":["← ","INDECX (ex-Track.co)"]}]]}],["$","$L4",null,{"className":"next","href":"/analise/cx-e-voz-do-cliente-brasil/04-tecnologia/","children":[["$","span",null,{"className":"eyebrow","children":"próximo"}],["$","strong",null,{"children":["Tecnologia"," →"]}]]}]]}]
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+f:null
+15:[["$","title","0",{"children":"Opinion Box — CX e voz do cliente no Brasil (2026) · Clone Anything"}],["$","meta","1",{"name":"description","content":"O que conta como concorrente: plataforma que coleta feedback em pontos de contato, calcula NPS/CSAT/CES, analisa comentários, distribui indicadores por hierarquia e fecha o loop com o cliente (tratativa). Inclui pesquisa transacional e r…"}],["$","meta","2",{"name":"robots","content":"index, follow"}]]

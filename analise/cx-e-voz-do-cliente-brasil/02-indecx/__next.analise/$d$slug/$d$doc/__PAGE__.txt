@@ -1,0 +1,438 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/08mika-44sn50.js"
+3:"/_next/static/chunks/1ed1wf-xv72in.js"
+4:I[22016,["$2","$3"],""]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+1a:"ViewportBoundary"
+1b:I[97367,["$2"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[97367,["$2"],"$1c"]
+1e:"$Sreact.suspense"
+:HL["/_next/static/chunks/0-6bxzc7jnu34.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"shell doc-layout","children":[["$","aside",null,{"className":"doc-sidebar","aria-label":"Documentos do dossiê","children":[["$","$L4",null,{"className":"back-link","href":"/analise/cx-e-voz-do-cliente-brasil/","children":["← ","CX e voz do cliente no Brasil (2026)"]}],["$","span",null,{"className":"eyebrow","children":"Documentos"}],["$","ol",null,{"children":[["$","li","00-mercado",{"children":["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/00-mercado/","children":[["$","span",null,{"children":"01"}],"Mercado"]}]}],["$","li","01-solucx",{"children":["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/01-solucx/","children":[["$","span",null,{"children":"02"}],"SoluCX"]}]}],["$","li","02-indecx",{"className":"current","children":["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/02-indecx/","children":[["$","span",null,{"children":"03"}],"INDECX (ex-Track.co)"]}]}],["$","li","03-opinion-box",{"children":["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/03-opinion-box/","children":[["$","span",null,{"children":"04"}],"Opinion Box"]}]}],["$","li","04-tecnologia",{"children":["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/04-tecnologia/","children":[["$","span",null,{"children":"05"}],"Tecnologia"]}]}],["$","li","05-prompt-reconstrucao",{"children":["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/05-prompt-reconstrucao/","children":[["$","span",null,{"children":"06"}],"Prompt"]}]}]]}]]}],["$","div",null,{"className":"doc-main","children":[["$","nav",null,{"className":"breadcrumb","aria-label":"Trilha","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","span",null,{"aria-hidden":true,"children":"/"}],["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/","children":"CX e voz do cliente no Brasil (2026)"}],"$L11","$L12"]}],"$L13",["$L14","$L15"],"$L16"]}]]}],["$L17"],"$L18"]}],"p":"$@19","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"doc","t":"d","k":"02-indecx","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"cx-e-voz-do-cliente-brasil","s":[]},"h":196704,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"analise","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0-6bxzc7jnu34.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/08mika-44sn50.js","async":true}]],["$","html",null,{"lang":"pt-BR","children":["$","body",null,{"id":"topo","children":[["$","a",null,{"className":"skip-link","href":"#conteudo","children":"Pular para o conteúdo"}],["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"shell header-inner","children":[["$","$L4",null,{"href":"/","className":"brand","aria-label":"Clone Anything — início","children":[["$","span",null,{"className":"brand-mark","children":"CA"}],["$","span",null,{"className":"brand-text","children":[["$","strong",null,{"children":"Clone Anything"}],["$","small",null,{"children":"dossiês de engenharia reversa"}]]}]]}],["$","nav",null,{"className":"nav","aria-label":"Navegação principal","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","$L4",null,{"href":"/metodo/","children":"Método"}],["$","$L4",null,{"href":"/busca/","children":"Busca"}],["$","$L4",null,{"href":"/arquivo/","children":"Arquivo"}]]}]]}]}],["$","main",null,{"id":"conteudo","children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","div",null,{"className":"shell page-head","children":[["$","span",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":["Esse documento ",["$","em",null,{"children":"não existe"}],"."]}],["$","p",null,{"className":"lede","children":"Pode ter sido renomeado, ou o dossiê ainda não foi publicado. O índice abaixo tem tudo o que está no ar."}],["$","div",null,{"className":"hero-actions","children":[["$","$L4",null,{"className":"button primary","href":"/","children":"Ver dossiês"}],["$","$L4",null,{"className":"button ghost","href":"/busca/","children":"Buscar"}]]}]]}],[]]}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"shell footer-inner","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"Clone Anything"}],["$","p",null,{"className":"footer-line","children":"Engenharia reversa de negócios digitais. Toda afirmação carrega nível de evidência."}]]}],["$","div",null,{"className":"footer-meta","children":[["$","span",null,{"children":[3," dossiê(s)"]}],["$","span",null,{"children":[20," documentos"]}],["$","$L4",null,{"href":"/metodo/","children":"como eu analiso →"}]]}]]}]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"INDECX (ex-Track.co) — CX e voz do cliente no Brasil (2026) · Clone Anything"}],["$","meta","1",{"name":"description","content":"O que conta como concorrente: plataforma que coleta feedback em pontos de contato, calcula NPS/CSAT/CES, analisa comentários, distribui indicadores por hierarquia e fecha o loop com o cliente (tratativa). Inclui pesquisa transacional e r…"}],["$","meta","2",{"name":"robots","content":"index, follow"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$8"}},"a":"$@20","u":"$@21","b":"Z-o_G_tMXwjTBhX6Hbwyi"}
+22:I[81954,["$2","$3"],"Mermaid"]
+25:I[97367,["$2"],"OutletBoundary"]
+11:["$","span",null,{"aria-hidden":true,"children":"/"}]
+12:["$","span",null,{"children":"INDECX (ex-Track.co)"}]
+13:["$","header",null,{"className":"doc-head","children":[["$","span",null,{"className":"eyebrow","children":["INDECX (ex-Track.co)"," · documento ","03"," de"," ","06"]}],["$","h1",null,{"children":"INDECX (ex-Track.co) — a suíte de CX que virou grupo de serviços"}],["$","div",null,{"className":"meta-row","children":[["$","span",null,{"children":["2.208"," palavras"]}],["$","span",null,{"children":["~",11," min"]}],["$","span",null,{"children":["coleta em ","23/11/2026"]}]]}]]}]
+14:["$","$L22",null,{}]
+23:T4668,<p><strong>Coleta:</strong> 23/11/2026</p>
+<p>Surgiu como Quest Inteligência em 2010, virou INDECX XM em 2020 e fundiu com a Track.co em 2025, numa empresa avaliada em R$ 300 milhões. Tem 1.000 clientes, 200 funcionários e o portfólio mais largo do mercado — plataforma, BPO, pesquisa por telefone e consultoria. É a concorrente mais completa e a mais confusa.</p>
+<h2 id="1-o-que-e-em-uma-frase-e-a-origem">1. O que é, em uma frase — e a origem</h2>
+<p><strong>INDECX é uma suíte de customer experience que combina plataforma (XM), central de dados (HUB), totem, BPO de closed-loop e serviços de pesquisa — vendida como contrato enterprise sob cotação.</strong></p>
+<p><strong>Origem:</strong> a <strong>Quest Inteligência</strong> foi fundada em <strong>2010</strong>; em 2013 lançou seu primeiro sistema online de pesquisa; em 2016 começou a operar na América Latina; em 2020 criou a plataforma <strong>INDECX XM</strong>; em <strong>2025 fundiu-se com a Track.co</strong>, adotando a marca INDECX [verificado — linha do tempo no site]. A Track.co nasceu em 2012 em Belo Horizonte como Tracksale, pelos empreendedores Tomás Duarte, Luiz Carvalho e Tatiana Carvalhais, e comprou a HFocus (experiência de pacientes) em 2021 [verificado — blog da Track.co]. A fusão foi avaliada em <strong>R$ 300 milhões</strong> [verificado — anúncio e portal de M&amp;A].</p>
+<p><strong>Números declarados:</strong> +1.000 clientes, +200 colaboradores, +60 relatórios em tempo real, +20 tipos de integrações; sede em Campinas, filiais em São Paulo e Vitória [claim — site]. A Track.co declarava 1.500 marcas antes da fusão <span class="ev ev-B" title="Nível de evidência B">claim</span>.</p>
+<p><strong>O que a origem explica:</strong> a Quest nasceu como <strong>instituto de pesquisa</strong>, não como SaaS. Daí o portfólio de BPO, pesquisa por telefone, dados automotivos e consultoria — e a dificuldade de se apresentar como produto. A INDECX vende <strong>resultado operado</strong>, não licença.</p>
+<h2 id="2-o-produto-real">2. O produto real</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Módulo</th>
+<th>O que entrega</th>
+<th>Fonte</th>
+<th>Confiança</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>INDECX XM</strong></td>
+<td>coleta, métricas, IA, 60+ relatórios, closed-loop</td>
+<td>página do produto</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>INDECX HUB</strong></td>
+<td>centraliza pesquisas, redes sociais, SAC e tickets; BI</td>
+<td>página do produto</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>INDECX TOTEM</strong></td>
+<td>pesquisa presencial em totem/tablet</td>
+<td>menu/rodapé</td>
+<td>média (página 404)</td>
+</tr>
+<tr>
+<td><strong>BPO de CX</strong></td>
+<td>closed-loop, detrator, follow-up, SLA 48h</td>
+<td>página de solução</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>Pesquisas por telefone</strong></td>
+<td>operação de entrevista por voz</td>
+<td>menu de soluções</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>Pesquisas de mercado</strong></td>
+<td>estudos sob medida</td>
+<td>menu de soluções</td>
+<td>média</td>
+</tr>
+<tr>
+<td><strong>Business Intelligence</strong></td>
+<td>dashboards e modelagem</td>
+<td>menu de soluções</td>
+<td>média</td>
+</tr>
+<tr>
+<td><strong>Insights avançados</strong></td>
+<td>sentimento, churn, tendências</td>
+<td>página de solução</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>Dados automotivos</strong></td>
+<td>base específica do setor</td>
+<td>menu de soluções</td>
+<td>baixa</td>
+</tr>
+<tr>
+<td><strong>Consultoria de CX</strong></td>
+<td>projeto e diagnóstico</td>
+<td>menu de soluções</td>
+<td>média</td>
+</tr>
+<tr>
+<td><strong>Academy</strong></td>
+<td>treinamento</td>
+<td>menu</td>
+<td>média</td>
+</tr>
+</tbody></table></div>
+<p><strong>O achado:</strong> a INDECX não é uma empresa de software com serviços; é um <strong>grupo de pesquisa e operação</strong> com uma plataforma. Isso muda a comparação: o concorrente não é só o SaaS, é o time que executa o closed-loop por você.</p>
+<h2 id="3-recursos-entregues-ao-cliente-final">3. Recursos entregues ao cliente final</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Área de trabalho</th>
+<th>Recurso</th>
+<th>Mat.</th>
+<th>O que o cliente deixa de fazer</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Coletar</strong></td>
+<td>11 canais: WhatsApp, SMS, e-mail, QR, link, widget web/in-app, totem, tablet, telefone, API</td>
+<td>4</td>
+<td>integrar canal por canal</td>
+</tr>
+<tr>
+<td></td>
+<td>Métricas: NPS relacional e transacional, CSAT, CES, ratings, emojis, like/dislike, Likert, exploratória</td>
+<td>4</td>
+<td>montar pesquisa no formulário</td>
+</tr>
+<tr>
+<td></td>
+<td>API aberta para interface customizada</td>
+<td>3</td>
+<td>pedir dev</td>
+</tr>
+<tr>
+<td><strong>Analisar</strong></td>
+<td>60+ relatórios, dashboards por perfil, agendamento, export PDF/Excel/PPT</td>
+<td>4</td>
+<td>montar relatório manual</td>
+</tr>
+<tr>
+<td></td>
+<td>IA proprietária: sentimento, categorização, temas, chat com dados, sumários</td>
+<td>3</td>
+<td>ler comentário por comentário</td>
+</tr>
+<tr>
+<td></td>
+<td>HUB: dados de pesquisa, redes, SAC e ticket no mesmo lugar</td>
+<td>4</td>
+<td>juntar planilhas</td>
+</tr>
+<tr>
+<td></td>
+<td>Integração com Power BI, Tableau e Looker</td>
+<td>3</td>
+<td>exportar CSV</td>
+</tr>
+<tr>
+<td><strong>Agir</strong></td>
+<td>Closed-loop: follow-up, escalação, plano de ação, tempo de resolução</td>
+<td>4</td>
+<td>gerir no e-mail</td>
+</tr>
+<tr>
+<td></td>
+<td>BPO: operação terceirizada de detrator com SLA de 48h</td>
+<td>4</td>
+<td>contratar equipe</td>
+</tr>
+<tr>
+<td></td>
+<td>Alertas por indicador e escalação por criticidade</td>
+<td>3</td>
+<td>olhar dashboard todo dia</td>
+</tr>
+<tr>
+<td><strong>Integrar</strong></td>
+<td>Salesforce, Dynamics 365, HubSpot, Zendesk, MV, Tasy, RD Station, DMS, outros CRMs</td>
+<td>4</td>
+<td>construir conector</td>
+</tr>
+<tr>
+<td></td>
+<td>API REST, SDK JS/React/Flutter, webhooks, OAuth 2.0/API key</td>
+<td>4</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>RH</strong></td>
+<td>eNPS e clima (via suíte/serviço)</td>
+<td>2</td>
+<td>contratar pesquisa</td>
+</tr>
+<tr>
+<td><strong>Medir dinheiro</strong></td>
+<td>Predição de churn com &quot;85% de acurácia&quot;</td>
+<td>2</td>
+<td>— (claim não auditável)</td>
+</tr>
+<tr>
+<td></td>
+<td>Atribuição de receita incremental</td>
+<td>1</td>
+<td>— (não existe)</td>
+</tr>
+</tbody></table></div>
+<p><strong>O que o cliente compra:</strong> tranquilidade operacional. A INDECX não entrega só o dashboard; entrega alguém para tratar o detrator, ligar para o cliente e fechar o loop. É o modelo que o comprador enterprise com equipe enxuta quer.</p>
+<p><strong>O que ele descobre depois:</strong> o contrato é de serviço, não de produto. A saída é mais difícil, o escopo é negociado e a inovação depende do roadmap de um grupo com BPO, pesquisa e consultoria — não de um SaaS.</p>
+<h2 id="4-como-foi-construido">4. Como foi construído</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Camada</th>
+<th>Escolha</th>
+<th>Como verifiquei</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Site</td>
+<td><strong>React SPA</strong> (Helmet, Vite-like) atrás de Cloudflare</td>
+<td>HTML shell + bundle</td>
+</tr>
+<tr>
+<td>Marketing</td>
+<td>GTM, RD Station loader</td>
+<td>scripts</td>
+</tr>
+<tr>
+<td>App</td>
+<td>plataforma própria (não exposta)</td>
+<td>site</td>
+</tr>
+<tr>
+<td>API</td>
+<td>REST + SDK JS/React/Flutter + webhooks</td>
+<td>página de integrações</td>
+</tr>
+<tr>
+<td>Auth</td>
+<td>OAuth 2.0 / API key</td>
+<td>página de integrações</td>
+</tr>
+<tr>
+<td>BI</td>
+<td>integrações Power BI, Tableau, Looker</td>
+<td>página do HUB</td>
+</tr>
+<tr>
+<td>Certificações</td>
+<td>ISO 9001, ISO 27001, ISO 20252, ESOMAR, ABEP</td>
+<td>página &quot;Sobre&quot;</td>
+</tr>
+<tr>
+<td>Sede</td>
+<td>Campinas (SP), filiais SP e Vitória</td>
+<td>rodapé</td>
+</tr>
+</tbody></table></div>
+<p><strong>A decisão de arquitetura mais importante:</strong> <strong>API aberta + serviços operados.</strong> A INDECX expõe API/SDK/webhooks e, ao mesmo tempo, vende o time que opera o closed-loop. Isso permite atender desde o varejista que quer integrar até o hospital que quer terceirizar tudo. O custo: a empresa não consegue ter um produto self-serve — cada cliente é um projeto.</p>
+<p><strong>Dívida visível:</strong> página de TOTEM em 404, site que renderiza &quot;0 clientes / 0 Mi pesquisas / 0% uptime&quot; nos contadores até o JavaScript animar (e o texto extraído não mostra os valores), e a marca antiga <strong>track.co ainda no ar</strong> com nginx, sem redirect para a INDECX <span class="ev ev-A" title="Nível de evidência A">verificado</span>. Para o comprador, parece que a fusão ainda não terminou.</p>
+<h2 id="5-modelo-de-negocio">5. Modelo de negócio</h2>
+<p><strong>Camadas de receita:</strong></p>
+<ol>
+<li><strong>Licença da plataforma XM/HUB</strong> — sob cotação.</li>
+<li><strong>BPO de CX</strong> — operação de closed-loop, detrator e follow-up.</li>
+<li><strong>Pesquisas por telefone e de mercado</strong> — serviço por projeto.</li>
+<li><strong>Consultoria e BI</strong> — projetos.</li>
+<li><strong>Academy</strong> — treinamento.</li>
+<li><strong>Dados automotivos</strong> — vertical.</li>
+</ol>
+<p><strong>Preço publicado:</strong> nenhum. O site inteiro chama &quot;Falar com especialista&quot; e &quot;Agendar demonstração&quot; <span class="ev ev-A" title="Nível de evidência A">verificado</span>. Não há tabela, simulador ou trial.</p>
+<p><strong>Estimativa de contrato</strong> [estimativa, premissas na linha]:</p>
+<ul>
+<li>Empresa de 500–2.000 funcionários, 3 jornadas, 30 mil respostas/mês: <strong>R$ 10–25 mil/mês</strong>.</li>
+<li>Conta grande com BPO (10–30 operadores): <strong>R$ 40–120 mil/mês</strong>, sendo a maior parte serviço.</li>
+<li>ACV blended: <strong>R$ 150–250 mil/ano</strong>.</li>
+<li>Valuation de R$ 300 milhões: implica receita na casa de <strong>R$ 60–100 milhões</strong> a múltiplo de 3–5× <span class="ev ev-D" title="Nível de evidência D">estimativa</span>.</li>
+</ul>
+<p><strong>Unit economics estimado:</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Conta de R$ 20 mil/mês (software)</th>
+<th>Conta de R$ 60 mil/mês (BPO)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Receita</td>
+<td>R$ 20.000</td>
+<td>R$ 60.000</td>
+</tr>
+<tr>
+<td>Infra</td>
+<td>R$ 800</td>
+<td>R$ 1.500</td>
+</tr>
+<tr>
+<td>IA</td>
+<td>R$ 400</td>
+<td>R$ 800</td>
+</tr>
+<tr>
+<td>Operação/CS (rateio)</td>
+<td>R$ 3.000</td>
+<td>R$ 38.000</td>
+</tr>
+<tr>
+<td><strong>Margem bruta</strong></td>
+<td><strong>~79%</strong></td>
+<td><strong>~33%</strong></td>
+</tr>
+</tbody></table></div>
+<p>O BPO paga as contas e derruba a margem. O software é o produto que o mercado valoriza; o serviço é o que o cliente compra.</p>
+<h2 id="6-estrategia-de-aquisicao">6. Estratégia de aquisição</h2>
+<p><strong>Canal principal: venda consultiva + base herdada.</strong> 1.000 clientes, 200 funcionários, eventos, Academy, blog e cases. A fusão com a Track.co trouxe 1.500 marcas e a liderança de CX (Tomás Duarte, CXO) — mas também sobreposição de clientes e produto.</p>
+<p><strong>Prova social:</strong> Veloe, Ultragaz, MRV, Senac, OTIS [verificado no site]; do lado Track: Natura, Avon, Einstein, Rede D&#39;Or, Electrolux, Banco Inter [verificado em reportagens]. É uma base enterprise de verdade.</p>
+<p><strong>Canal secundário:</strong> parcerias com consultorias, eventos de CX, conteúdo e indicação. Não há app store nem trial.</p>
+<p><strong>O que copiar amanhã:</strong> <strong>BPO como âncora de retenção</strong> — quem opera o closed-loop não é trocado por preço. E a certificação ISO 20252/ESOMAR/ABEP, que abre porta em pesquisa e saúde.</p>
+<p><strong>O que não copiar:</strong> vender serviço com marca de SaaS. O comprador não sabe se contrata software ou terceiriza operação — e o ciclo de venda dobra.</p>
+<h2 id="7-riscos-estruturais">7. Riscos estruturais</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Risco</th>
+<th>Gravidade</th>
+<th>Probabilidade</th>
+<th>Por quê</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Integração pós-fusão</strong></td>
+<td>alta</td>
+<td>alta</td>
+<td>dois produtos, duas marcas, dois times; track.co ainda no ar</td>
+</tr>
+<tr>
+<td><strong>Margem de BPO</strong></td>
+<td>média</td>
+<td>alta</td>
+<td>serviço cresce, margem cai, valuation sofre</td>
+</tr>
+<tr>
+<td><strong>Ausência de cláusula LGPD</strong></td>
+<td>alta</td>
+<td>certa</td>
+<td>termos de jan/2026 sem retenção, DPA ou dados sensíveis</td>
+</tr>
+<tr>
+<td><strong>Dependência de contratos grandes</strong></td>
+<td>alta</td>
+<td>média</td>
+<td>poucas contas concentration</td>
+</tr>
+<tr>
+<td><strong>Concorrência da SoluCX em saúde</strong></td>
+<td>média</td>
+<td>alta</td>
+<td>Tasy/MV não compensam HCAHPS e cases</td>
+</tr>
+<tr>
+<td><strong>Produto disperso</strong></td>
+<td>média</td>
+<td>alta</td>
+<td>XM, HUB, TOTEM, BPO, BI, consultoria, automotivo</td>
+</tr>
+<tr>
+<td><strong>Marca em transição</strong></td>
+<td>média</td>
+<td>alta</td>
+<td>comprador não sabe se Track.co ainda existe</td>
+</tr>
+</tbody></table></div>
+<h2 id="8-fraquezas-exploraveis">8. Fraquezas exploráveis</h2>
+<ol>
+<li><strong>Termos sem LGPD.</strong> O contrato público tem 12 cláusulas genéricas, sem menção a retenção, exclusão, subprocessadores ou dados sensíveis; a palavra &quot;LGPD&quot; não aparece [verificado — /termos, jan/2026]. Para um comprador enterprise, é sinal de fornecedor não homologado.</li>
+<li><strong>Track.co ainda no ar.</strong> <code>track.co</code> responde 200 com nginx e não redireciona para a INDECX <span class="ev ev-A" title="Nível de evidência A">verificado</span>. A fusão de 2025 não terminou a migração de marca — e isso gera dúvida sobre continuidade.</li>
+<li><strong>&quot;Desde 2014&quot; vs. fundação em 2010.</strong> A página &quot;Sobre&quot; diz &quot;Desde 2014&quot;; a linha do tempo diz fundação em 2010 (Quest) <span class="ev ev-A" title="Nível de evidência A">verificado</span>. Inconsistência pequena, mas denuncia descuido de narrativa.</li>
+<li><strong>Contadores zerados no HTML.</strong> A página inicial serve &quot;+0 clientes&quot;, &quot;0 Mi pesquisas&quot;, &quot;0% uptime garantido&quot; até o JS animar <span class="ev ev-A" title="Nível de evidência A">verificado</span>. O claim de uptime não tem SLA público nem status page.</li>
+<li><strong>&quot;85% de acurácia&quot; na predição de churn</strong> <span class="ev ev-B" title="Nível de evidência B">claim</span> sem metodologia, dataset ou validação. É o tipo de número que um comprador técnico derruba na primeira reunião.</li>
+<li><strong>Portfólio que confunde.</strong> XM, HUB, TOTEM, BPO, BI, pesquisa por telefone, consultoria, dados automotivos, Academy. O comprador não sabe por onde começar; o vendedor precisa de três reuniões.</li>
+<li><strong>TOTEM sem página.</strong> O rodapé anuncia INDECX TOTEM, mas <code>/plataformas/totem</code> responde 404 <span class="ev ev-A" title="Nível de evidência A">verificado</span>. Produto anunciado e não documentado.</li>
+</ol>
+<h2 id="9-o-que-copiar-o-que-nao-copiar">9. O que copiar / o que não copiar</h2>
+<p><strong>Copiar:</strong></p>
+<ul>
+<li>BPO de closed-loop com SLA de 48h — é o que retém o cliente enterprise.</li>
+<li>HUB: centralizar pesquisa + redes + SAC + ticket no mesmo lugar.</li>
+<li>Integrações com Tasy, MV, Salesforce, Dynamics, HubSpot e Zendesk.</li>
+<li>Certificações ISO 20252, ESOMAR e ABEP — credibilidade de pesquisa.</li>
+<li>API + SDK + webhooks desde o início.</li>
+<li>Academy e eventos como canal de aquisição.</li>
+</ul>
+<p><strong>Não copiar:</strong></p>
+<ul>
+<li>Vender serviço com cara de SaaS.</li>
+<li>Contrato sem cláusula de LGPD e retenção.</li>
+<li>Deixar marca antiga no ar após fusão.</li>
+<li>Anunciar produto sem página (TOTEM).</li>
+<li>Claim de acurácia sem metodologia.</li>
+</ul>
+<h2 id="10-veredito">10. Veredito</h2>
+<p><strong>Ganha onde:</strong> no serviço e na base. 1.000 clientes, BPO, pesquisa por telefone, integrações de saúde e automotivo, certificações de pesquisa. Para o enterprise que quer terceirizar o CX, é a opção mais completa do Brasil.</p>
+<p><strong>Perde onde:</strong> em foco e em confiança contratual. A fusão com a Track.co ainda não assentou, o contrato não fala de LGPD e o portfólio parece maior do que a capacidade de execução.</p>
+<p><strong>Lição para o clone:</strong> copie o <strong>closed-loop operado</strong> como oferta premium, não como produto principal. O dinheiro está em vender software com preço público e oferecer o serviço como add-on — o oposto do modelo atual da INDECX.</p>
+<h2 id="11-o-que-nao-deu-para-verificar">11. O que não deu para verificar</h2>
+<ul>
+<li><strong>Preço e ACV:</strong> sob cotação.</li>
+<li><strong>Receita combinada pós-fusão:</strong> não divulgada; o valuation de R$ 300 milhões não é receita.</li>
+<li><strong>Número real de clientes:</strong> &quot;+1.000&quot; é claim; a Track declarava 1.500 antes.</li>
+<li><strong>Metodologia dos 85% de acurácia:</strong> não publicada.</li>
+<li><strong>Termos de BPO e DPA:</strong> não há documento público específico.</li>
+<li><strong>Status da migração Track.co → INDECX:</strong> o domínio antigo segue no ar, mas não há comunicado público.</li>
+<li><strong>CNPJ da INDECX:</strong> a operação parece estar sob a Quest Tecnologia Ltda. (CNPJ 11.835.975/0001-56), mas não confirmei o vínculo societário na Receita.</li>
+</ul>
+<p><strong>Como verificaria:</strong> pedir cotação como varejista de 300 lojas e como hospital; solicitar o DPA e a política de retenção; testar o fluxo de exportação e o SLA de BPO; perguntar qual produto substitui o outro após a fusão.</p>
+15:["$","div",null,{"className":"reader-grid","children":[["$","article",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$23"}}],"$L24"]}]
+16:["$","nav",null,{"className":"doc-pager","aria-label":"Navegação entre documentos","children":[["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/01-solucx/","children":[["$","span",null,{"className":"eyebrow","children":"anterior"}],["$","strong",null,{"children":["← ","SoluCX"]}]]}],["$","$L4",null,{"className":"next","href":"/analise/cx-e-voz-do-cliente-brasil/03-opinion-box/","children":[["$","span",null,{"className":"eyebrow","children":"próximo"}],["$","strong",null,{"children":["Opinion Box"," →"]}]]}]]}]
+17:["$","script","script-0",{"src":"/_next/static/chunks/1ed1wf-xv72in.js","async":true}]
+18:["$","$L25",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
+8:300
+24:["$","aside",null,{"className":"toc","aria-label":"Nesta página","children":[["$","span",null,{"className":"eyebrow","children":"Nesta página"}],["$","ol",null,{"children":[["$","li","1-o-que-e-em-uma-frase-e-a-origem",{"children":["$","a",null,{"href":"#1-o-que-e-em-uma-frase-e-a-origem","children":"1. O que é, em uma frase — e a origem"}]}],["$","li","2-o-produto-real",{"children":["$","a",null,{"href":"#2-o-produto-real","children":"2. O produto real"}]}],["$","li","3-recursos-entregues-ao-cliente-final",{"children":["$","a",null,{"href":"#3-recursos-entregues-ao-cliente-final","children":"3. Recursos entregues ao cliente final"}]}],["$","li","4-como-foi-construido",{"children":["$","a",null,{"href":"#4-como-foi-construido","children":"4. Como foi construído"}]}],["$","li","5-modelo-de-negocio",{"children":["$","a",null,{"href":"#5-modelo-de-negocio","children":"5. Modelo de negócio"}]}],["$","li","6-estrategia-de-aquisicao",{"children":["$","a",null,{"href":"#6-estrategia-de-aquisicao","children":"6. Estratégia de aquisição"}]}],["$","li","7-riscos-estruturais",{"children":["$","a",null,{"href":"#7-riscos-estruturais","children":"7. Riscos estruturais"}]}],["$","li","8-fraquezas-exploraveis",{"children":["$","a",null,{"href":"#8-fraquezas-exploraveis","children":"8. Fraquezas exploráveis"}]}],["$","li","9-o-que-copiar-o-que-nao-copiar",{"children":["$","a",null,{"href":"#9-o-que-copiar-o-que-nao-copiar","children":"9. O que copiar / o que não copiar"}]}],["$","li","10-veredito",{"children":["$","a",null,{"href":"#10-veredito","children":"10. Veredito"}]}],["$","li","11-o-que-nao-deu-para-verificar",{"children":["$","a",null,{"href":"#11-o-que-nao-deu-para-verificar","children":"11. O que não deu para verificar"}]}]]}],["$","a",null,{"className":"toc-top","href":"#topo","children":"↑ voltar ao topo"}]]}]
+26:null
+21:true
+8:C
+20:0
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1f:"$undefined"
+19:"$undefined"

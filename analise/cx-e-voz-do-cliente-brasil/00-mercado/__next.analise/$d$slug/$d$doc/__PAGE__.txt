@@ -1,0 +1,457 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/08mika-44sn50.js"
+3:"/_next/static/chunks/1ed1wf-xv72in.js"
+4:I[22016,["$2","$3"],""]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+1a:"ViewportBoundary"
+1b:I[97367,["$2"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[97367,["$2"],"$1c"]
+1e:"$Sreact.suspense"
+:HL["/_next/static/chunks/0-6bxzc7jnu34.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"shell doc-layout","children":[["$","aside",null,{"className":"doc-sidebar","aria-label":"Documentos do dossiê","children":[["$","$L4",null,{"className":"back-link","href":"/analise/cx-e-voz-do-cliente-brasil/","children":["← ","CX e voz do cliente no Brasil (2026)"]}],["$","span",null,{"className":"eyebrow","children":"Documentos"}],["$","ol",null,{"children":[["$","li","00-mercado",{"className":"current","children":["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/00-mercado/","children":[["$","span",null,{"children":"01"}],"Mercado"]}]}],["$","li","01-solucx",{"children":["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/01-solucx/","children":[["$","span",null,{"children":"02"}],"SoluCX"]}]}],["$","li","02-indecx",{"children":["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/02-indecx/","children":[["$","span",null,{"children":"03"}],"INDECX (ex-Track.co)"]}]}],["$","li","03-opinion-box",{"children":["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/03-opinion-box/","children":[["$","span",null,{"children":"04"}],"Opinion Box"]}]}],["$","li","04-tecnologia",{"children":["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/04-tecnologia/","children":[["$","span",null,{"children":"05"}],"Tecnologia"]}]}],["$","li","05-prompt-reconstrucao",{"children":["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/05-prompt-reconstrucao/","children":[["$","span",null,{"children":"06"}],"Prompt"]}]}]]}]]}],["$","div",null,{"className":"doc-main","children":[["$","nav",null,{"className":"breadcrumb","aria-label":"Trilha","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","span",null,{"aria-hidden":true,"children":"/"}],["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/","children":"CX e voz do cliente no Brasil (2026)"}],"$L11","$L12"]}],"$L13",["$L14","$L15"],"$L16"]}]]}],["$L17"],"$L18"]}],"p":"$@19","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"doc","t":"d","k":"00-mercado","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"cx-e-voz-do-cliente-brasil","s":[]},"h":196704,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"analise","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0-6bxzc7jnu34.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/08mika-44sn50.js","async":true}]],["$","html",null,{"lang":"pt-BR","children":["$","body",null,{"id":"topo","children":[["$","a",null,{"className":"skip-link","href":"#conteudo","children":"Pular para o conteúdo"}],["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"shell header-inner","children":[["$","$L4",null,{"href":"/","className":"brand","aria-label":"Clone Anything — início","children":[["$","span",null,{"className":"brand-mark","children":"CA"}],["$","span",null,{"className":"brand-text","children":[["$","strong",null,{"children":"Clone Anything"}],["$","small",null,{"children":"dossiês de engenharia reversa"}]]}]]}],["$","nav",null,{"className":"nav","aria-label":"Navegação principal","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","$L4",null,{"href":"/metodo/","children":"Método"}],["$","$L4",null,{"href":"/busca/","children":"Busca"}],["$","$L4",null,{"href":"/arquivo/","children":"Arquivo"}]]}]]}]}],["$","main",null,{"id":"conteudo","children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","div",null,{"className":"shell page-head","children":[["$","span",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":["Esse documento ",["$","em",null,{"children":"não existe"}],"."]}],["$","p",null,{"className":"lede","children":"Pode ter sido renomeado, ou o dossiê ainda não foi publicado. O índice abaixo tem tudo o que está no ar."}],["$","div",null,{"className":"hero-actions","children":[["$","$L4",null,{"className":"button primary","href":"/","children":"Ver dossiês"}],["$","$L4",null,{"className":"button ghost","href":"/busca/","children":"Buscar"}]]}]]}],[]]}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"shell footer-inner","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"Clone Anything"}],["$","p",null,{"className":"footer-line","children":"Engenharia reversa de negócios digitais. Toda afirmação carrega nível de evidência."}]]}],["$","div",null,{"className":"footer-meta","children":[["$","span",null,{"children":[3," dossiê(s)"]}],["$","span",null,{"children":[20," documentos"]}],["$","$L4",null,{"href":"/metodo/","children":"como eu analiso →"}]]}]]}]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Mercado — CX e voz do cliente no Brasil (2026) · Clone Anything"}],["$","meta","1",{"name":"description","content":"O que conta como concorrente: plataforma que coleta feedback em pontos de contato, calcula NPS/CSAT/CES, analisa comentários, distribui indicadores por hierarquia e fecha o loop com o cliente (tratativa). Inclui pesquisa transacional e r…"}],["$","meta","2",{"name":"robots","content":"index, follow"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$8"}},"a":"$@20","u":"$@21","b":"Z-o_G_tMXwjTBhX6Hbwyi"}
+22:I[81954,["$2","$3"],"Mermaid"]
+25:I[97367,["$2"],"OutletBoundary"]
+11:["$","span",null,{"aria-hidden":true,"children":"/"}]
+12:["$","span",null,{"children":"Mercado"}]
+13:["$","header",null,{"className":"doc-head","children":[["$","span",null,{"className":"eyebrow","children":["Mercado"," · documento ","01"," de"," ","06"]}],["$","h1",null,{"children":"Mercado — CX e voz do cliente no Brasil (2026)"}],["$","div",null,{"className":"meta-row","children":[["$","span",null,{"children":["2.525"," palavras"]}],["$","span",null,{"children":["~",12," min"]}],["$","span",null,{"children":["coleta em ","23/11/2026"]}]]}]]}]
+14:["$","$L22",null,{}]
+23:T50ce,<p><strong>Coleta:</strong> 23/11/2026</p>
+<p>Plataformas de customer experience viraram infraestrutura de gestão: 97,7 mil empresas com 50+ funcionários no Brasil, um mercado endereçável de R$ 300 milhões a R$ 1 bilhão/ano e três modelos disputando o mesmo comprador — enterprise consultivo (SoluCX), suíte com BPO (INDECX) e self-serve com painel (Opinion Box). O que ninguém entrega é a prova financeira do CX.</p>
+<h2 id="1-categoria-e-fronteira">1. Categoria e fronteira</h2>
+<p><strong>O que conta como concorrente:</strong> plataforma que coleta feedback em pontos de contato, calcula NPS/CSAT/CES, analisa comentários, distribui indicadores por hierarquia e fecha o loop com o cliente (tratativa). Inclui pesquisa transacional e relacional, painel de respondentes e serviços de pesquisa quando vendidos ao mesmo comprador.</p>
+<p><strong>O que é adjacente, não concorrente:</strong></p>
+<ul>
+<li><strong>Plataforma de e-commerce/CRM</strong> (Nuvemshop, Salesforce, HubSpot): tem pesquisa nativa ou campo de NPS, mas não é o sistema de gestão de CX.</li>
+<li><strong>Help desk</strong> (Zendesk, Freshdesk): mede CSAT do ticket, não a jornada.</li>
+<li><strong>Marketplace de pesquisa</strong> (Opinion Box, QuestionPro): é concorrente quando vende painel e benchmark; é insumo quando só fornece amostra.</li>
+<li><strong>Consultoria de CX</strong>: entrega projeto, não software; parceiro e concorrente ao mesmo tempo.</li>
+<li><strong>Planilha + Google Forms</strong>: o substituto real de 60% do mercado — define o preço que o comprador aceita pagar.</li>
+</ul>
+<p><strong>Onde o mercado começa e termina:</strong> começa quando a empresa tem volume de interações e alguém responsável por CX (100+ funcionários ou 10 mil+ clientes); termina quando o comprador quer um programa de Voice of Customer com dados de múltiplas fontes — aí entra Medallia/Qualtrics, outro orçamento.</p>
+<h2 id="2-segmentacao">2. Segmentação</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Critério</th>
+<th>Segmento</th>
+<th>Quem joga</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Porte</td>
+<td>50–249 funcionários</td>
+<td>Opinion Box, QuestionPro, SurveyMonkey</td>
+</tr>
+<tr>
+<td>Porte</td>
+<td>250–2.000 funcionários</td>
+<td>SoluCX, INDECX, Opinion Box Business</td>
+</tr>
+<tr>
+<td>Porte</td>
+<td>2.000+ funcionários</td>
+<td>SoluCX, INDECX, Medallia, Qualtrics</td>
+</tr>
+<tr>
+<td>Vertical</td>
+<td>Varejo, saúde, financeiro, indústria</td>
+<td>SoluCX (forte em saúde e varejo), INDECX (automotivo, saúde)</td>
+</tr>
+<tr>
+<td>Canal</td>
+<td>Venda direta consultiva</td>
+<td>SoluCX, INDECX, Medallia</td>
+</tr>
+<tr>
+<td>Canal</td>
+<td>Self-serve/app store</td>
+<td>Opinion Box, QuestionPro, SurveyMonkey</td>
+</tr>
+<tr>
+<td>Canal</td>
+<td>BPO/serviço operado</td>
+<td>INDECX, consultorias</td>
+</tr>
+<tr>
+<td>Comprador</td>
+<td>CX, CMO, COO, Qualidade</td>
+<td>todos</td>
+</tr>
+<tr>
+<td>Comprador</td>
+<td>RH/People</td>
+<td>SoluCX Employee, INDECX (eNPS), Opinion Box (clima)</td>
+</tr>
+</tbody></table></div>
+<p><strong>Onde cada uma joga:</strong> SoluCX no enterprise brasileiro com foco em saúde e varejo, vendendo plataforma + painel + prêmio. INDECX no enterprise amplo (1.000 clientes), com plataforma + BPO + pesquisas por telefone. Opinion Box no mid-market self-serve (1.000 empresas), com painel de 1 milhão e preço público.</p>
+<h2 id="3-tamanho">3. Tamanho</h2>
+<p>Premissas explícitas. Não existe estatística pública confiável de &quot;mercado brasileiro de CX&quot;; quem apresenta número fechado está inventando.</p>
+<p><strong>Base de empresas:</strong> 97.670 empresas e organizações com 50 ou mais empregados no Brasil — 75.809 com 50–249 e 21.861 com 250+ [verificado — CEMPRE/IBGE, ano-base 2022]. É a melhor aproximação para médias e grandes.</p>
+<p><strong>Método A — bottom-up por conta (TAM):</strong></p>
+<ul>
+<li>97.670 empresas × 15% com programa estruturado de CX = <strong>14.650 contas</strong> <span class="ev ev-D" title="Nível de evidência D">estimativa</span></li>
+<li>ARPU de R$ 72 mil/ano (R$ 6 mil/mês) [estimativa: SoluCX/INDECX enterprise; Opinion Box R$ 19,5–30 mil/ano]</li>
+<li><strong>TAM = R$ 1,05 bilhão/ano</strong></li>
+</ul>
+<p><strong>Método B — mercado atual por fornecedor (SAM real):</strong></p>
+<ul>
+<li>SoluCX ~400 marcas <span class="ev ev-B" title="Nível de evidência B">claim</span> + INDECX ~1.000 clientes <span class="ev ev-B" title="Nível de evidência B">claim</span> + Opinion Box ~1.000 empresas <span class="ev ev-B" title="Nível de evidência B">claim</span> + globais (Medallia, Qualtrics, QuestionPro) ~600 + outros ~500 = <strong>~3.500 contas ativas</strong></li>
+<li>ARPU blended de R$ 80 mil/ano <span class="ev ev-D" title="Nível de evidência D">estimativa</span></li>
+<li><strong>Mercado atual = R$ 280 milhões/ano</strong></li>
+</ul>
+<p><strong>SAM do clone (mid-market 100–5.000 funcionários):</strong> 60.000 empresas × 15% × R$ 36 mil/ano = <strong>R$ 324 milhões/ano</strong> <span class="ev ev-D" title="Nível de evidência D">estimativa</span>.</p>
+<p><strong>SOM em 3 anos:</strong> 400 contas × R$ 36 mil = <strong>R$ 14,4 milhões de ARR</strong> <span class="ev ev-D" title="Nível de evidência D">estimativa</span>.</p>
+<p>Os métodos convergem para um mercado de <strong>R$ 280–350 milhões/ano hoje</strong>, com TAM de R$ 1 bilhão se toda a base média/grande adotar. É um mercado de ciclo longo, ticket alto e churn baixo — o oposto do SaaS SMB.</p>
+<h2 id="4-estrutura">4. Estrutura</h2>
+<p><strong>Concentrado no topo, fragmentado na base.</strong> Três players brasileiros somam a maior parte das contas enterprise; dezenas de ferramentas self-serve atendem o restante.</p>
+<p><strong>Consolidação por fusão — o padrão do setor:</strong></p>
+<ul>
+<li><strong>Track.co + INDECX (2025):</strong> a Track.co (fundada em 2012 em BH como Tracksale, 1.500 marcas) fundiu com a INDECX; a nova empresa mantém a marca INDECX e foi avaliada em <strong>R$ 300 milhões</strong> [verificado — anúncio da fusão e portal de M&amp;A]. A Track.co havia comprado a HFocus em 2021 (experiência de pacientes).</li>
+<li><strong>SoluCX cresceu sem rodada:</strong> nasceu como Quero.la em São José dos Campos e virou plataforma B2B; passou por acelerações (Y Combinator e Oxigênio) sem investimento externo relevante divulgado [claim — relato do fundador].</li>
+<li><strong>Opinion Box virou S/A:</strong> CNPJ de 2013, capital de R$ 1,46 milhão, sociedade entre Felipe Schepers e Roberto Liberato [verificado — Receita via BrasilAPI].</li>
+</ul>
+<p><strong>Quem morreu e por quê:</strong> não há morte relevante, há <strong>absorção</strong>. Plataformas de pesquisa puras foram compradas por quem tinha distribuição ou viraram módulo de suíte. O risco do clone não é a morte do mercado — é ser absorvido ou perder a conta para o concorrente que já tem BPO e painel.</p>
+<p><strong>Players relevantes:</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Player</th>
+<th>Base</th>
+<th>Modelo</th>
+<th>Preço</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>SoluCX</strong></td>
+<td>~400 marcas <span class="ev ev-B" title="Nível de evidência B">claim</span></td>
+<td>plataforma + painel + prêmio</td>
+<td>sob cotação</td>
+</tr>
+<tr>
+<td><strong>INDECX</strong></td>
+<td>~1.000 clientes <span class="ev ev-B" title="Nível de evidência B">claim</span></td>
+<td>plataforma + BPO + pesquisa</td>
+<td>sob cotação</td>
+</tr>
+<tr>
+<td><strong>Opinion Box</strong></td>
+<td>~1.000 empresas <span class="ev ev-B" title="Nível de evidência B">claim</span></td>
+<td>self-serve + painel + serviços</td>
+<td>R$ 1.625–2.500/mês + projeto</td>
+</tr>
+<tr>
+<td>Medallia/Qualtrics</td>
+<td>centenas</td>
+<td>enterprise global</td>
+<td>US$ 50k–500k/ano</td>
+</tr>
+<tr>
+<td>QuestionPro/SurveyMonkey</td>
+<td>milhares</td>
+<td>self-serve</td>
+<td>US$ 25–500/mês</td>
+</tr>
+<tr>
+<td>Google Forms</td>
+<td>milhões</td>
+<td>gratuito</td>
+<td>R$ 0</td>
+</tr>
+</tbody></table></div>
+<h2 id="5-arquitetura-de-preco-do-mercado">5. Arquitetura de preço do mercado</h2>
+<p><strong>Unidade de cobrança dominante:</strong> não há uma. Convivem três métricas — <strong>respostas/mês</strong> (Opinion Box), <strong>contrato por escopo/volume</strong> (SoluCX, INDECX) e <strong>projeto de pesquisa</strong> (R$ 6/entrevista). Isso torna a comparação impossível e favorece quem publica preço.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Empresa</th>
+<th>Entrada</th>
+<th>Métrica</th>
+<th>Teto</th>
+<th>Add-on</th>
+<th>Trial</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Opinion Box</strong></td>
+<td>R$ 1.625/mês (500 respostas)</td>
+<td>respostas + disparos + usuários</td>
+<td>R$ 2.500/mês (1.000 respostas) / enterprise</td>
+<td>WhatsApp e SMS</td>
+<td>30 dias</td>
+</tr>
+<tr>
+<td><strong>SoluCX</strong></td>
+<td>sob cotação</td>
+<td>contrato</td>
+<td>enterprise</td>
+<td>painel Insights, módulos</td>
+<td>demo</td>
+</tr>
+<tr>
+<td><strong>INDECX</strong></td>
+<td>sob cotação</td>
+<td>contrato</td>
+<td>enterprise</td>
+<td>BPO, pesquisas, telefone</td>
+<td>demo</td>
+</tr>
+<tr>
+<td><strong>Pesquisa avulsa</strong></td>
+<td>R$ 300/projeto</td>
+<td>entrevista (R$ 6)</td>
+<td>1.000 entrevistas no simulador</td>
+<td>amostras específicas</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Medallia/Qualtrics</td>
+<td>US$ 50k+/ano</td>
+<td>contrato</td>
+<td>US$ 500k+</td>
+<td>módulos</td>
+<td>demo</td>
+</tr>
+</tbody></table></div>
+<p><strong>Por que o teto enterprise é alto e o self-serve é baixo:</strong> o comprador enterprise não compra software, compra <strong>programa de CX</strong> — implantação, treinamento, painel, benchmark e alguém para responder quando o NPS cai. O self-serve vende a ferramenta e deixa o programa com o cliente. A diferença de preço (R$ 2,5 mil vs R$ 20 mil/mês) é, em boa parte, <strong>serviço embutido</strong>.</p>
+<p><strong>Preço escondido que muda a conta:</strong> WhatsApp e SMS. Na Opinion Box, os dois exigem pacote adicional <span class="ev ev-A" title="Nível de evidência A">verificado</span>. Na SoluCX e INDECX, o custo de disparo está dentro do contrato — mas o volume de mensagens é a variável que estoura a margem. Com WhatsApp utility a ~R$ 0,037 e marketing a ~R$ 0,34 [verificado — tabela Meta 2026], uma operação de 100 mil disparos/mês custa R$ 3,7 mil ou R$ 34 mil dependendo da classificação do template.</p>
+<p><strong>Desconto:</strong> anual com 10% à vista (Opinion Box), &quot;mês do cliente&quot; com 25%. Nenhuma das três publica desconto por volume de forma transparente.</p>
+<h2 id="6-matriz-comparativa">6. Matriz comparativa</h2>
+<p>Maturidade: <code>0</code> não existe · <code>1</code> anunciado · <code>2</code> existe e é raso · <code>3</code> completo · <code>4</code> diferencial.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Capacidade</th>
+<th>SoluCX</th>
+<th>INDECX</th>
+<th>Opinion Box</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>NPS/CSAT/CES</td>
+<td>4</td>
+<td>4</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Coleta por e-mail</td>
+<td>4</td>
+<td>4</td>
+<td>4</td>
+</tr>
+<tr>
+<td>WhatsApp (Flows/conversacional)</td>
+<td><strong>4</strong></td>
+<td>3</td>
+<td>2 (pacote extra)</td>
+</tr>
+<tr>
+<td>SMS/URA/telefone</td>
+<td>3</td>
+<td><strong>4</strong> (pesquisa por telefone)</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Widget web/in-app + SDK</td>
+<td>4</td>
+<td>4</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Totem/QR/NFC</td>
+<td>4</td>
+<td>4</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Hierarquia (rede/região/loja/colaborador)</td>
+<td>4</td>
+<td>4</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Dashboards e relatórios</td>
+<td>4</td>
+<td><strong>4</strong> (60+ relatórios)</td>
+<td>3</td>
+</tr>
+<tr>
+<td>IA de categorização/sentimento</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Assistente de IA sobre os dados</td>
+<td>3</td>
+<td>3</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Closed-loop/tratativas</td>
+<td>4</td>
+<td>4 (+BPO)</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Painel próprio de respondentes</td>
+<td><strong>4</strong> (1 mi)</td>
+<td>2 (pesquisas de mercado)</td>
+<td><strong>4</strong> (1 mi)</td>
+</tr>
+<tr>
+<td>Benchmark competitivo</td>
+<td>3</td>
+<td>3</td>
+<td>3</td>
+</tr>
+<tr>
+<td>eNPS/clima</td>
+<td><strong>4</strong></td>
+<td>2</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Saúde/HCAHPS/PX</td>
+<td><strong>4</strong></td>
+<td>3 (Tasy/MV)</td>
+<td>0</td>
+</tr>
+<tr>
+<td>BPO operado</td>
+<td>1</td>
+<td><strong>4</strong></td>
+<td>0</td>
+</tr>
+<tr>
+<td>API/SDK/webhooks</td>
+<td>4</td>
+<td>4</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Self-serve com preço público</td>
+<td>0</td>
+<td>0</td>
+<td><strong>4</strong></td>
+</tr>
+<tr>
+<td>Atribuição de receita/churn</td>
+<td>1</td>
+<td>2 (claim 85%)</td>
+<td>1</td>
+</tr>
+<tr>
+<td><strong>Preço/métrica</strong></td>
+<td>cotação</td>
+<td>cotação</td>
+<td>R$ 1.625–2.500/mês</td>
+</tr>
+</tbody></table></div>
+<p>Nenhuma das três passa de <strong>2</strong> em atribuição de receita comprovada — a mesma linha vazia do mercado de reviews. É onde o clone deve atacar.</p>
+<h2 id="7-demanda">7. Demanda</h2>
+<p><strong>Crescendo por pressão de consumo, não por moda de gestão.</strong> 93% dos consumidores brasileiros dizem que uma empresa só é tão boa quanto seu atendimento, e 44% dos líderes de CX citam a expectativa crescente como grande desafio [verificado — pesquisa Genesys 2025]. 77% já desistiram de comprar de uma marca por atendimento insatisfatório [verificado — estudo brasileiro 2025 citado por Neogrid/Opinion Box].</p>
+<p><strong>Sinais de adoção:</strong> a base de 97,7 mil empresas médias/grandes é estável; o que cresce é o número de programas de CX por empresa (jornada, unidade, colaborador). A receita dos fornecedores cresce por <strong>expansão de escopo</strong>, não por novas contas.</p>
+<p><strong>Sazonalidade:</strong> pico de compra no segundo semestre (orçamento anual), renovação no primeiro trimestre. O churn enterprise acontece na troca de diretoria, não no fim do contrato.</p>
+<p><strong>Sinal qualitativo:</strong> as três têm reputação fraca no Reclame Aqui por volume baixo (SoluCX: 4 reclamações, sem reputação definida; Opinion Box: sem índice). Isso não é bom nem ruim — é o retrato de um mercado B2B em que o cliente reclama no contrato, não no site.</p>
+<h2 id="8-regulacao-e-barreiras">8. Regulação e barreiras</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Frente</th>
+<th>O que pesa</th>
+<th>Efeito no produto</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>LGPD</strong></td>
+<td>feedback tem nome, CPF, telefone e, em saúde, dado sensível</td>
+<td>base legal, retenção, exclusão, DPA, subprocessadores</td>
+</tr>
+<tr>
+<td><strong>Dados sensíveis (art. 11)</strong></td>
+<td>pesquisa em hospital/clínica pode capturar saúde</td>
+<td>consentimento específico, minimização, HIPAA-like</td>
+</tr>
+<tr>
+<td><strong>ISO 20252 / ESOMAR / ABEP</strong></td>
+<td>validade de pesquisa e painel</td>
+<td>metodologia, amostra, auditoria</td>
+</tr>
+<tr>
+<td><strong>HCAHPS</strong></td>
+<td>pesquisa padronizada de paciente</td>
+<td>instrumento licenciado e comparável</td>
+</tr>
+<tr>
+<td><strong>WhatsApp/Meta</strong></td>
+<td>template, opt-in, categoria</td>
+<td>custo e entregabilidade</td>
+</tr>
+<tr>
+<td><strong>ANPD</strong></td>
+<td>transferência internacional, incidente</td>
+<td>OpenAI/Azure/Paddle sob escrutínio</td>
+</tr>
+<tr>
+<td><strong>CDC/CONAR</strong></td>
+<td>promessa de resultado</td>
+<td>não garantir NPS, só obrigação de meio</td>
+</tr>
+</tbody></table></div>
+<p><strong>Barreira real de entrada:</strong> integração com ERP/CRM/helpdesk e <strong>metodologia de amostra</strong>. Não é o formulário — é provar que o dado é representativo e que a ação fecha o loop. Quem só tem formulário vende pesquisa, não CX.</p>
+<p><strong>Barreira de saída:</strong> histórico de NPS, comparativo entre unidades e benchmark. Exportar é o que trava a troca — e é justamente o que os contratos enterprise limitam (ver SoluCX: 36 meses de retenção, 30 dias após rescisão).</p>
+<h2 id="9-espaco-em-branco">9. Espaço em branco</h2>
+<p><strong>Escolha: CX com impacto financeiro comprovado, self-serve, para o mid-market — provar em reais quanto o NPS/DETRATOR custa e quanto a ação recupera, com preço público e implantação em 14 dias.</strong></p>
+<p>Por que esse e não outro:</p>
+<ul>
+<li>É a única capacidade em que as três pontuam ≤2. Todas vendem &quot;cultura de CX&quot; e &quot;insights&quot;; nenhuma prova o dinheiro.</li>
+<li>O mid-market (100–5.000 funcionários) está entre o self-serve barato demais (Opinion Box, 500 respostas) e o enterprise caro demais (SoluCX/INDECX, implantação de meses). Não há oferta com preço público e escopo enterprise-lite.</li>
+<li>O dado já existe: pedido/transação, churn, LTV, custo de atendimento. Basta ligar a resposta ao evento financeiro e rodar coorte/holdout.</li>
+<li>Resolve o teto de preço: em vez de competir com R$ 1.625/mês, cobra R$ 2.900 + % do incremental recuperado (ou garantia de payback). O teto deixa de ser a mensalidade e passa a ser o ROI.</li>
+<li>Ataque direto à SoluCX/INDECX: elas vendem &quot;fechamento de loop&quot; e &quot;redução de churn&quot; como promessa; o clone entrega o número auditável e o painel de recuperação.</li>
+</ul>
+<p><strong>Segundo espaço (registrado, não escolhido):</strong> conformidade LGPD para saúde (dado sensível, HCAHPS, DPA, retenção configurável). A SoluCX se declara operadora que &quot;não trata dados sensíveis&quot; e vende para hospitais; a INDECX não tem cláusula de LGPD nos termos. Vender compliance como feature é defensável, mas é argumento de risco — entra como P1.</p>
+<h2 id="10-por-que-agora">10. Por que agora</h2>
+<ol>
+<li><strong>IA barata:</strong> categorizar 100 mil comentários custava uma equipe; hoje custa centavos por mil. O gargalo virou produto, não tecnologia.</li>
+<li><strong>WhatsApp Flows:</strong> pesquisa dentro do WhatsApp sem sair do app — a SoluCX já usa, a Opinion Box cobra extra, a INDECX ainda depende de link.</li>
+<li><strong>Consolidação:</strong> Track.co + INDECX (2025) criou um ano de integração e desatenção comercial — janela clássica para um entrante.</li>
+<li><strong>LGPD madura:</strong> em 2026 o comprador enterprise manda questionário de privacidade; quem tem DPA e retenção configurável ganha por eliminação.</li>
+<li><strong>Fadiga de consultoria:</strong> o comprador mid-market quer o resultado do enterprise sem o projeto de 6 meses.</li>
+<li><strong>Custo de pesquisa:</strong> painel de 1 milhão virou commodity (R$ 6/entrevista); o valor migrou para a ação sobre o dado.</li>
+</ol>
+<h2 id="11-quem-ganha-onde">11. Quem ganha onde</h2>
+<ul>
+<li><strong>SoluCX ganha no enterprise de saúde e varejo.</strong> Tem HCAHPS, painel próprio, prêmio, ISO 27001 e cases de peso (Magalu, GPA, Prevent Senior, Afya). Perde em preço público, autoatendimento e transparência de dados.</li>
+<li><strong>INDECX ganha no enterprise amplo e no serviço.</strong> 1.000 clientes, BPO, pesquisa por telefone, integrações com Tasy/MV/Salesforce. Perde em foco de produto, clareza contratual e marca pós-fusão.</li>
+<li><strong>Opinion Box ganha no self-serve e no painel.</strong> Preço público, 30 dias grátis, 1 milhão de respondentes, pesquisa a R$ 6/entrevista. Perde em profundidade enterprise (saúde, BPO, hierarquia) e em custo de WhatsApp.</li>
+<li><strong>Quem ganha o mid-market nos próximos 3 anos:</strong> quem combinar <strong>preço público</strong>, <strong>implantação em dias</strong> e <strong>prova financeira</strong>. Nenhuma das três tem as três.</li>
+</ul>
+<h2 id="12-fontes-e-data-de-coleta">12. Fontes e data de coleta</h2>
+<p>Coleta em 23/11/2026. Fontes primárias: sites das três empresas, docs da SoluCX, API pública, termos e políticas, bundles JS, headers/DNS, listagens e simuladores de preço. Fontes setoriais: IBGE/CEMPRE 2022, pesquisa Genesys 2025, estudo Neogrid/Opinion Box 2025, anúncio da fusão INDECX/Track.co, tabela de preços da Meta/WhatsApp 2026, Google Merchant Center (quando aplicável).</p>
+<p>Marcadores: <span class="ev ev-A" title="Nível de evidência A">verificado</span> = lido na fonte primária nesta data; <span class="ev ev-B" title="Nível de evidência B">claim</span> = afirmado pela empresa, não comprovado; <span class="ev ev-D" title="Nível de evidência D">estimativa</span> = cálculo próprio com premissa declarada. Preço de SaaS expira em semanas; esta fotografia é de 23/11/2026.</p>
+15:["$","div",null,{"className":"reader-grid","children":[["$","article",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$23"}}],"$L24"]}]
+16:["$","nav",null,{"className":"doc-pager","aria-label":"Navegação entre documentos","children":[["$","span",null,{}],["$","$L4",null,{"className":"next","href":"/analise/cx-e-voz-do-cliente-brasil/01-solucx/","children":[["$","span",null,{"className":"eyebrow","children":"próximo"}],["$","strong",null,{"children":["SoluCX"," →"]}]]}]]}]
+17:["$","script","script-0",{"src":"/_next/static/chunks/1ed1wf-xv72in.js","async":true}]
+18:["$","$L25",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
+8:300
+24:["$","aside",null,{"className":"toc","aria-label":"Nesta página","children":[["$","span",null,{"className":"eyebrow","children":"Nesta página"}],["$","ol",null,{"children":[["$","li","1-categoria-e-fronteira",{"children":["$","a",null,{"href":"#1-categoria-e-fronteira","children":"1. Categoria e fronteira"}]}],["$","li","2-segmentacao",{"children":["$","a",null,{"href":"#2-segmentacao","children":"2. Segmentação"}]}],["$","li","3-tamanho",{"children":["$","a",null,{"href":"#3-tamanho","children":"3. Tamanho"}]}],["$","li","4-estrutura",{"children":["$","a",null,{"href":"#4-estrutura","children":"4. Estrutura"}]}],["$","li","5-arquitetura-de-preco-do-mercado",{"children":["$","a",null,{"href":"#5-arquitetura-de-preco-do-mercado","children":"5. Arquitetura de preço do mercado"}]}],["$","li","6-matriz-comparativa",{"children":["$","a",null,{"href":"#6-matriz-comparativa","children":"6. Matriz comparativa"}]}],["$","li","7-demanda",{"children":["$","a",null,{"href":"#7-demanda","children":"7. Demanda"}]}],["$","li","8-regulacao-e-barreiras",{"children":["$","a",null,{"href":"#8-regulacao-e-barreiras","children":"8. Regulação e barreiras"}]}],["$","li","9-espaco-em-branco",{"children":["$","a",null,{"href":"#9-espaco-em-branco","children":"9. Espaço em branco"}]}],["$","li","10-por-que-agora",{"children":["$","a",null,{"href":"#10-por-que-agora","children":"10. Por que agora"}]}],["$","li","11-quem-ganha-onde",{"children":["$","a",null,{"href":"#11-quem-ganha-onde","children":"11. Quem ganha onde"}]}],["$","li","12-fontes-e-data-de-coleta",{"children":["$","a",null,{"href":"#12-fontes-e-data-de-coleta","children":"12. Fontes e data de coleta"}]}]]}],["$","a",null,{"className":"toc-top","href":"#topo","children":"↑ voltar ao topo"}]]}]
+26:null
+21:true
+8:C
+20:0
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1f:"$undefined"
+19:"$undefined"

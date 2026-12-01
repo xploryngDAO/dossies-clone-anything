@@ -1,0 +1,448 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/08mika-44sn50.js"
+3:"/_next/static/chunks/1ed1wf-xv72in.js"
+4:I[22016,["$2","$3"],""]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+1a:"ViewportBoundary"
+1b:I[97367,["$2"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[97367,["$2"],"$1c"]
+1e:"$Sreact.suspense"
+:HL["/_next/static/chunks/0-6bxzc7jnu34.css","style"]
+8:X
+b:X
+b:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"shell doc-layout","children":[["$","aside",null,{"className":"doc-sidebar","aria-label":"Documentos do dossiê","children":[["$","$L4",null,{"className":"back-link","href":"/analise/reviews-ecommerce-brasil/","children":["← ","Reviews e reputação de e-commerce no Brasil (2026)"]}],["$","span",null,{"className":"eyebrow","children":"Documentos"}],["$","ol",null,{"children":[["$","li","00-mercado",{"children":["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/00-mercado/","children":[["$","span",null,{"children":"01"}],"Mercado"]}]}],["$","li","01-konfidency",{"children":["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/01-konfidency/","children":[["$","span",null,{"children":"02"}],"Konfidency"]}]}],["$","li","02-ra-reviews",{"className":"current","children":["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/02-ra-reviews/","children":[["$","span",null,{"children":"03"}],"RA Reviews (ex-Trustvox)"]}]}],["$","li","03-avala",{"children":["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/03-avala/","children":[["$","span",null,{"children":"04"}],"AVALA Reviews"]}]}],["$","li","04-tecnologia",{"children":["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/04-tecnologia/","children":[["$","span",null,{"children":"05"}],"Tecnologia"]}]}],["$","li","05-prompt-reconstrucao",{"children":["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/05-prompt-reconstrucao/","children":[["$","span",null,{"children":"06"}],"Prompt"]}]}]]}]]}],["$","div",null,{"className":"doc-main","children":[["$","nav",null,{"className":"breadcrumb","aria-label":"Trilha","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","span",null,{"aria-hidden":true,"children":"/"}],["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/","children":"Reviews e reputação de e-commerce no Brasil (2026)"}],"$L11","$L12"]}],"$L13",["$L14","$L15"],"$L16"]}]]}],["$L17"],"$L18"]}],"p":"$@19","v":null,"s":"$8"}}]]
+e:[["children",{"s":{"n":"doc","t":"d","k":"02-ra-reviews","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@f","v":"$b","s":"$8"},"c":"$Q10"}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"reviews-ecommerce-brasil","s":[]},"h":196704,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"analise","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0-6bxzc7jnu34.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/08mika-44sn50.js","async":true}]],["$","html",null,{"lang":"pt-BR","children":["$","body",null,{"id":"topo","children":[["$","a",null,{"className":"skip-link","href":"#conteudo","children":"Pular para o conteúdo"}],["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"shell header-inner","children":[["$","$L4",null,{"href":"/","className":"brand","aria-label":"Clone Anything — início","children":[["$","span",null,{"className":"brand-mark","children":"CA"}],["$","span",null,{"className":"brand-text","children":[["$","strong",null,{"children":"Clone Anything"}],["$","small",null,{"children":"dossiês de engenharia reversa"}]]}]]}],["$","nav",null,{"className":"nav","aria-label":"Navegação principal","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","$L4",null,{"href":"/metodo/","children":"Método"}],["$","$L4",null,{"href":"/busca/","children":"Busca"}],["$","$L4",null,{"href":"/arquivo/","children":"Arquivo"}]]}]]}]}],["$","main",null,{"id":"conteudo","children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","div",null,{"className":"shell page-head","children":[["$","span",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":["Esse documento ",["$","em",null,{"children":"não existe"}],"."]}],["$","p",null,{"className":"lede","children":"Pode ter sido renomeado, ou o dossiê ainda não foi publicado. O índice abaixo tem tudo o que está no ar."}],["$","div",null,{"className":"hero-actions","children":[["$","$L4",null,{"className":"button primary","href":"/","children":"Ver dossiês"}],["$","$L4",null,{"className":"button ghost","href":"/busca/","children":"Buscar"}]]}]]}],[]]}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"shell footer-inner","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"Clone Anything"}],["$","p",null,{"className":"footer-line","children":"Engenharia reversa de negócios digitais. Toda afirmação carrega nível de evidência."}]]}],["$","div",null,{"className":"footer-meta","children":[["$","span",null,{"children":[3," dossiê(s)"]}],["$","span",null,{"children":[20," documentos"]}],["$","$L4",null,{"href":"/metodo/","children":"como eu analiso →"}]]}]]}]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"RA Reviews (ex-Trustvox) — Reviews e reputação de e-commerce no Brasil (2026) · Clone Anything"}],["$","meta","1",{"name":"description","content":"O que conta como concorrente: software que coleta avaliação pós-compra, modera e exibe prova social na loja (widget, estrelas, fotos/vídeos), com ou sem envio ao Google. O trabalho é o mesmo: transformar comprador em review exibível."}],["$","meta","2",{"name":"robots","content":"index, follow"}]]}]}],null]}],null]}],"p":"$@1f","v":null,"s":"$8"}},"a":"$@20","u":"$@21","b":"Z-o_G_tMXwjTBhX6Hbwyi"}
+22:I[81954,["$2","$3"],"Mermaid"]
+25:I[97367,["$2"],"OutletBoundary"]
+11:["$","span",null,{"aria-hidden":true,"children":"/"}]
+12:["$","span",null,{"children":"RA Reviews (ex-Trustvox)"}]
+13:["$","header",null,{"className":"doc-head","children":[["$","span",null,{"className":"eyebrow","children":["RA Reviews (ex-Trustvox)"," · documento ","03"," de"," ","06"]}],["$","h1",null,{"children":"RA Reviews (ex-Trustvox) — a rede de confiança do Reclame Aqui"}],["$","div",null,{"className":"meta-row","children":[["$","span",null,{"children":["2.306"," palavras"]}],["$","span",null,{"children":["~",11," min"]}],["$","span",null,{"children":["coleta em ","23/11/2026"]}]]}]]}]
+14:["$","$L22",null,{}]
+23:T47e9,<p><strong>Coleta:</strong> 23/11/2026</p>
+<p>A Trustvox foi comprada pelo Reclame Aqui em 2019 e virou a camada de reviews do maior site de reclamações da América Latina. Vende confiança emprestada, cobra sob cotação e carrega 37 milhões de avaliações. É o concorrente que o clone não vence em marca — só em produto e transparência.</p>
+<h2 id="1-o-que-e-em-uma-frase-e-a-origem">1. O que é, em uma frase — e a origem</h2>
+<p><strong>RA Reviews coleta avaliações de produto e de loja, modera com IA e equipe humana, exibe na loja e publica também na página da empresa no Reclame Aqui.</strong> É a única do mercado que transforma review em exposição dentro de um site com 37 milhões de opiniões.</p>
+<p><strong>Origem:</strong> Trustvox, fundada em <strong>2014 em Campinas (SP)</strong> por <strong>Tatiana Pezoa</strong> e mais três cofundadores, para auditar reviews de compras online e garantir que fossem de consumidores reais [verificado — blog do Reclame Aqui]. Em <strong>janeiro de 2019</strong> foi adquirida pelo <strong>Reclame Aqui</strong>; na época tinha 4 milhões de avaliações <span class="ev ev-A" title="Nível de evidência A">verificado</span>. O valor não foi divulgado; o Reclame Aqui declarou que ficou acima dos R$ 3 milhões investidos na compra da Mooba <span class="ev ev-A" title="Nível de evidência A">verificado</span>. A marca passou a RA Trustvox e hoje é RA Reviews.</p>
+<p><strong>O que a origem explica:</strong> a Trustvox nasceu como <strong>auditora</strong> de review, não como ferramenta de marketing. Isso definiu o produto: selo de &quot;review verdadeiro&quot;, moderação rígida, publicação obrigatória de todas as avaliações aprovadas. O Reclame Aqui comprou exatamente a peça que faltava para fechar o ciclo — quem reclama e quem elogia no mesmo lugar.</p>
+<h2 id="2-o-produto-real">2. O produto real</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Módulo</th>
+<th>O que entrega</th>
+<th>Fonte</th>
+<th>Confiança</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>RA Reviews</strong></td>
+<td>coleta, moderação, widget, Q&amp;A, NPS, relatórios</td>
+<td>site + central de ajuda</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>Selo Reviews Verdadeiros</strong></td>
+<td>certificado exibido na loja, com página de verificação</td>
+<td>site + Nuvemshop</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>Publicação no Reclame Aqui</strong></td>
+<td>reviews aparecem também na Brand Page da empresa</td>
+<td>FAQ do produto</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>Google Shopping / Seller Ratings</strong></td>
+<td>feed de avaliações para estrelas no Google</td>
+<td>site + central</td>
+<td>alta (claim de exclusividade)</td>
+</tr>
+<tr>
+<td><strong>RA Brand Page</strong></td>
+<td>página da marca no Reclame Aqui</td>
+<td>menu de soluções</td>
+<td>alta</td>
+</tr>
+<tr>
+<td><strong>RA Data Hub</strong></td>
+<td>dados de reputação/mercado</td>
+<td>menu de soluções</td>
+<td>média (sem detalhe público)</td>
+</tr>
+<tr>
+<td><strong>RA HugMe</strong></td>
+<td>canal de relacionamento/recuperação</td>
+<td>menu de soluções</td>
+<td>média</td>
+</tr>
+<tr>
+<td><strong>RA Ads</strong></td>
+<td>mídia no ecossistema Reclame Aqui</td>
+<td>menu de soluções</td>
+<td>média</td>
+</tr>
+<tr>
+<td><strong>RA Educa</strong></td>
+<td>cursos/conteúdo</td>
+<td>menu de soluções</td>
+<td>baixa</td>
+</tr>
+</tbody></table></div>
+<p>Não é uma empresa de reviews: é uma <strong>suíte de reputação</strong> com reviews como porta de entrada. O lojista entra por R$ X/mês e é convidado a comprar mídia, dados e relacionamento.</p>
+<h2 id="3-recursos-entregues-ao-cliente-final">3. Recursos entregues ao cliente final</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Área de trabalho</th>
+<th>Recurso</th>
+<th>Mat.</th>
+<th>O que o cliente deixa de fazer</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Coletar</strong></td>
+<td>E-mail, WhatsApp e SMS automáticos após a entrega</td>
+<td>3</td>
+<td>pedir review manualmente</td>
+</tr>
+<tr>
+<td></td>
+<td>Integração nativa com Loja Integrada, Nuvemshop, BW Commerce, WBuy, WbStore</td>
+<td>3</td>
+<td>contratar dev para instalar</td>
+</tr>
+<tr>
+<td></td>
+<td>Self-checkout para lojas até 9.000 pedidos/mês</td>
+<td>3</td>
+<td>esperar proposta comercial</td>
+</tr>
+<tr>
+<td></td>
+<td>Acima de 9.000 pedidos: integração manual com especialista</td>
+<td>3</td>
+<td>—</td>
+</tr>
+<tr>
+<td></td>
+<td>Migração de reviews de outra plataforma via API aberta</td>
+<td>3</td>
+<td>perder histórico ao trocar</td>
+</tr>
+<tr>
+<td><strong>Moderar</strong></td>
+<td>IA + equipe humana; separação automática entre review de loja e de produto</td>
+<td>4</td>
+<td>ler tudo antes de publicar</td>
+</tr>
+<tr>
+<td></td>
+<td>Política de não exclusão por nota</td>
+<td>4</td>
+<td>— (é obrigatório)</td>
+</tr>
+<tr>
+<td><strong>Exibir</strong></td>
+<td>Widgets personalizáveis, carrossel, estrelas, página de reviews</td>
+<td>4</td>
+<td>mexer no tema</td>
+</tr>
+<tr>
+<td></td>
+<td>Selo &quot;Reviews Verdadeiros&quot; com verificação pública</td>
+<td>4</td>
+<td>criar selo próprio</td>
+</tr>
+<tr>
+<td></td>
+<td>Dados estruturados/Rich Snippets automáticos</td>
+<td>4</td>
+<td>marcar schema na mão</td>
+</tr>
+<tr>
+<td><strong>Distribuir</strong></td>
+<td>Reviews publicadas também na Brand Page do Reclame Aqui</td>
+<td>4</td>
+<td>comprar mídia para aparecer</td>
+</tr>
+<tr>
+<td></td>
+<td>Espelhamento entre lojas do mesmo grupo</td>
+<td>4</td>
+<td>duplicar review manualmente</td>
+</tr>
+<tr>
+<td></td>
+<td>Google Shopping / Seller Ratings</td>
+<td>4</td>
+<td>subir feed sozinho</td>
+</tr>
+<tr>
+<td><strong>Analisar</strong></td>
+<td>Relatórios de avaliações e NPS</td>
+<td>3</td>
+<td>montar planilha</td>
+</tr>
+<tr>
+<td></td>
+<td>Monitoramento via Google Analytics</td>
+<td>3</td>
+<td>instrumentar evento</td>
+</tr>
+<tr>
+<td><strong>Responder</strong></td>
+<td>Resposta pública e tratativa de crítica</td>
+<td>3</td>
+<td>responder por e-mail</td>
+</tr>
+<tr>
+<td><strong>Administrar</strong></td>
+<td>Conta com CNPJ obrigatório; suporte por Salesforce/help center</td>
+<td>2</td>
+<td>—</td>
+</tr>
+</tbody></table></div>
+<p><strong>O que o cliente compra de fato:</strong> o <strong>selo</strong> e a <strong>exposição no Reclame Aqui</strong>. O widget é commodity; a distribuição não é. Um lojista com nota ruim no Reclame Aqui compra RA Reviews para diluir a percepção com reviews de produto positivas — é o elefante que ninguém diz em voz alta.</p>
+<p><strong>O que ele descobre depois:</strong> não pode escolher quais reviews exibir. Todas as aprovadas vão ao ar, inclusive as de 1 estrela. É o preço da credibilidade — e a maior reclamação de quem quer controlar a narrativa.</p>
+<h2 id="4-como-foi-construido">4. Como foi construído</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Camada</th>
+<th>Escolha</th>
+<th>Como verifiquei</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Site institucional</td>
+<td>dentro de <code>solucoes.reclameaqui.com.br/ra-reviews</code> (não tem domínio próprio ativo)</td>
+<td><code>site.trustvox.com.br</code> → 301 para o Reclame Aqui</td>
+</tr>
+<tr>
+<td>Dashboard</td>
+<td><strong>Astro</strong> (&quot;Dash v2&quot;, <code>ClientRouter</code>) em <code>app.trustvox.com.br</code></td>
+<td>HTML do login + script Astro</td>
+</tr>
+<tr>
+<td>API</td>
+<td><code>api.trustvox.com.br</code> — índice JSON com contato <code>ti.trustvox@reclameaqui.com.br</code></td>
+<td><code>curl</code> na raiz</td>
+</tr>
+<tr>
+<td>Widget</td>
+<td>servido por <strong>Google Cloud Storage</strong> (<code>x-guploader</code>) atrás de Cloudflare</td>
+<td>header do 404 do widget</td>
+</tr>
+<tr>
+<td>Suporte</td>
+<td><strong>Salesforce Experience Cloud</strong> (<code>faleconosco.reclameaqui.com.br/s/ra-reviews</code>)</td>
+<td>redirect de <code>help.trustvox.com.br</code></td>
+</tr>
+<tr>
+<td>Infra do grupo</td>
+<td>Cloudflare na borda; Reclame Aqui como plataforma</td>
+<td>headers</td>
+</tr>
+</tbody></table></div>
+<p><strong>A decisão de arquitetura mais importante:</strong> <strong>reviews de produto e reclamações no mesmo grafo de dados.</strong> É o que permite publicar a mesma avaliação na loja e na Brand Page, e o que dá ao Reclame Aqui um corpus de 37 milhões de opiniões para moderação e benchmarking. O custo: acoplamento total à plataforma do grupo. A RA Reviews não consegue inovar em velocidade de startup porque cada release passa pelo core do Reclame Aqui — e o dashboard ainda carrega o nome interno &quot;Dash v2&quot;.</p>
+<h2 id="5-modelo-de-negocio">5. Modelo de negócio</h2>
+<p><strong>Camadas de receita:</strong></p>
+<ol>
+<li><strong>Assinatura por volume de pedidos</strong> — 3 faixas, preço sob cotação.</li>
+<li><strong>Serviços do grupo</strong> — Brand Page, Data Hub, HugMe, Ads, Educa.</li>
+<li><strong>Mídia</strong> — RA Ads para aparecer no ecossistema.</li>
+<li><strong>Certificação</strong> — o selo como ativo de marca.</li>
+</ol>
+<p><strong>Preço publicado (23/11/2026) <span class="ev ev-A" title="Nível de evidência A">verificado</span>:</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Plano</th>
+<th>Faixa</th>
+<th>Preço</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Basic</td>
+<td>até 500 pedidos/mês</td>
+<td><strong>sob cotação</strong></td>
+</tr>
+<tr>
+<td>Professional</td>
+<td>501 a 2.000</td>
+<td><strong>sob cotação</strong></td>
+</tr>
+<tr>
+<td>Premium</td>
+<td>acima de 2.000</td>
+<td><strong>sob cotação</strong></td>
+</tr>
+<tr>
+<td>Enterprise</td>
+<td>acima de 9.000</td>
+<td>integração manual + negociação</td>
+</tr>
+</tbody></table></div>
+<p>Não há preço público em nenhum dos três planos. O site oferece &quot;Começar agora&quot; e self-checkout, mas o valor só aparece depois do cadastro/contato. É a maior barreira de comparação do mercado — e um presente para quem publica preço.</p>
+<p><strong>Unit economics estimado</strong> [estimativa, premissas na linha]:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Loja de 500 pedidos</th>
+<th>Loja de 3.000 pedidos</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Assinatura (faixa de mercado)</td>
+<td>R$ 250–350</td>
+<td>R$ 450–700</td>
+</tr>
+<tr>
+<td>Receita/mês (centro da faixa)</td>
+<td><strong>R$ 300</strong></td>
+<td><strong>R$ 575</strong></td>
+</tr>
+<tr>
+<td>Moderação humana (fração do custo)</td>
+<td>R$ 25</td>
+<td>R$ 45</td>
+</tr>
+<tr>
+<td>Infra/widget/CDN</td>
+<td>R$ 10</td>
+<td>R$ 15</td>
+</tr>
+<tr>
+<td>Suporte (Salesforce + time)</td>
+<td>R$ 20</td>
+<td>R$ 30</td>
+</tr>
+<tr>
+<td><strong>Margem bruta</strong></td>
+<td><strong>~82%</strong></td>
+<td><strong>~84%</strong></td>
+</tr>
+</tbody></table></div>
+<p>O custo de moderação humana é o que impede a RA Reviews de descer para R$ 50/mês como a AVALA. Churn tende a ser baixo (empresa grande não troca selo), o que compensa o CAC alto.</p>
+<h2 id="6-estrategia-de-aquisicao">6. Estratégia de aquisição</h2>
+<p><strong>Canal principal: o próprio Reclame Aqui.</strong> O site do grupo tem 37 milhões de reviews e é consultado por 70% dos consumidores antes de comprar [claim do próprio RA Reviews]. Nenhum concorrente tem um funil desse tamanho: o lojista chega ao Reclame Aqui para reclamar ou responder reclamação e descobre o produto de reviews.</p>
+<p><strong>Prova social:</strong> cases com nomes de varejistas, &quot;1.000 clientes&quot;, &quot;+37 milhões de opiniões de produtos&quot; [claims]. A força é a marca Reclame Aqui; a fraqueza é que a marca também assusta — o lojista associa o fornecedor ao lugar onde recebe reclamação pública.</p>
+<p><strong>Canal secundário:</strong> Nuvemshop (40 avaliações, 4,3) e integrações nativas com Loja Integrada, BW Commerce, WBuy e WbStore. Não tem listagem forte em Shopify nem VTEX app store.</p>
+<p><strong>O que copiar amanhã:</strong> o selo verificável com página pública (prova que o review é real) e a publicação cruzada em um destino de alta autoridade. O clone não terá Reclame Aqui, mas pode ter <strong>página pública de reviews da loja</strong> — um mini-TripAdvisor de lojas, com SEO próprio.</p>
+<h2 id="7-riscos-estruturais">7. Riscos estruturais</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Risco</th>
+<th>Gravidade</th>
+<th>Probabilidade</th>
+<th>Por quê</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Associação à marca de reclamação</strong></td>
+<td>média</td>
+<td>alta</td>
+<td>lojista quer se afastar do lugar onde é criticado</td>
+</tr>
+<tr>
+<td><strong>Dependência de política do Google</strong></td>
+<td>alta</td>
+<td>média</td>
+<td>Product Ratings muda requisito e a promessa cai</td>
+</tr>
+<tr>
+<td><strong>Claim de exclusividade contestável</strong></td>
+<td>média</td>
+<td>alta</td>
+<td>&quot;única parceira oficial do Google no Brasil&quot; não é exclusividade que o Google concede</td>
+</tr>
+<tr>
+<td><strong>Legado de plataforma</strong></td>
+<td>média</td>
+<td>alta</td>
+<td>releases passam pelo core do grupo; dashboard &quot;Dash v2&quot;</td>
+</tr>
+<tr>
+<td><strong>Preço opaco</strong></td>
+<td>alta</td>
+<td>certa</td>
+<td>perde a comparação para quem publica preço</td>
+</tr>
+<tr>
+<td><strong>Concentração de dados</strong></td>
+<td>alta</td>
+<td>baixa-média</td>
+<td>37M de reviews em um só grupo atrai escrutínio de LGPD/ANPD</td>
+</tr>
+<tr>
+<td><strong>Canibalização</strong></td>
+<td>média</td>
+<td>média</td>
+<td>RA Ads e RA Reviews disputam o mesmo orçamento de marketing</td>
+</tr>
+</tbody></table></div>
+<h2 id="8-fraquezas-exploraveis">8. Fraquezas exploráveis</h2>
+<ol>
+<li><strong>Nota 4,3 com 12,5% de 1 estrela.</strong> São 40 avaliações na Nuvemshop: 32 de 5, 1 de 4, 1 de 3, 1 de 2 e <strong>5 de 1</strong> <span class="ev ev-A" title="Nível de evidência A">verificado</span>. O resumo da própria Nuvemshop lista &quot;bugs, falta de integração com pedidos manuais e dificuldade para cancelar cobranças&quot; <span class="ev ev-A" title="Nível de evidência A">verificado</span>. Em base pequena, 5 one-stars é sinal de suporte, não de produto.</li>
+<li><strong>Preço sob cotação.</strong> Nenhum valor público; o lojista não consegue comparar sem falar com vendas <span class="ev ev-A" title="Nível de evidência A">verificado</span>. Quem publica preço ganha o momento de decisão.</li>
+<li><strong>CNPJ obrigatório e integração manual</strong> para plataformas fora da lista; acima de 9.000 pedidos, tudo passa por especialista <span class="ev ev-A" title="Nível de evidência A">verificado</span>. O self-serve é meia-boca: existe para cadastrar, não para resolver.</li>
+<li><strong>Todas as reviews publicadas.</strong> É virtude para o consumidor e dor para o lojista que quer controlar a narrativa. A Konfidency oferece moderação com mais controle; a AVALA deixa ocultar o botão de escrever review. Há espaço para um meio-termo ético: publicar tudo, mas com <strong>direito de resposta destacado e recuperação do detrator</strong>.</li>
+<li><strong>Migração depende do cliente.</strong> A API é aberta, mas &quot;o desenvolvimento fica por responsabilidade do cliente&quot; [verificado — FAQ]. Quem promete migração assistida (a Konfidency promete para Yourviews) rouba a conta.</li>
+<li><strong>Marca herdada, produto datado.</strong> O dashboard ainda se chama &quot;Dash v2&quot; no HTML; a ajuda vive no Salesforce do grupo. A experiência não parece 2026.</li>
+</ol>
+<h2 id="9-o-que-copiar-o-que-nao-copiar">9. O que copiar / o que não copiar</h2>
+<p><strong>Copiar:</strong></p>
+<ul>
+<li>Selo verificável com página pública de autenticidade.</li>
+<li>Publicação cruzada em um destino de autoridade (o clone pode criar o seu).</li>
+<li>Moderação com IA + humano e separação automática entre review de loja e de produto.</li>
+<li>Migração assistida via API (e fazer o oposto do concorrente: assumir o trabalho).</li>
+<li>Relatórios de NPS junto com reviews — o comprador é o mesmo.</li>
+</ul>
+<p><strong>Não copiar:</strong></p>
+<ul>
+<li>Preço sob cotação em todos os planos.</li>
+<li>Depender do CNPJ e de integração manual para vender.</li>
+<li>Deixar o cliente fazer o trabalho de migração.</li>
+<li>Prometer exclusividade que a plataforma não concede.</li>
+<li>Carregar o nome de um site de reclamações como única prova de confiança.</li>
+</ul>
+<h2 id="10-veredito">10. Veredito</h2>
+<p><strong>Ganha onde:</strong> na confiança e na distribuição. Tem o maior corpus de reviews da América Latina, o selo mais reconhecido, a publicação cruzada e a narrativa de &quot;parceira oficial do Google&quot;. Para o lojista médio/grande que quer reputação e não só widget, é a escolha segura.</p>
+<p><strong>Perde onde:</strong> em transparência de preço, velocidade de produto e experiência de autoatendimento. A RA Reviews é uma empresa de mídia e dados que vende reviews; o produto é o meio, não o fim.</p>
+<p><strong>Lição para o clone:</strong> não tente vencer a RA Reviews em marca. Vença em <strong>preço publicado</strong>, <strong>migração assistida</strong>, <strong>controle ético da narrativa</strong> e <strong>prova de receita</strong>. O lojista que sai da RA Reviews não sai por falta de reviews — sai por não saber quanto aquilo rende.</p>
+<h2 id="11-o-que-nao-deu-para-verificar">11. O que não deu para verificar</h2>
+<ul>
+<li><strong>Preço real de cada faixa:</strong> sob cotação; não há tabela pública nem simulador.</li>
+<li><strong>Base atual de clientes:</strong> &quot;1.000 clientes&quot; é claim em depoimento; a Nuvemshop mostra 40 avaliações.</li>
+<li><strong>Termos de uso e DPA do produto:</strong> não encontrei página própria de termos da RA Reviews; o site vive dentro do Reclame Aqui.</li>
+<li><strong>Se a &quot;parceria oficial com o Google&quot; é certificação de Product Ratings ou apenas integração de feed:</strong> o Google não publica lista de exclusividade.</li>
+<li><strong>Churn e receita da vertical:</strong> não divulgados.</li>
+<li><strong>Uso real de IA na moderação:</strong> o site afirma, mas não há detalhe de modelo ou volume.</li>
+</ul>
+<p><strong>Como verificaria:</strong> solicitar cotação como lojista de 500 e de 3.000 pedidos, pedir o contrato e o DPA, testar o self-checkout até o checkout e inspecionar o feed enviado ao Google Merchant Center.</p>
+15:["$","div",null,{"className":"reader-grid","children":[["$","article",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$23"}}],"$L24"]}]
+16:["$","nav",null,{"className":"doc-pager","aria-label":"Navegação entre documentos","children":[["$","$L4",null,{"href":"/analise/reviews-ecommerce-brasil/01-konfidency/","children":[["$","span",null,{"className":"eyebrow","children":"anterior"}],["$","strong",null,{"children":["← ","Konfidency"]}]]}],["$","$L4",null,{"className":"next","href":"/analise/reviews-ecommerce-brasil/03-avala/","children":[["$","span",null,{"className":"eyebrow","children":"próximo"}],["$","strong",null,{"children":["AVALA Reviews"," →"]}]]}]]}]
+17:["$","script","script-0",{"src":"/_next/static/chunks/1ed1wf-xv72in.js","async":true}]
+18:["$","$L25",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
+8:300
+24:["$","aside",null,{"className":"toc","aria-label":"Nesta página","children":[["$","span",null,{"className":"eyebrow","children":"Nesta página"}],["$","ol",null,{"children":[["$","li","1-o-que-e-em-uma-frase-e-a-origem",{"children":["$","a",null,{"href":"#1-o-que-e-em-uma-frase-e-a-origem","children":"1. O que é, em uma frase — e a origem"}]}],["$","li","2-o-produto-real",{"children":["$","a",null,{"href":"#2-o-produto-real","children":"2. O produto real"}]}],["$","li","3-recursos-entregues-ao-cliente-final",{"children":["$","a",null,{"href":"#3-recursos-entregues-ao-cliente-final","children":"3. Recursos entregues ao cliente final"}]}],["$","li","4-como-foi-construido",{"children":["$","a",null,{"href":"#4-como-foi-construido","children":"4. Como foi construído"}]}],["$","li","5-modelo-de-negocio",{"children":["$","a",null,{"href":"#5-modelo-de-negocio","children":"5. Modelo de negócio"}]}],["$","li","6-estrategia-de-aquisicao",{"children":["$","a",null,{"href":"#6-estrategia-de-aquisicao","children":"6. Estratégia de aquisição"}]}],["$","li","7-riscos-estruturais",{"children":["$","a",null,{"href":"#7-riscos-estruturais","children":"7. Riscos estruturais"}]}],["$","li","8-fraquezas-exploraveis",{"children":["$","a",null,{"href":"#8-fraquezas-exploraveis","children":"8. Fraquezas exploráveis"}]}],["$","li","9-o-que-copiar-o-que-nao-copiar",{"children":["$","a",null,{"href":"#9-o-que-copiar-o-que-nao-copiar","children":"9. O que copiar / o que não copiar"}]}],["$","li","10-veredito",{"children":["$","a",null,{"href":"#10-veredito","children":"10. Veredito"}]}],["$","li","11-o-que-nao-deu-para-verificar",{"children":["$","a",null,{"href":"#11-o-que-nao-deu-para-verificar","children":"11. O que não deu para verificar"}]}]]}],["$","a",null,{"className":"toc-top","href":"#topo","children":"↑ voltar ao topo"}]]}]
+26:null
+21:true
+8:C
+20:0
+f:"$undefined"
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1f:"$undefined"
+19:"$undefined"

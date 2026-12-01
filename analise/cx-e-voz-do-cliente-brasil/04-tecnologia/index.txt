@@ -1,0 +1,651 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/08mika-44sn50.js"
+3:"/_next/static/chunks/1ed1wf-xv72in.js"
+4:I[22016,["$2","$3"],""]
+5:I[39756,["$2"],"default"]
+6:I[37457,["$2"],"default"]
+d:I[97367,["$2"],"OutletBoundary"]
+e:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$2"],"$10"]
+13:"MetadataBoundary"
+14:I[97367,["$2"],"$13"]
+16:I[68027,["$2"],"default",1]
+:HL["/_next/static/chunks/0-6bxzc7jnu34.css","style"]
+8:X
+b:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Lc",[["$","script","script-0",{"src":"/_next/static/chunks/1ed1wf-xv72in.js","async":true,"nonce":"$undefined"}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":false,"v":null}}]]
+a:[["children",{"s":{"n":"doc","t":"d","k":"04-tecnologia","s":[]},"h":66048,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Qb"}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"cx-e-voz-do-cliente-brasil","s":[]},"h":197120,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Qa"}]]
+7:[["children",{"s":"analise","h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Q9"}]]
+0:{"P":null,"c":["","analise","cx-e-voz-do-cliente-brasil","04-tecnologia",""],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0-6bxzc7jnu34.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/08mika-44sn50.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"pt-BR","children":["$","body",null,{"id":"topo","children":[["$","a",null,{"className":"skip-link","href":"#conteudo","children":"Pular para o conteúdo"}],["$","header",null,{"className":"site-header","children":["$","div",null,{"className":"shell header-inner","children":[["$","$L4",null,{"href":"/","className":"brand","aria-label":"Clone Anything — início","children":[["$","span",null,{"className":"brand-mark","children":"CA"}],["$","span",null,{"className":"brand-text","children":[["$","strong",null,{"children":"Clone Anything"}],["$","small",null,{"children":"dossiês de engenharia reversa"}]]}]]}],["$","nav",null,{"className":"nav","aria-label":"Navegação principal","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","$L4",null,{"href":"/metodo/","children":"Método"}],["$","$L4",null,{"href":"/busca/","children":"Busca"}],["$","$L4",null,{"href":"/arquivo/","children":"Arquivo"}]]}]]}]}],["$","main",null,{"id":"conteudo","children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"shell page-head","children":[["$","span",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"children":["Esse documento ",["$","em",null,{"children":"não existe"}],"."]}],["$","p",null,{"className":"lede","children":"Pode ter sido renomeado, ou o dossiê ainda não foi publicado. O índice abaixo tem tudo o que está no ar."}],["$","div",null,{"className":"hero-actions","children":[["$","$L4",null,{"className":"button primary","href":"/","children":"Ver dossiês"}],["$","$L4",null,{"className":"button ghost","href":"/busca/","children":"Buscar"}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"shell footer-inner","children":[["$","div",null,{"children":[["$","span",null,{"className":"eyebrow","children":"Clone Anything"}],["$","p",null,{"className":"footer-line","children":"Engenharia reversa de negócios digitais. Toda afirmação carrega nível de evidência."}]]}],["$","div",null,{"className":"footer-meta","children":[["$","span",null,{"children":[3," dossiê(s)"]}],["$","span",null,{"children":[20," documentos"]}],["$","$L4",null,{"href":"/metodo/","children":"como eu analiso →"}]]}]]}]}]]}]}]]}],"p":false,"v":null},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L11",null,{"children":"$L12"}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0-6bxzc7jnu34.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"Z-o_G_tMXwjTBhX6Hbwyi"}
+17:I[81954,["$2","$3"],"Mermaid"]
+8:C
+18:T497d,<p><strong>Coleta:</strong> 23/11/2026</p>
+<p>As três usam stacks comuns e nenhuma tem vantagem técnica decisiva. A diferença está no <strong>modelo de dados</strong>: SoluCX e INDECX modelam transação/jornada/hierarquia; Opinion Box modela painel e amostra. A reconstrução deve ser Postgres multi-tenant, coleta oficial e atribuição financeira no centro do modelo.</p>
+<h2 id="1-stack-verificada">1. Stack verificada</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Camada</th>
+<th>SoluCX</th>
+<th>INDECX</th>
+<th>Opinion Box</th>
+<th>Como verifiquei</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Site</td>
+<td>WordPress + Elementor Pro</td>
+<td>React SPA</td>
+<td>WordPress + WP Rocket</td>
+<td>HTML, <code>generator</code>, plugins</td>
+</tr>
+<tr>
+<td>Borda</td>
+<td>Cloudflare</td>
+<td>Cloudflare</td>
+<td>gocache/Apache</td>
+<td>headers</td>
+</tr>
+<tr>
+<td>App</td>
+<td>Vite SPA (~9 MB) + Highcharts</td>
+<td>SPA própria</td>
+<td><strong>Ember.js</strong></td>
+<td>bundles</td>
+</tr>
+<tr>
+<td>API</td>
+<td>REST (<code>/public</code>), V2 em GKE</td>
+<td>REST + SDK JS/React/Flutter</td>
+<td>API para CRM</td>
+<td>docs/site</td>
+</tr>
+<tr>
+<td>Infra</td>
+<td><strong>GKE + Cloud SQL</strong></td>
+<td>nuvem própria (não exposta)</td>
+<td>Apache/Ubuntu</td>
+<td>docs, headers</td>
+</tr>
+<tr>
+<td>Auth</td>
+<td>SSO/SAML, API key + user token</td>
+<td>OAuth 2.0/API key</td>
+<td>login próprio</td>
+<td>docs</td>
+</tr>
+<tr>
+<td>Integrações</td>
+<td>API, widget, Flutter/RN, iframe, webhook</td>
+<td>Salesforce, Dynamics, HubSpot, Zendesk, Tasy, MV, Power BI</td>
+<td>Zendesk, Salesforce</td>
+<td>páginas de integração</td>
+</tr>
+<tr>
+<td>Certificações</td>
+<td>ISO 27001</td>
+<td>ISO 9001/27001/20252, ESOMAR, ABEP</td>
+<td>não informadas</td>
+<td>sites</td>
+</tr>
+</tbody></table></div>
+<p>Nenhuma das três expõe o modelo de IA. SoluCX e INDECX usam Cloudflare; Opinion Box não.</p>
+<h2 id="2-decisoes-de-arquitetura">2. Decisões de arquitetura</h2>
+<p><strong>SoluCX — API pública como produto.</strong> A plataforma expõe transação, cliente, unidade, colaborador, jornada e opt-out; o cliente integra ERP/CRM e a pesquisa dispara sozinha. É o que permite vender para rede com 7 mil postos e hospital com prontuário. <strong>Custo:</strong> implantação depende do TI do cliente; não há self-serve. <strong>Risco:</strong> o bundle de 9 MB e o site WordPress mostram que o front-end não é prioridade.</p>
+<p><strong>INDECX — API aberta + serviço operado.</strong> A empresa expõe API/SDK/webhooks e vende o time que opera o closed-loop. <strong>Custo:</strong> cada cliente é um projeto, a margem do BPO é baixa e o produto não escala sozinho. <strong>Risco:</strong> a fusão com a Track.co deixou dois produtos e duas marcas; <code>track.co</code> ainda responde sem redirect.</p>
+<p><strong>Opinion Box — painel como fosso.</strong> O ativo é a base de 1 milhão de respondentes com CPF auditado; o software é a camada de cima. <strong>Custo:</strong> recrutar e manter painel é caro e lento; o dashboard em Ember é dívida técnica. <strong>Risco:</strong> pesquisa paga tem viés de seleção e a comoditização por IA derruba o preço por entrevista.</p>
+<h2 id="3-arquitetura-de-reconstrucao">3. Arquitetura de reconstrução</h2>
+<div class="mermaid-block"><pre class="mermaid">flowchart TB
+  subgraph Canais[&quot;Canais de coleta&quot;]
+    W[&quot;Widget JS &lt; 15 KB&quot;]
+    WA[&quot;WhatsApp Flows&lt;br/&gt;Meta Cloud API&quot;]
+    EM[&quot;E-mail (SES)&quot;]
+    SMS[&quot;SMS (Twilio/Zenvia)&quot;]
+    TOT[&quot;Totem / QR / NFC&quot;]
+    APIIN[&quot;API / SDK / webhook&quot;]
+  end
+  subgraph App[&quot;Aplicação (AWS sa-east-1)&quot;]
+    DASH[&quot;Next.js dashboard&quot;]
+    API[&quot;NestJS API&lt;br/&gt;REST + webhooks&quot;]
+    WRK[&quot;Workers BullMQ&lt;br/&gt;disparo, IA, fechamento&quot;]
+    LOOP[&quot;Fila de closed-loop&lt;br/&gt;SLA + responsável&quot;]
+  end
+  subgraph Dados[&quot;Dados&quot;]
+    PG[(&quot;Postgres 17&lt;br/&gt;RLS + partições&quot;)]
+    CH[(&quot;ClickHouse&lt;br/&gt;analytics &gt;10k tenants&quot;)]
+    RD[(&quot;Redis&quot;)]
+    S3[(&quot;S3&lt;br/&gt;mídia + export&quot;)]
+    VEC[(&quot;pgvector&lt;br/&gt;RAG&quot;)]
+  end
+  subgraph Externos[&quot;Terceiros&quot;]
+    LLM[&quot;LiteLLM → GPT-5 mini&lt;br/&gt;Gemini Flash&quot;]
+    PAY[&quot;Stripe + Asaas&quot;]
+    NFE[&quot;Focus NFe&quot;]
+    BI[&quot;Superset / Metabase&quot;]
+    CRM[&quot;Salesforce, HubSpot,&lt;br/&gt;Zendesk, Tasy, MV&quot;]
+  end
+  W --&gt; API
+  WA --&gt; API
+  EM --&gt; API
+  SMS --&gt; API
+  TOT --&gt; API
+  APIIN --&gt; API
+  DASH --&gt; API
+  API --&gt; PG
+  API --&gt; RD
+  API --&gt; S3
+  API --&gt; WRK
+  WRK --&gt; LLM
+  LLM --&gt; VEC
+  WRK --&gt; LOOP
+  LOOP --&gt; PG
+  API --&gt; PAY
+  PAY --&gt; NFE
+  PG --&gt; CH
+  CH --&gt; BI
+  API --&gt; CRM
+</pre></div>
+<p><strong>Justificativa bloco a bloco:</strong></p>
+<ul>
+<li><strong>Postgres com RLS</strong> para o domínio (tenant → hierarquia → jornada → transação → resposta → tratativa) e <strong>particionamento por mês</strong> em <code>response</code>. É o que permite responder &quot;NPS da loja X no trimestre&quot; sem data warehouse.</li>
+<li><strong>ClickHouse depois de 10 mil tenants</strong>, não antes. Antes disso, índice e materialized view no Postgres bastam; adicionar ClickHouse cedo é complexidade sem retorno.</li>
+<li><strong>Widget em JS puro, &lt; 15 KB:</strong> ele roda na página do cliente; cada KB é conversão. Nada de React no widget.</li>
+<li><strong>WhatsApp Flows via Meta Cloud API direto:</strong> resposta dentro do WhatsApp, sem link, e custo utility (~R$ 0,037) em vez de marketing (~R$ 0,34). O orquestrador de fluxo é nosso.</li>
+<li><strong>Workers separados:</strong> disparo, lembrete, categorização e fechamento são jobs com retry e idempotência. BullMQ até 50 mil tenants; Temporal depois.</li>
+<li><strong>LiteLLM como gateway:</strong> troca de modelo, fallback e controle de custo por tenant.</li>
+<li><strong>Stripe + Asaas:</strong> cartão/assinatura internacional e PIX/boleto/NF-e brasileira. Não use Paddle se quiser vender para contabilidade brasileira.</li>
+<li><strong>Superset/Metabase</strong> para BI interno e para o cliente que quer explorar dados; API e exportação sempre abertas.</li>
+</ul>
+<h2 id="4-mapa-open-source-por-capacidade">4. Mapa open source por capacidade</h2>
+<p>Verificado em <strong>23/11/2026</strong> (licença no arquivo <code>LICENSE</code>, último push e estrelas via API do GitHub). Licença é a do dia — muda.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Capacidade</th>
+<th>Candidato</th>
+<th>Licença</th>
+<th>Estrelas</th>
+<th>Último push</th>
+<th>O que falta construir</th>
+<th>Risco</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Formulário/pesquisa</td>
+<td><strong>SurveyJS</strong></td>
+<td>MIT</td>
+<td>4.9k</td>
+<td>23/11/2026</td>
+<td>lógica de jornada, versão</td>
+<td>baixo</td>
+</tr>
+<tr>
+<td>Plataforma de survey/CX</td>
+<td><strong>Formbricks</strong></td>
+<td>AGPL-3.0 (core) + EE</td>
+<td>13.3k</td>
+<td>23/11/2026</td>
+<td>hierarquia, closed-loop</td>
+<td>médio (AGPL)</td>
+</tr>
+<tr>
+<td>Survey engine</td>
+<td><strong>LimeSurvey</strong></td>
+<td>GPL-2.0-or-later</td>
+<td>3.8k</td>
+<td>23/11/2026</td>
+<td>UI, API, multi-tenant</td>
+<td>médio (GPL)</td>
+</tr>
+<tr>
+<td>Atendimento/chat</td>
+<td><strong>Chatwoot</strong></td>
+<td>MIT (core) + EE</td>
+<td>40.4k</td>
+<td>23/11/2026</td>
+<td>inbox por tenant</td>
+<td>baixo</td>
+</tr>
+<tr>
+<td>Gateway de IA</td>
+<td><strong>LiteLLM</strong></td>
+<td>MIT (fora de <code>enterprise/</code>)</td>
+<td>63.8k</td>
+<td>23/11/2026</td>
+<td>roteamento por custo</td>
+<td>baixo</td>
+</tr>
+<tr>
+<td>Orquestração de IA</td>
+<td><strong>LangGraph</strong></td>
+<td>MIT</td>
+<td>45.3k</td>
+<td>23/11/2026</td>
+<td>—</td>
+<td>baixo</td>
+</tr>
+<tr>
+<td>Vetorial</td>
+<td><strong>pgvector</strong></td>
+<td>PostgreSQL</td>
+<td>23.8k</td>
+<td>23/11/2026</td>
+<td>—</td>
+<td>baixo</td>
+</tr>
+<tr>
+<td>Vetorial dedicado</td>
+<td><strong>Qdrant</strong></td>
+<td>Apache-2.0</td>
+<td>35.7k</td>
+<td>23/11/2026</td>
+<td>—</td>
+<td>baixo</td>
+</tr>
+<tr>
+<td>Auth</td>
+<td><strong>Better Auth</strong></td>
+<td>MIT</td>
+<td>30.8k</td>
+<td>23/11/2026</td>
+<td>SSO/SAML, organizações</td>
+<td>baixo</td>
+</tr>
+<tr>
+<td>Backend/BaaS</td>
+<td><strong>Supabase</strong></td>
+<td>Apache-2.0</td>
+<td>115.3k</td>
+<td>23/11/2026</td>
+<td>RLS própria</td>
+<td>baixo</td>
+</tr>
+<tr>
+<td>Admin</td>
+<td><strong>Refine</strong></td>
+<td>MIT</td>
+<td>36.1k</td>
+<td>10/09/2026</td>
+<td>telas de operação</td>
+<td>baixo</td>
+</tr>
+<tr>
+<td>Analytics de produto</td>
+<td><strong>PostHog</strong></td>
+<td>MIT (core) + EE</td>
+<td>41.0k</td>
+<td>23/11/2026</td>
+<td>funil por tenant</td>
+<td>baixo</td>
+</tr>
+<tr>
+<td>Feature flags</td>
+<td><strong>GrowthBook</strong></td>
+<td>MIT (core) + EE</td>
+<td>8.7k</td>
+<td>23/11/2026</td>
+<td>—</td>
+<td>baixo</td>
+</tr>
+<tr>
+<td>Filas</td>
+<td><strong>BullMQ</strong></td>
+<td>MIT</td>
+<td>9.6k</td>
+<td>23/11/2026</td>
+<td>—</td>
+<td>baixo</td>
+</tr>
+<tr>
+<td>Workflows</td>
+<td><strong>Temporal</strong></td>
+<td>MIT</td>
+<td>24.6k</td>
+<td>23/11/2026</td>
+<td>—</td>
+<td>baixo</td>
+</tr>
+<tr>
+<td>OLAP</td>
+<td><strong>ClickHouse</strong></td>
+<td>Apache-2.0</td>
+<td>51.1k</td>
+<td>23/11/2026</td>
+<td>modelagem</td>
+<td>baixo</td>
+</tr>
+<tr>
+<td>BI</td>
+<td><strong>Apache Superset</strong></td>
+<td>Apache-2.0</td>
+<td>75.6k</td>
+<td>23/11/2026</td>
+<td>embedding por tenant</td>
+<td>baixo</td>
+</tr>
+<tr>
+<td>BI</td>
+<td><strong>Metabase</strong></td>
+<td>AGPL-3.0 (core) + comercial</td>
+<td>50.5k</td>
+<td>23/11/2026</td>
+<td>embedding</td>
+<td>médio (AGPL)</td>
+</tr>
+<tr>
+<td>Busca</td>
+<td><strong>Meilisearch</strong></td>
+<td>MIT + <strong>BUSL-1.1</strong> em EE</td>
+<td>60.0k</td>
+<td>23/11/2026</td>
+<td>—</td>
+<td>médio (open core)</td>
+</tr>
+<tr>
+<td>WhatsApp não oficial</td>
+<td><strong>Evolution API</strong></td>
+<td>Apache-2.0 + condições</td>
+<td>10.2k</td>
+<td>23/11/2026</td>
+<td>—</td>
+<td><strong>alto (ban)</strong></td>
+</tr>
+</tbody></table></div>
+<p><strong>Evitar — verificado no arquivo de licença:</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Projeto</th>
+<th>Licença real</th>
+<th>Por que evitar</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Dify</strong></td>
+<td>Apache 2.0 modificado</td>
+<td>proíbe multi-tenant sem licença comercial</td>
+</tr>
+<tr>
+<td><strong>n8n</strong></td>
+<td>Sustainable Use</td>
+<td>não é open source; restringe uso comercial</td>
+</tr>
+<tr>
+<td><strong>Typebot</strong></td>
+<td>FSL 1.1</td>
+<td>não é open source</td>
+</tr>
+<tr>
+<td><strong>Directus</strong></td>
+<td>Monospace Sustainable Core 1.0</td>
+<td>não é open source</td>
+</tr>
+<tr>
+<td><strong>MinIO</strong></td>
+<td>AGPL-3.0 + repositório arquivado</td>
+<td>projeto parado</td>
+</tr>
+<tr>
+<td><strong>Soketi</strong></td>
+<td>AGPL-3.0, último push mar/2025</td>
+<td>abandonado</td>
+</tr>
+</tbody></table></div>
+<p><strong>Regra:</strong> o motor de coleta, a hierarquia, o closed-loop e a atribuição são <strong>construídos</strong> (são o diferencial). Formulário pode usar SurveyJS (MIT) como base; BI pode usar Superset; nada de AGPL no caminho crítico sem isolamento em serviço separado.</p>
+<h2 id="5-build-vs-buy">5. Build vs buy</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Bloco</th>
+<th>Decisão</th>
+<th>Por quê</th>
+<th>Custo mensal estimado</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Motor de pesquisa/jornada/hierarquia</td>
+<td><strong>Construir</strong></td>
+<td>é o produto; modelo de dados é o fosso</td>
+<td>R$ 0 (engenharia)</td>
+</tr>
+<tr>
+<td>Formulário</td>
+<td><strong>Construir sobre</strong> SurveyJS (MIT)</td>
+<td>velocidade sem lock-in</td>
+<td>R$ 0</td>
+</tr>
+<tr>
+<td>Coleta WhatsApp</td>
+<td><strong>Comprar</strong> Meta Cloud API + construir orquestração</td>
+<td>regulado, commodity</td>
+<td>R$ 0,037/mensagem</td>
+</tr>
+<tr>
+<td>SMS</td>
+<td><strong>Comprar</strong> Twilio/Zenvia</td>
+<td>cobertura e entrega</td>
+<td>R$ 0,03–0,05/SMS</td>
+</tr>
+<tr>
+<td>E-mail</td>
+<td><strong>Comprar</strong> SES</td>
+<td>entregabilidade</td>
+<td>R$ 0,0008/e-mail</td>
+</tr>
+<tr>
+<td>IA</td>
+<td><strong>Comprar</strong> modelo + construir RAG</td>
+<td>modelo é commodity; contexto é produto</td>
+<td>R$ 0,0005/comentário</td>
+</tr>
+<tr>
+<td>Pagamento</td>
+<td><strong>Comprar</strong> Stripe + Asaas</td>
+<td>PCI, PIX, boleto</td>
+<td>3–5%</td>
+</tr>
+<tr>
+<td>NF-e</td>
+<td><strong>Comprar</strong> Focus NFe</td>
+<td>regulado</td>
+<td>R$ 0,10–0,30/nota</td>
+</tr>
+<tr>
+<td>Auth</td>
+<td><strong>Construir sobre</strong> Better Auth</td>
+<td>evita preço por MAU</td>
+<td>R$ 0</td>
+</tr>
+<tr>
+<td>BI</td>
+<td><strong>Comprar/self-host</strong> Superset</td>
+<td>commodity</td>
+<td>R$ 0–300</td>
+</tr>
+<tr>
+<td>Suporte</td>
+<td><strong>Comprar</strong> Chatwoot/Crisp</td>
+<td>não é core</td>
+<td>R$ 0–300</td>
+</tr>
+<tr>
+<td>Painel de respondentes</td>
+<td><strong>Construir</strong> ou parceiro</td>
+<td>é o ativo mais caro; começar com parceiro</td>
+<td>variável</td>
+</tr>
+</tbody></table></div>
+<p><strong>Painel:</strong> não construa 1 milhão de respondentes no dia 1. Comece com parceiro (Opinion Box ou painel de terceiro) e construa o seu quando o produto provar demanda. O custo de aquisição de respondente é o que mata a margem.</p>
+<h2 id="6-custo-de-infra">6. Custo de infra</h2>
+<p>Premissas: AWS <code>sa-east-1</code>, 1 tenant = 1 empresa, 20 mil respostas/mês por tenant médio, retenção de 24 meses, 50% dos disparos por WhatsApp. Câmbio R$ 5,40/US$ <span class="ev ev-D" title="Nível de evidência D">estimativa</span>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>100 tenants</th>
+<th>1.000 tenants</th>
+<th>10.000 tenants</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Postgres (RDS/Aurora)</td>
+<td>R$ 350</td>
+<td>R$ 1.800</td>
+<td>R$ 8.000</td>
+</tr>
+<tr>
+<td>App (ECS Fargate)</td>
+<td>R$ 160</td>
+<td>R$ 700</td>
+<td>R$ 3.000</td>
+</tr>
+<tr>
+<td>Redis</td>
+<td>R$ 65</td>
+<td>R$ 250</td>
+<td>R$ 1.200</td>
+</tr>
+<tr>
+<td>S3 + CloudFront</td>
+<td>R$ 50</td>
+<td>R$ 300</td>
+<td>R$ 2.000</td>
+</tr>
+<tr>
+<td>SES</td>
+<td>R$ 10</td>
+<td>R$ 80</td>
+<td>R$ 700</td>
+</tr>
+<tr>
+<td>IA (categorização + assistente)</td>
+<td>R$ 40</td>
+<td>R$ 400</td>
+<td>R$ 2.500</td>
+</tr>
+<tr>
+<td>ClickHouse</td>
+<td>—</td>
+<td>—</td>
+<td>R$ 2.000</td>
+</tr>
+<tr>
+<td>Observabilidade</td>
+<td>R$ 100</td>
+<td>R$ 400</td>
+<td>R$ 1.500</td>
+</tr>
+<tr>
+<td>Suporte/ferramentas</td>
+<td>R$ 50</td>
+<td>R$ 150</td>
+<td>R$ 500</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>R$ 825</strong></td>
+<td><strong>R$ 4.080</strong></td>
+<td><strong>R$ 21.400</strong></td>
+</tr>
+<tr>
+<td><strong>Por tenant</strong></td>
+<td><strong>R$ 8,25</strong></td>
+<td><strong>R$ 4,08</strong></td>
+<td><strong>R$ 2,14</strong></td>
+</tr>
+</tbody></table></div>
+<p><strong>Custo marginal do recurso central:</strong></p>
+<ul>
+<li>Resposta processada (armazenamento + índice): <strong>R$ 0,002</strong>.</li>
+<li>WhatsApp utility: <strong>R$ 0,037</strong>; marketing: <strong>R$ 0,34</strong>.</li>
+<li>SMS: <strong>R$ 0,03–0,05</strong>.</li>
+<li>Categorização de comentário por IA: <strong>R$ 0,0005</strong>.</li>
+<li>Resumo executivo por conta/mês: <strong>R$ 0,02–0,05</strong>.</li>
+</ul>
+<p>Com ARPU de R$ 3 mil/mês e custo de infra de R$ 8 na faixa de 100 tenants, a margem de infra é &gt; 99%. O que come margem é <strong>CS/implantação</strong> e <strong>painel</strong>, não servidor.</p>
+<h2 id="7-riscos-tecnicos">7. Riscos técnicos</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Risco</th>
+<th>Efeito</th>
+<th>Mitigação</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Dado sensível de saúde</strong></td>
+<td>multa LGPD, incidente</td>
+<td>minimização, consentimento específico, criptografia, retenção configurável</td>
+</tr>
+<tr>
+<td><strong>OpenAI sem DPA/transferência</strong></td>
+<td>questionário de segurança reprova</td>
+<td>contrato, região, anonimização antes do envio, opção de modelo local</td>
+</tr>
+<tr>
+<td><strong>Meta reclassificar template</strong></td>
+<td>custo 9× maior</td>
+<td>template transacional, opt-in, fallback SMS</td>
+</tr>
+<tr>
+<td><strong>Fraude no painel</strong></td>
+<td>dado inválido, perda de credibilidade</td>
+<td>CPF, device, atenção, validação externa, auditoria</td>
+</tr>
+<tr>
+<td><strong>Widget pesado</strong></td>
+<td>queda de conversão</td>
+<td>budget de 15 KB, async, teste 3G</td>
+</tr>
+<tr>
+<td><strong>Entregabilidade de e-mail</strong></td>
+<td>taxa de resposta baixa</td>
+<td>DKIM/SPF/DMARC por tenant, aquecimento de IP</td>
+</tr>
+<tr>
+<td><strong>Licença AGPL/BUSL</strong></td>
+<td>obrigação de abrir código</td>
+<td>isolar em serviço separado; evitar Dify/n8n/Typebot/Directus</td>
+</tr>
+<tr>
+<td><strong>SSO/SAML enterprise</strong></td>
+<td>bloqueia venda</td>
+<td>suportar SAML desde o P1, não no P2</td>
+</tr>
+<tr>
+<td><strong>Exportação de dados</strong></td>
+<td>objeção de compra</td>
+<td>export completo em CSV/JSON a qualquer momento</td>
+</tr>
+</tbody></table></div>
+<h2 id="8-sequencia-de-construcao">8. Sequência de construção</h2>
+<p><strong>Semanas 1–2 — esqueleto vendável</strong></p>
+<ul>
+<li>Auth + organizações + RBAC, Postgres com RLS, billing (Stripe + Asaas), NF-e.</li>
+<li>Hierarquia (rede/região/loja/colaborador), cliente, jornada, transação, resposta.</li>
+<li>Widget v0 + pesquisa NPS de 1 pergunta; dashboard v0.</li>
+</ul>
+<p><strong>Semanas 3–6 — core</strong></p>
+<ul>
+<li>Coleta por e-mail, WhatsApp (Cloud API/Flows) e SMS; régua multicanal e lembrete.</li>
+<li>Dashboards, filtros, extrato, export CSV; API pública e webhooks.</li>
+<li>Closed-loop: ticket, responsável, SLA, status, resposta.</li>
+<li>Importação CSV/SFTP e integração com um CRM (Salesforce ou HubSpot).</li>
+</ul>
+<p><strong>Semanas 7–12 — diferenciais</strong></p>
+<ul>
+<li>IA: categorização, sentimento, resumo e assistente sobre os dados.</li>
+<li><strong>Atribuição financeira:</strong> ligar resposta a pedido/churn/receita, coorte e holdout, painel de incremental.</li>
+<li>Recuperação de detrator com oferta e reavaliação; SLA e receita recuperada.</li>
+<li>Benchmark por vertical e painel de respondentes via parceiro.</li>
+<li>Self-serve: trial de 14 dias, templates por setor, onboarding em 1 dia.</li>
+<li>LGPD: DPA, subprocessadores, retenção configurável, exclusão em 48h, export de 5 anos.</li>
+</ul>
+<p><strong>Pode ficar manual no começo:</strong> implantação de contas grandes, moderação de comentário sensível, tradução de pesquisa, painel de respondentes.</p>
+c:["$","div",null,{"className":"shell doc-layout","children":[["$","aside",null,{"className":"doc-sidebar","aria-label":"Documentos do dossiê","children":[["$","$L4",null,{"className":"back-link","href":"/analise/cx-e-voz-do-cliente-brasil/","children":["← ","CX e voz do cliente no Brasil (2026)"]}],["$","span",null,{"className":"eyebrow","children":"Documentos"}],["$","ol",null,{"children":[["$","li","00-mercado",{"className":"$undefined","children":["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/00-mercado/","children":[["$","span",null,{"children":"01"}],"Mercado"]}]}],["$","li","01-solucx",{"className":"$undefined","children":["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/01-solucx/","children":[["$","span",null,{"children":"02"}],"SoluCX"]}]}],["$","li","02-indecx",{"className":"$undefined","children":["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/02-indecx/","children":[["$","span",null,{"children":"03"}],"INDECX (ex-Track.co)"]}]}],["$","li","03-opinion-box",{"className":"$undefined","children":["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/03-opinion-box/","children":[["$","span",null,{"children":"04"}],"Opinion Box"]}]}],["$","li","04-tecnologia",{"className":"current","children":["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/04-tecnologia/","children":[["$","span",null,{"children":"05"}],"Tecnologia"]}]}],["$","li","05-prompt-reconstrucao",{"className":"$undefined","children":["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/05-prompt-reconstrucao/","children":[["$","span",null,{"children":"06"}],"Prompt"]}]}]]}]]}],["$","div",null,{"className":"doc-main","children":[["$","nav",null,{"className":"breadcrumb","aria-label":"Trilha","children":[["$","$L4",null,{"href":"/","children":"Dossiês"}],["$","span",null,{"aria-hidden":true,"children":"/"}],["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/","children":"CX e voz do cliente no Brasil (2026)"}],["$","span",null,{"aria-hidden":true,"children":"/"}],["$","span",null,{"children":"Tecnologia"}]]}],["$","header",null,{"className":"doc-head","children":[["$","span",null,{"className":"eyebrow","children":["Tecnologia"," · documento ","05"," de"," ","06"]}],["$","h1",null,{"children":"Tecnologia — como as três construíram e como reconstruir melhor"}],["$","div",null,{"className":"meta-row","children":[["$","span",null,{"children":["2.154"," palavras"]}],["$","span",null,{"children":["~",10," min"]}],["$","span",null,{"children":["coleta em ","23/11/2026"]}]]}]]}],[["$","$L17",null,{}],["$","div",null,{"className":"reader-grid","children":[["$","article",null,{"className":"prose","dangerouslySetInnerHTML":{"__html":"$18"}}],"$L19"]}]],"$L1a"]}]]}]
+19:["$","aside",null,{"className":"toc","aria-label":"Nesta página","children":[["$","span",null,{"className":"eyebrow","children":"Nesta página"}],["$","ol",null,{"children":[["$","li","1-stack-verificada",{"children":["$","a",null,{"href":"#1-stack-verificada","children":"1. Stack verificada"}]}],["$","li","2-decisoes-de-arquitetura",{"children":["$","a",null,{"href":"#2-decisoes-de-arquitetura","children":"2. Decisões de arquitetura"}]}],["$","li","3-arquitetura-de-reconstrucao",{"children":["$","a",null,{"href":"#3-arquitetura-de-reconstrucao","children":"3. Arquitetura de reconstrução"}]}],["$","li","4-mapa-open-source-por-capacidade",{"children":["$","a",null,{"href":"#4-mapa-open-source-por-capacidade","children":"4. Mapa open source por capacidade"}]}],["$","li","5-build-vs-buy",{"children":["$","a",null,{"href":"#5-build-vs-buy","children":"5. Build vs buy"}]}],["$","li","6-custo-de-infra",{"children":["$","a",null,{"href":"#6-custo-de-infra","children":"6. Custo de infra"}]}],["$","li","7-riscos-tecnicos",{"children":["$","a",null,{"href":"#7-riscos-tecnicos","children":"7. Riscos técnicos"}]}],["$","li","8-sequencia-de-construcao",{"children":["$","a",null,{"href":"#8-sequencia-de-construcao","children":"8. Sequência de construção"}]}]]}],["$","a",null,{"className":"toc-top","href":"#topo","children":"↑ voltar ao topo"}]]}]
+1a:["$","nav",null,{"className":"doc-pager","aria-label":"Navegação entre documentos","children":[["$","$L4",null,{"href":"/analise/cx-e-voz-do-cliente-brasil/03-opinion-box/","children":[["$","span",null,{"className":"eyebrow","children":"anterior"}],["$","strong",null,{"children":["← ","Opinion Box"]}]]}],["$","$L4",null,{"className":"next","href":"/analise/cx-e-voz-do-cliente-brasil/05-prompt-reconstrucao/","children":[["$","span",null,{"className":"eyebrow","children":"próximo"}],["$","strong",null,{"children":["Prompt"," →"]}]]}]]}]
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+f:null
+15:[["$","title","0",{"children":"Tecnologia — CX e voz do cliente no Brasil (2026) · Clone Anything"}],["$","meta","1",{"name":"description","content":"O que conta como concorrente: plataforma que coleta feedback em pontos de contato, calcula NPS/CSAT/CES, analisa comentários, distribui indicadores por hierarquia e fecha o loop com o cliente (tratativa). Inclui pesquisa transacional e r…"}],["$","meta","2",{"name":"robots","content":"index, follow"}]]
