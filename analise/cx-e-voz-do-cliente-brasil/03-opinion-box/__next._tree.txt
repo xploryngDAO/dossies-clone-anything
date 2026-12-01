@@ -3,4 +3,4 @@
 3:[["children",{"s":{"n":"doc","t":"d","k":"03-opinion-box","s":[]},"h":65632,"c":"$Q4"}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"cx-e-voz-do-cliente-brasil","s":[]},"h":196704,"c":"$Q3"}]]
 1:[["children",{"s":"analise","h":131168,"c":"$Q2"}]]
-0:{"b":"Z-o_G_tMXwjTBhX6Hbwyi","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"vViFos1kJGOlcV4QaegA8","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
