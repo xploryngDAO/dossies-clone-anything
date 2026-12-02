@@ -1,4 +1,4 @@
-:HL["/dossies-clone-anything/_next/static/chunks/0-6bxzc7jnu34.css","style"]
+:HL["/_next/static/chunks/0-6bxzc7jnu34.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"metodo","h":96,"c":"$Q2"}]]
-0:{"b":"pnw1505P9oec-6NLHff3O","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"NXCBVHEY5oUZskbLNMbF-","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
